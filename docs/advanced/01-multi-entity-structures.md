@@ -33,9 +33,11 @@ Many construction companies operate through multiple legal entities for liabilit
 │                                                                              │
 │  1. LIABILITY PROTECTION                                                     │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  • Equipment in separate entity = protected from operating lawsuits        │
-│  • Each project in separate entity = isolates project risk                 │
-│  • Real estate separate = protected from business creditors                │
+│  • Equipment in separate entity = harder for operating creditors to reach  │
+│  • Each project in separate entity = helps isolate project risk            │
+│  • Real estate separate = helps shield it from business creditors          │
+│  • Limits: personal guarantees, cross-collateral, veil piercing and        │
+│    your own acts can all undo the protection                               │
 │                                                                              │
 │  2. TAX OPTIMIZATION                                                         │
 │  ─────────────────────────────────────────────────────────────────────────  │
@@ -54,8 +56,8 @@ Many construction companies operate through multiple legal entities for liabilit
 │  4. REGULATORY COMPLIANCE                                                    │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │  • Different licenses for different trades                                 │
-│  • Prevailing wage isolation                                               │
-│  • Union vs. non-union operations                                          │
+│  • Separate prevailing wage records (does not avoid the wage rules)        │
+│  • Union vs. non-union (alter-ego risk: get labor counsel first)           │
 │                                                                              │
 │  5. SUCCESSION PLANNING                                                      │
 │  ─────────────────────────────────────────────────────────────────────────  │
@@ -72,7 +74,7 @@ Many construction companies operate through multiple legal entities for liabilit
 CONSIDERATIONS BEFORE MULTI-ENTITY STRUCTURE:
 
 COMPLEXITY:
-• More tax returns to file
+• More tax returns to file (unless an entity is disregarded, see below)
 • More financial statements to prepare
 • More bank accounts to manage
 • More compliance requirements
@@ -81,6 +83,7 @@ COST:
 • Additional accounting fees
 • Additional legal fees
 • Multiple state registrations
+• Possible sales tax on rentals between your own entities
 • Potentially multiple insurance policies
 
 ADMINISTRATIVE BURDEN:
@@ -168,7 +171,7 @@ OPERATING COMPANY + EQUIPMENT COMPANY
 │  Equipment Co leases equipment to Operating Co at fair market rates        │
 │                                                                              │
 │  PROS:                           CONS:                                      │
-│  • Equipment protected           • More complexity                         │
+│  • Equipment shielded            • More complexity                         │
 │  • Potential tax benefits        • Intercompany agreements needed          │
 │  • Clear asset separation        • Must maintain arm's length              │
 │  • Flexible depreciation         • Two sets of books                       │
@@ -247,7 +250,8 @@ PROJECT-SPECIFIC ENTITIES (Joint Ventures / SPEs)
 │  ACCOUNTING TREATMENT:                                                      │
 │  • Wholly owned: Consolidate with parent                                   │
 │  • JV (control): Consolidate                                               │
-│  • JV (no control): Equity method                                          │
+│  • JV (no control): Usually equity method; construction ventures may       │
+│    qualify for proportionate consolidation (ASC 810-10-45-14)              │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -275,7 +279,12 @@ Option 1: Purchase equipment directly
 Option 2: Transfer from OpCo
   • Operating Co sells equipment to Equipment Co
   • At fair market value
-  • Creates gain/loss in Operating Co
+  • Creates gain/loss in Operating Co for tax, unless an entity is
+    disregarded or a nonrecognition rule applies
+  • Gain on depreciated equipment is generally ordinary income
+  • Used property bought from a related party generally does not
+    qualify for Section 179 or bonus depreciation
+  • Check lender consent, title transfer and sales tax first
   • Equipment Co may finance purchase
 
 BANK ACCOUNT:
@@ -289,6 +298,12 @@ AGREEMENTS NEEDED:
 • Equipment Lease Agreement
 • Possibly promissory note (if seller financing)
 ```
+
+### Tax Traps to Raise With Your CPA First
+
+- **Disregarded entities.** A single-member LLC that has not elected corporate status is normally ignored for federal income tax. If the same owner (or one holding LLC) wholly owns both LLCs, rent and fees between them usually have *no* federal income tax effect. They still matter for legal separation, state taxes, and each entity's books.
+- **Self-rental rule.** When you rent equipment to a business you materially participate in, net rental *income* is treated as nonpassive, while a *loss* stays passive and may be suspended ([Treas. Reg. §1.469-2(f)(6)](https://www.law.cornell.edu/cfr/text/26/1.469-2)). An equipment company that shows losses from accelerated depreciation may not produce the deduction you expect.
+- **Sales tax.** Many states tax equipment rentals even between commonly owned companies. Check before the first invoice, not at audit.
 
 ### Equipment Lease Terms
 
@@ -311,7 +326,7 @@ AGREEMENTS NEEDED:
 │  1. Comparable rental rates (what rental companies charge)                 │
 │  2. Cost recovery approach:                                                │
 │     (Depreciation + Insurance + Maint + Return on Investment) / Hours      │
-│  3. Industry guidelines (AED Green Book, etc.)                             │
+│  3. Published rate guides (EquipmentWatch and similar)                     │
 │                                                                              │
 │  EXAMPLE CALCULATION:                                                        │
 │  ─────────────────────────────────────────────────────────────────────────  │
@@ -325,7 +340,9 @@ AGREEMENTS NEEDED:
 │  Hourly Rate: $37.71                                                        │
 │                                                                              │
 │  Compare to rental market: $450-550/day (8 hours) = $56-69/hour            │
-│  Internal rate at $37.71 is reasonable (below market)                      │
+│  $37.71 is BELOW that market range. Before using it, document why:         │
+│  longer term, OpCo pays fuel/operator/repairs, older machine, etc.         │
+│  If you cannot support the gap, move the rate toward market.               │
 │                                                                              │
 │  PAYMENT TERMS:                                                              │
 │  • Monthly lease payment                                                    │
@@ -391,11 +408,13 @@ Net Income                       $15,000
 
 
 KEY POINTS:
-• Equipment Co should be profitable (proves arm's length)
-• Depreciation is major expense
-• Rental income should cover costs + reasonable return
-• May show small profit or break-even
+• Rental income should cover costs + a reasonable return over time
+• Profit alone does not prove arm's length; market support does
+• Depreciation is major expense, so early years may be thin
+• Repeated losses invite questions about the rate and the tax result
 ```
+
+> **Lease accounting (ASC 842):** A rental agreement between related entities may be a lease that belongs on the lessee's GAAP balance sheet. Private companies may elect to use the *written* terms of a common-control arrangement to decide this ([ASU 2023-01](https://storage.fasb.org/ASU%202023-01%E2%80%94Leases%20(Topic%20842)%E2%80%94Common%20Control%20Arrangements.pdf)). Ask your CPA before signing long-term internal leases.
 
 ---
 
@@ -610,7 +629,7 @@ ANNUAL DOCUMENTATION:
 │  PROS:                           CONS:                                      │
 │  • Clean separation             • Multiple subscriptions                    │
 │  • Easy to understand           • Must reconcile intercompany              │
-│  • Standard approach            • No auto-consolidation                    │
+│  • Standard approach            • No auto-consolidation*                   │
 │                                                                              │
 │  OPTION 2: CLASS TRACKING (LIMITED USE)                                     │
 │  ─────────────────────────────────────────────────────────────────────────  │
@@ -623,20 +642,24 @@ ANNUAL DOCUMENTATION:
 │  • Simpler management           • Tax/legal issues                         │
 │                                                                              │
 │  ⚠️ RECOMMENDATION: Use separate QBO files for each legal entity          │
+│  * Intuit Enterprise Suite (quote-priced) offers multi-entity reports      │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+Intuit describes its [multi-entity eliminations and consolidated reports](https://quickbooks.intuit.com/learn-support/en-us/help-article/expense-accounting/streamline-intercompany-accounting/L88O7nxD0_US_en_US) as features of Intuit Enterprise Suite, not standard QBO plans.
+
 ### Chart of Accounts for Intercompany
 
 ```
-INTERCOMPANY ACCOUNTS (Add to each entity's COA):
+INTERCOMPANY ACCOUNTS (Add to each entity's COA; numbers avoid those
+already used in this guide's Chart of Accounts template):
 
 IN OPERATING COMPANY:
 ─────────────────────
 Assets:
-12800  Due From Equipment Co (Other Current Asset)
-12810  Due From Holdings (Other Current Asset)
+12900  Due From Equipment Co (Other Current Asset)
+12910  Due From Holdings (Other Current Asset)
 
 Liabilities:
 23800  Due To Equipment Co (Other Current Liability)
@@ -645,24 +668,24 @@ Liabilities:
 Expenses:
 60800  Equipment Rental - Related Party
 61800  Facility Rent - Related Party
-63800  Management Fee - Related Party
+65500  Management Fee - Related Party
 
 IN EQUIPMENT COMPANY:
 ─────────────────────
 Assets:
-12800  Due From Operating Co (Other Current Asset)
+12900  Due From Operating Co (Other Current Asset)
 
 Liabilities:
 23800  Due To Operating Co (Other Current Liability)
 
 Income:
-45000  Equipment Rental Income - Related Party
+45100  Equipment Rental Income - Related Party
 
 IN HOLDING COMPANY:
 ───────────────────
 Assets:
-12800  Due From Operating Co (Other Current Asset)
-12810  Due From Equipment Co (Other Current Asset)
+12900  Due From Operating Co (Other Current Asset)
+12910  Due From Equipment Co (Other Current Asset)
 
 Liabilities:
 23800  Due To Operating Co (Other Current Liability)
@@ -690,11 +713,11 @@ Create Invoice:
   Customer: ABC Construction, LLC
   Item: Equipment Rental
   Amount: $15,000
-  Account: 45000 Equipment Rental Income
+  Account: 45100 Equipment Rental Income
 
-When payment received:
-  Record Payment or Journal Entry:
-  Dr. 12800 Due From Operating Co    $15,000
+If settling through intercompany accounts (not yet paid in cash):
+  Journal Entry (put the customer name on the A/R line):
+  Dr. 12900 Due From Operating Co    $15,000
     Cr. Accounts Receivable                    $15,000
 
 IN OPERATING COMPANY (Lessee):
@@ -706,8 +729,8 @@ Create Bill:
   Account: 60800 Equipment Rental - Related Party
   Class: [Allocate to jobs or overhead]
 
-When payment made:
-  Pay Bill or Journal Entry:
+If settling through intercompany accounts (not yet paid in cash):
+  Journal Entry (put the vendor name on the A/P line):
   Dr. Accounts Payable              $15,000
     Cr. 23800 Due To Equipment Co            $15,000
 
@@ -721,7 +744,12 @@ In Operating Co:
 
 In Equipment Co:
   Dr. 10000 Checking               $15,000
-    Cr. 12800 Due From Operating Co          $15,000
+    Cr. 12900 Due From Operating Co          $15,000
+
+Shortcut: if cash moves right away, skip the Due To/Due From step.
+Use Pay Bills in Operating Co and Receive Payment in Equipment Co.
+In QBO, apply each A/R and A/P journal line to its open invoice or
+bill so both stop showing as unpaid.
 ```
 
 ### Intercompany Reconciliation
@@ -751,7 +779,7 @@ Step 3: Document Reconciliation
 Create reconciliation worksheet:
 
 INTERCOMPANY RECONCILIATION
-As of: March 31, 2024
+As of: March 31, 2026
 
 Entity A (Operating) owes Entity B (Equipment):
 Per Operating Co books:     $15,000
@@ -778,7 +806,13 @@ CONSOLIDATION REQUIREMENTS:
 
 FOR GAAP FINANCIAL STATEMENTS:
 • Parent company must consolidate controlled subsidiaries
-• Control typically means > 50% ownership
+• Control typically means > 50% of the voting interest
+• Some entities must be tested under the variable interest (VIE) rules;
+  private companies may elect out for qualifying common-control
+  entities (ASU 2018-17)
+• Brother-sister companies (same owner, no parent) are not
+  consolidated just because of common ownership. They may present
+  COMBINED statements, with the same eliminations
 • Eliminates intercompany transactions
 • Shows combined financial position
 
@@ -793,7 +827,9 @@ FOR BANKING:
 • Used to assess overall creditworthiness
 
 FOR TAX:
-• Separate returns typically required for each entity
+• Partnerships and corporations each file a separate return
+• Single-member LLCs are usually disregarded: reported on the owner's
+  federal return (state filings may still be required)
 • Some elections allow consolidated returns (C-Corps)
 • Pass-through entities report on owner returns
 
@@ -831,9 +867,9 @@ Operating Co Due To Equipment Co:     ($15,000)
 Equipment Co Due From Operating Co:    $15,000
 Net:                                        $0
 
-Elimination entry:
-Dr. Due From Operating Co (Equip)    $15,000
-  Cr. Due To Equipment Co (OpCo)              $15,000
+Elimination entry (worksheet only, never in either QBO file):
+Dr. Due To Equipment Co (OpCo)       $15,000
+  Cr. Due From Operating Co (Equip)              $15,000
 
 Step 4: Eliminate Intercompany Revenue/Expense
 ──────────────────────────────────────────────
@@ -850,6 +886,9 @@ Step 5: Eliminate Investment Accounts
 If parent records investment in subs:
 Dr. Subsidiary Equity
   Cr. Investment in Subsidiary
+
+Also eliminate any intercompany A/R and A/P still open, and any
+unrealized profit on assets sold between the entities.
 
 Step 6: Verify and Finalize
 ───────────────────────────
@@ -871,7 +910,7 @@ Step 6: Verify and Finalize
 │                                                                              │
 │  1. COMMINGLING FUNDS                                                        │
 │     Mistake: Using one bank account for multiple entities                  │
-│     Risk: Pierces corporate veil, loses liability protection               │
+│     Risk: Can lead a court to pierce the veil; liability protection lost   │
 │     Fix: Separate bank accounts, proper cash management                    │
 │                                                                              │
 │  2. NO WRITTEN AGREEMENTS                                                    │
@@ -933,8 +972,8 @@ Step 6: Verify and Finalize
 │                                                                              │
 │  COMMON STRUCTURES:                                                          │
 │  • Single Entity: Simple, all in one                                       │
-│  • OpCo + Equipment Co: Protects equipment from operating liability        │
-│  • Holding + Subs: Maximum flexibility and protection                      │
+│  • OpCo + Equipment Co: Helps shield equipment from OpCo liability         │
+│  • Holding + Subs: More flexibility and separation, more cost              │
 │                                                                              │
 │  KEY REQUIREMENTS:                                                           │
 │  • Separate bank accounts for each entity                                  │

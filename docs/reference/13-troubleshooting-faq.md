@@ -6,6 +6,8 @@ This guide addresses the most common problems, questions, and "how do I fix this
 
 Organized by category, use this as your go-to reference when something goes wrong or you're not sure how to handle a situation.
 
+> **Menu names (December 2026):** Intuit moved many menus. "+ New" is now **+ Create**, and Chart of Accounts, bank transactions and Reconcile sit under **All apps** → **Accounting**. Your layout may differ; use the search box if a path below does not match.
+
 ---
 
 ## Quick Problem Finder
@@ -37,15 +39,15 @@ Organized by category, use this as your go-to reference when something goes wron
 **Solutions:**
 
 1. **Refresh the connection:**
-   - Go to **Banking** → Click the account → **Update**
+   - Go to **Accounting** → **Bank transactions** → Click the account → **Update**
    - Wait 24 hours and try again
 
 2. **Re-authenticate:**
-   - Go to **Banking** → Account → **Edit** (pencil icon)
+   - Go to **Accounting** → **Bank transactions** → Account → **Edit** (pencil icon)
    - **Edit sign-in info** → Re-enter bank credentials
 
 3. **Disconnect and reconnect:**
-   - Go to **Banking** → Account → **Edit** → **Disconnect**
+   - Go to **Accounting** → **Bank transactions** → Account → **Edit** → **Disconnect**
    - Wait 1 hour
    - Reconnect using **Link Account**
 
@@ -67,12 +69,12 @@ Organized by category, use this as your go-to reference when something goes wron
 
 **Solutions:**
 
-1. **Delete the duplicate:**
-   - Find the duplicate transaction
-   - Click to open → **More** → **Delete**
+1. **Exclude first:**
+   - If the duplicate is still in the bank feed, choose **Match** (if it is already in the books) or **Exclude**. Do not choose **Add**
 
-2. **Exclude instead of adding:**
-   - In bank feed, if transaction already exists, choose **Match** not **Add**
+2. **If both copies are already in the register:**
+   - Find the one that is NOT matched, reconciled or linked to a deposit, bill or invoice
+   - Click to open → **More** → **Delete**
 
 3. **Check date ranges:**
    - When reconnecting, don't overlap with manually entered transactions
@@ -83,15 +85,17 @@ Organized by category, use this as your go-to reference when something goes wron
 
 ### Problem: Bank Feed Transaction Has Wrong Amount
 
+The bank amount is what cleared. Do not change the total to match a receipt, or the account will not reconcile. A tip, refund, deposit hold or bank error usually explains the difference.
+
 **Symptoms:**
 - Downloaded amount doesn't match receipt
 - Split transaction downloaded as single amount
 
 **Solutions:**
 
-1. **Edit after adding:**
-   - Add the transaction from bank feed
-   - Open the transaction → Edit amount and splits
+1. **Split it, keep the total:**
+   - In the feed or in the added transaction, split the lines across accounts and jobs
+   - The lines must still add up to the bank amount
 
 2. **If already matched wrong:**
    - Unmatch: Open transaction → **Undo** match
@@ -115,15 +119,15 @@ Organized by category, use this as your go-to reference when something goes wron
    - Save
 
 2. **For bank feed transactions:**
-   - Go to **Banking** → find transaction in register
+   - Go to **Accounting** → **Bank transactions** → find transaction in register
    - Click to open → Edit **Class** and **Customer**
 
 **Bulk Fix (many transactions):**
 
-If many transactions have wrong job, consider:
-1. Export to Excel
-2. Identify all incorrect transactions
-3. Correct one by one in QBO (no bulk edit for class)
+If many transactions have the wrong class or account:
+1. Ask your accountant. Their QuickBooks Online Accountant login has a **Reclassify transactions** tool that changes accounts and classes in batches
+2. Customer/Project usually still has to be corrected transaction by transaction
+3. Export a before-and-after report so you can prove the change
 
 **Prevention:** Train staff on consistent job coding. Review uncategorized transactions weekly.
 
@@ -165,8 +169,8 @@ If many transactions have wrong job, consider:
    - Edit the transaction → Change date → Save
 
 2. **If period is closed (closing date set):**
-   - Option A: Get closing date password from admin, change date
-   - Option B: Create adjusting journal entry in correct period
+   - Option A (usual): Post a correcting entry in the current open period
+   - Option B: Reopen the period and change the date, only with approval from your admin and CPA. Reissued reports and filed tax returns may be affected
 
 **For Deposited Payments:**
 - Can't easily change date after deposit recorded
@@ -236,8 +240,8 @@ If many transactions have wrong job, consider:
    - Ensure it's still marked cleared
 
 3. **If can't identify:**
-   - Make adjusting entry to correct balance
-   - Document for audit trail
+   - Keep looking: compare the prior reconciliation report and the audit log line by line
+   - Use an adjusting entry only for a small, immaterial amount, with approval and a written explanation
 
 **Prevention:** Set closing date after reconciliation. Don't edit reconciled transactions.
 
@@ -467,9 +471,9 @@ Less: 10% Retention              ($4,000)
    - Find duplicate in banking register
    - Delete the incorrect one
 
-2. **If reconciled:**
-   - May need to adjust reconciliation
-   - Or post correcting entry
+2. **If one copy is reconciled:**
+   - Keep the reconciled one and remove the other
+   - If both were reconciled, the bank really paid twice. Ask the vendor for a refund or credit instead of deleting
 
 ---
 
@@ -485,7 +489,7 @@ Less: 10% Retention              ($4,000)
 
 1. **Verify date ranges match:**
    - WIP should be "inception to date"
-   - QBO report should match period
+   - Run the QBO report for All Dates through the same as-of date, accrual basis
 
 2. **Check for missing transactions:**
    - Are all bills entered?
@@ -501,7 +505,7 @@ Less: 10% Retention              ($4,000)
 
 **Common Causes:**
 - Accrued costs not in QBO yet
-- Committed costs (POs) in WIP but not QBO
+- Committed costs (open POs and subcontracts) included in WIP "cost to date" (they belong in estimated cost to complete)
 - Different cost categorization
 
 ---
@@ -529,7 +533,7 @@ Less: 10% Retention              ($4,000)
 
 3. **Check billings to date:**
    - Should include all invoices issued
-   - Including retention billed
+   - Use the gross amount billed, including retention withheld
 
 ---
 
@@ -548,20 +552,22 @@ Less: 10% Retention              ($4,000)
    - Compare to AP payments by vendor
 
 2. **Check account mapping:**
-   - Go to **Expenses** → **1099 Contractor Settings**
+   - Go to **Expenses** → **Contractors** (or **Vendors**) → **Prepare 1099s**
    - Verify which accounts are mapped to 1099 boxes
 
 3. **Common causes:**
    - Payments from unmapped accounts
    - Reimbursements included (may not be reportable)
-   - Credit card payments (reported by card company)
+   - Credit card and payment-app payments included (the processor reports those on Form 1099-K when required, not you)
 
 ---
 
 ### Problem: Vendor Should Get 1099 But Doesn't
 
 **Symptoms:**
-- Vendor paid over $600 but not appearing on 1099 list
+- Vendor paid at or above the reporting threshold but not appearing on 1099 list
+
+**Threshold:** $2,000 for payments made in 2026, $2,100 for 2027. It was $600 for payments through 2025 ([IRS Publication 15](https://www.irs.gov/publications/p15)). Some states may use a lower amount. Collect a W-9 before the first payment no matter the amount. Forms for 2026 are due Monday, February 1, 2027, because January 31 is a Sunday ([IRS Publication 1099](https://www.irs.gov/publications/p1099)).
 
 **Solutions:**
 
@@ -591,13 +597,13 @@ Less: 10% Retention              ($4,000)
 1. **Update vendor entity type:**
    - Open vendor → Edit
    - Change to Corporation (if applicable)
-   - QBO should exclude
+   - Rely on the vendor's signed W-9, not the name. An LLC may or may not be taxed as a corporation
 
 2. **Manual exclusion:**
    - In 1099 wizard, uncheck vendor
    - Document why (Corporation exempt)
 
-**Note:** Attorneys get 1099s regardless of corporate status.
+**Note:** Attorneys get 1099s regardless of corporate status. So do certain medical and health care payments.
 
 ---
 
@@ -668,8 +674,8 @@ Less: 10% Retention              ($4,000)
    - Edit each transaction to add class
 
 3. **Prevention:**
-   - Make class required for income/expense
-   - **Settings** → **Company** → **Categories** → Require class
+   - Turn on the class warning: **Settings** → **Account and settings** → **Advanced** → **Categories** → "Warn me when a transaction isn't assigned a class"
+   - It is only a warning. Staff can still save without a class, so review "Not specified" each week
 
 ---
 
@@ -684,8 +690,8 @@ Less: 10% Retention              ($4,000)
 **Common Causes & Solutions:**
 
 1. **Transaction is reconciled:**
-   - Undo reconciliation first, OR
-   - Make correcting entry instead of deleting
+   - Usually best: make a correcting entry instead of deleting
+   - Undoing a reconciliation also undoes every later one for that account (see [below](#technical-questions))
 
 2. **Transaction has linked items:**
    - Payments linked to invoices
@@ -715,7 +721,7 @@ Less: 10% Retention              ($4,000)
    - Hard refresh: Ctrl+Shift+R (or Cmd+Shift+R on Mac)
 
 2. **Check audit log:**
-   - **Settings** → **Audit Log**
+   - **Settings** → **Audit log**
    - Verify deletion completed
 
 3. **Clear browser cache:**
@@ -815,20 +821,23 @@ Less: 10% Retention              ($4,000)
 - You have QBO Plus or Advanced
 - You want to see project profitability easily
 
-Use **Classes** if:
-- You have many jobs (Classes scale better)
-- You need hierarchical tracking (regions, divisions)
-- You're on QBO Simple Start (no Projects)
+Use **Classes** for:
+- Divisions, regions or types of work (service, remodel, commercial)
+- Reporting that cuts across many jobs
 
-Many contractors use **both**: Classes for job types/divisions, Projects for individual jobs.
+Many contractors use **both**: Projects for individual jobs, Classes for divisions or job types.
+
+Watch the limits: QBO Plus allows **40 classes and locations combined**, so one class per job runs out quickly. Advanced has no limit. Simple Start and Essentials have neither Projects nor Classes. Source: [Intuit usage limits](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US).
 
 ---
 
 **Q: What QBO subscription do I need for construction?**
 
 **A:**
-- **QBO Plus** (minimum recommended): Classes, Projects, time tracking, purchase orders
-- **QBO Advanced** (best): Everything in Plus + Custom reports, workflows, enhanced support
+- **QBO Plus** (minimum recommended, $140/month list): Classes, Projects, budgets, purchase orders, inventory; 5 users, 250 accounts, 40 classes and locations combined
+- **QBO Advanced** ($340/month list): Everything in Plus + 25 users, custom roles, batch entry, backup and restore, and construction tools (phase budgets, change orders, AIA-style progress billing, WIP over/under-billing report)
+
+Prices are as of December 2026; check [current pricing](https://quickbooks.intuit.com/pricing/). Retainage tracking is not built into any QBO plan. A beta exists in Intuit Enterprise Suite.
 
 Avoid QBO Simple Start and Essentials for construction—missing critical features.
 
@@ -851,14 +860,16 @@ Avoid QBO Simple Start and Essentials for construction—missing critical featur
 **Q: How do I handle retainage?**
 
 **A:**
-1. Invoice for full amount earned
-2. Add negative line: "Less: Retention"
-3. Customer pays net amount
-4. At completion, invoice retention release
+1. Set up a "Retention Withheld" service item mapped to a Retention Receivable account
+2. Invoice for full amount earned
+3. Add negative line: "Less: Retention" using that item
+4. Customer pays net amount
+5. When it becomes billable, invoice the retention release using the same item, as a positive line
 
 **Accounts needed:**
-- Retention Receivable (Asset) - for billed, not collected retention
-- Or track via AR aging
+- Retention Receivable (Other Current Asset) - for billed, not collected retention
+
+See [Retention Tracking](../tutorials/06-retention-tracking.md). On GAAP statements, retention that still depends on more work or acceptance is part of the net contract asset or liability. If you file on the cash basis, ask your CPA to check how these entries flow; the full invoice can show as income too early.
 
 ---
 
@@ -867,8 +878,8 @@ Avoid QBO Simple Start and Essentials for construction—missing critical featur
 **A:**
 1. Calculate internal equipment rate
 2. Create "Equipment Charge" service item
-3. Bill job for equipment use (internal charge)
-4. Credit goes to equipment cost recovery account
+3. Charge the job for equipment use (a journal entry or zero-total expense, not a customer invoice)
+4. Debit job cost for the project; credit an equipment cost recovery account
 
 Or use journal entry to allocate equipment costs to jobs.
 
@@ -878,8 +889,8 @@ Or use journal entry to allocate equipment costs to jobs.
 
 **A:**
 1. Bill owner for stored materials (with documentation)
-2. Track in inventory or note in project
-3. When installed, transfer from stored to installed
+2. Keep a stored materials log by job: location, invoice, insurance, date billed
+3. When installed, move from stored to installed on the schedule of values
 4. Ensure not billed twice
 
 ---
@@ -887,12 +898,12 @@ Or use journal entry to allocate equipment costs to jobs.
 **Q: How do I handle a job that went over budget?**
 
 **A:**
-1. Update WIP with actual costs
-2. Recognize loss immediately (GAAP requirement)
-3. Document what went wrong
-4. Communicate with management
+1. Update the total estimated cost in WIP, not just costs to date
+2. Compare it with the contract price. Over budget means lower profit; it is a **loss contract** only if total estimated cost is more than the contract price
+3. For a loss contract, recognize the entire expected loss now (GAAP requirement)
+4. Document what went wrong and tell management
 
-For WIP: Estimated gross profit becomes negative. Entire loss should be recognized.
+The accrual is only the part not already in your results: total expected loss × (1 - % complete). Example: $100,000 expected loss at 50% complete = $50,000 already recognized + $50,000 accrual. See [Loss Contracts](./12-gaap-principles.md#loss-contracts).
 
 ---
 
@@ -913,7 +924,7 @@ For WIP: Estimated gross profit becomes negative. Entire loss should be recogniz
 **A:**
 1. Create invoice at project completion
 2. Reference original retention amounts
-3. Billing for "Retention Previously Withheld"
+3. Use the same retention item as a positive line, so it reduces the retention account and does not record revenue twice
 4. Ensure retention account zeroes out
 
 ---
@@ -945,20 +956,20 @@ For WIP: Estimated gross profit becomes negative. Entire loss should be recogniz
 **Q: What if I find errors after year-end close?**
 
 **A:**
-1. If material: Discuss with CPA, may need to reopen
+1. If material: Stop and call your CPA. Statements already given to a bank or surety may need to be restated and reissued
 2. If immaterial: Correct in current year
-3. Document the error and correction
-4. Consider restating if financials were distributed
+3. Document the error, the amount and how you judged it
 
 ---
 
 **Q: How do I correct prior year depreciation?**
 
 **A:**
-1. Calculate correct depreciation
-2. Make catch-up entry in current year
-3. Or restate prior year (if material)
-4. Update depreciation schedule going forward
+1. Calculate correct depreciation and ask your CPA whether the error is material
+2. Immaterial for the books: Make catch-up entry in current year
+3. Material for the books: Restate prior year
+4. The tax return is separate. It may need an amended return or Form 3115, so do not just take the missed amount this year
+5. Update depreciation schedule going forward
 
 ---
 
@@ -988,12 +999,14 @@ For WIP: Estimated gross profit becomes negative. Entire loss should be recogniz
 
 **Q: Can I undo a bank reconciliation?**
 
-**A:**
-1. Go to **Settings** → **Reconcile**
-2. **History by account**
-3. Select reconciliation → **Undo**
-4. Transactions will be uncleared
-5. Re-reconcile correctly
+**A:** Yes, with care. Intuit's help pages say a full undo is available to your accountant or a user with the In-house accountant role; a 2026 Intuit community answer adds the primary admin.
+1. Go to **All apps** → **Accounting** → **Reconcile** → **History by account**
+2. Download the reconciliation report first. Undoing deletes it
+3. In the **Action** dropdown for that period, choose **Undo**
+4. Every later reconciliation for that account is undone too
+5. Re-reconcile each period in order
+
+Without that role you can only change items one at a time in the register. Source: [Undo or remove transactions from reconciliations](https://quickbooks.intuit.com/learn-support/en-ca/help-article/accounting-bookkeeping/undo-remove-transactions-reconciliations-online/L6ERlEXxn_CA_en_CA).
 
 ---
 
@@ -1006,13 +1019,14 @@ For WIP: Estimated gross profit becomes negative. Entire loss should be recogniz
 1. **Don't panic** - Changes are usually fixable
 2. **Stop making changes** - Don't make it worse
 3. **Check audit log** - What changed recently?
-   - **Settings** → **Audit Log**
+   - **Settings** → **Audit log**
 4. **Check for common causes:**
    - Closing date removed?
    - Large transaction edited?
    - Data import went wrong?
-5. **Consider restoring backup** - QBO has auto-backups
-   - Contact QBO support for restore
+5. **Consider restoring a backup** - only if you can
+   - QBO **Advanced** has Online Backup and Restore, which must be turned on first. A restore overwrites current data ([Intuit instructions](https://quickbooks.intuit.com/learn-support/en-us/help-article/back-data/back-restore-quickbooks-online-advanced-company/L9sTCQn9P_US_en_US))
+   - On other plans, do not count on Intuit to roll your file back. Use a third-party backup app or export your data on a schedule
 
 ---
 
@@ -1036,8 +1050,8 @@ For WIP: Estimated gross profit becomes negative. Entire loss should be recogniz
 
 1. **Check audit log** - Get details of what was deleted
 2. **Recreate the transaction** - Using audit log info
-3. **Contact QBO support** - They may be able to help
-4. **Restore from backup** - Last resort, loses recent work
+3. **Restore from backup** - Last resort: Advanced (if backup was on) or a third-party backup app. Loses recent work
+4. **Contact QBO support** - Ask, but do not expect them to restore one transaction
 
 ---
 
@@ -1046,7 +1060,7 @@ For WIP: Estimated gross profit becomes negative. Entire loss should be recogniz
 ### QBO Support Resources
 
 1. **QBO Help Center:** Help button in QBO
-2. **QBO Community:** community.intuit.com
+2. **QBO Community:** [quickbooks.intuit.com/community](https://quickbooks.intuit.com/community/)
 3. **QBO Support:** Chat or phone through QBO
 4. **ProAdvisor:** Hire a certified QBO expert
 

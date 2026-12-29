@@ -69,8 +69,10 @@ Construction bonds are critical for contractors pursuing public work and larger 
 ```
 BONDS ARE REQUIRED FOR:
 ─────────────────────────
-• Federal projects (Miller Act - over $150,000)
-• Most state/local public projects (Little Miller Acts)
+• Federal construction contracts (Miller Act: over $150,000 under the FAR;
+  the statute itself says $100,000. Check the current FAR and the solicitation)
+• Most state/local public projects (Little Miller Acts; dollar thresholds
+  and bond amounts differ by state)
 • Many private projects over certain thresholds
 • Projects with lender requirements
 
@@ -187,7 +189,7 @@ RETENTION BOND:
 ### Bond Costs
 
 ```
-BOND PREMIUM CALCULATION:
+BOND PREMIUM CALCULATION (illustrative rates; get a quote from your producer):
 
 Performance & Payment Bond (Combined):
 ─────────────────────────────────────
@@ -387,7 +389,8 @@ PROJECT-SPECIFIC (for specific bid):
 ### Key Financial Metrics
 
 ```
-WHAT SURETIES LOOK FOR IN FINANCIALS:
+WHAT SURETIES LOOK FOR IN FINANCIALS
+(targets below are common rules of thumb, not published standards):
 
 WORKING CAPITAL:
 ────────────────
@@ -395,7 +398,7 @@ Definition: Current Assets - Current Liabilities
 Target: 10% of annual revenue (minimum)
 Why: Ability to fund job costs before payment received
 
-Working Capital Ratio: Current Assets / Current Liabilities
+Current Ratio: Current Assets / Current Liabilities
 Target: 1.3 or higher
 Why: Buffer for cash flow fluctuations
 
@@ -427,9 +430,11 @@ Why: Shows pipeline and sustainability
 
 OVERBILLING/UNDERBILLING:
 ─────────────────────────
-Overbilling: Generally positive (good cash position)
-Underbilling: Concerning if excessive (cash drain)
-Why: Indicates billing practices and cash management
+Overbilling: Generally positive when matching cash is on hand
+             (without the cash, it signals money spent on other jobs)
+Underbilling: Concerning if large or unsupported. It can hide profit fade
+             or unapproved change orders, so sureties often discount it
+Why: Indicates billing practices, estimate quality and cash management
 ```
 
 ---
@@ -438,39 +443,48 @@ Why: Indicates billing practices and cash management
 
 ### General Guidelines
 
+These multiples are rules of thumb that each surety applies its own way. For published discussion see [Procore: bonding capacity](https://www.procore.com/library/bonding-capacity), [UHY: increasing bonding capacity](https://uhy-us.com/insights/news/2026/august/a-contractor-s-guide-to-increasing-bonding-capacity) and [Crowe: maximum construction bonding capacity](https://www.crowe.com/-/media/Crowe/LLP/Widen-Media-Files-Folder/m/maximum-construction-bonding-capacity-CON-18000-024B.pdf).
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    BONDING CAPACITY GUIDELINES                               │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  RULE OF THUMB (varies by surety and circumstances):                        │
-│                                                                              │
+│                                                                             │
+│  START WITH ADJUSTED WORKING CAPITAL:                                       │
+│  Reported working capital, less items sureties commonly discount: old       │
+│  receivables, related-party notes, inventory, prepaids, and                 │
+│  unsupported underbillings                                                  │
+│                                                                             │
 │  SINGLE JOB LIMIT:                                                          │
-│  Working Capital × 10 = Approximate single job capacity                     │
-│                                                                              │
-│  Example:                                                                    │
-│  Working Capital: $500,000                                                  │
-│  Single Job Limit: $500,000 × 10 = $5,000,000                              │
-│                                                                              │
-│  AGGREGATE LIMIT:                                                            │
-│  Single Job Limit × 2-3 = Approximate aggregate capacity                   │
-│                                                                              │
-│  Example:                                                                    │
-│  Single Job: $5,000,000                                                     │
-│  Aggregate: $10,000,000 - $15,000,000                                       │
+│  Adjusted Working Capital × about 10 (range 10-15)                          │
+│                                                                             │
+│  Example:                                                                   │
+│  Adjusted Working Capital: $500,000                                         │
+│  Single Job Limit: $500,000 × 10 = $5,000,000                               │
+│                                                                             │
+│  AGGREGATE LIMIT (test both; the LESSER governs):                           │
+│  Adjusted Working Capital × 10-20                                           │
+│  Net Worth × about 10                                                       │
+│                                                                             │
+│  Example (net worth $900,000):                                              │
+│  Working capital test: $5,000,000 - $10,000,000                             │
+│  Net worth test: $900,000 × 10 = $9,000,000                                 │
+│  Aggregate: about $5,000,000 - $9,000,000                                   │
 │                                                                              │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │                                                                              │
 │  FACTORS THAT INCREASE CAPACITY:                                            │
 │  • Strong personal guarantees with liquid assets                           │
 │  • Excellent track record                                                   │
-│  • CPA-audited financials                                                  │
+│  • CPA-audited financials                                                   │
 │  • Strong banking relationship                                              │
-│  • Conservative over-billing                                               │
+│  • Modest over-billing backed by cash                                       │
 │  • Experienced management team                                              │
 │                                                                              │
 │  FACTORS THAT DECREASE CAPACITY:                                            │
-│  • Under-billing (negative working capital impact)                         │
+│  • Large or unsupported under-billing (discounted by the surety)            │
 │  • Losses on financial statements                                          │
 │  • Limited experience at proposed project size                             │
 │  • Weak personal financial statements                                      │
@@ -486,7 +500,7 @@ Why: Indicates billing practices and cash management
 BONDING CAPACITY WORKSHEET:
 
 COMPANY: ABC Construction
-DATE: March 31, 2024
+DATE: March 31, 2026
 
 BALANCE SHEET SUMMARY:
 Current Assets:           $1,250,000
@@ -497,34 +511,43 @@ Total Assets:             $2,000,000
 Total Liabilities:        $1,100,000
 Net Worth:                  $900,000
 
-OWNER PERSONAL GUARANTEES:
+SURETY ADJUSTMENTS TO WORKING CAPITAL (illustrative):
+Reported Working Capital:   $500,000
+Less: AR over 90 days:      ($40,000)
+Less: Prepaid expenses:     ($20,000)
+Less: Unsupported underbillings: ($40,000)
+Adjusted Working Capital:   $400,000
+Adjusted Net Worth:         $800,000  ($900,000 - $100,000)
+
+OWNER PERSONAL SUPPORT:
 Owner 1 Net Worth:          $800,000
 Owner 2 Net Worth:          $400,000
 Combined Personal:        $1,200,000
-Usable (50-75%):           $700,000
-
-ADJUSTED WORKING CAPITAL:
-Company Working Capital:    $500,000
-Personal Contribution:      $700,000
-Adjusted WC:              $1,200,000
+Owners normally sign personal indemnity. It supports the surety's decision,
+but do NOT add personal net worth to company working capital and multiply
+it by 10. If the surety wants more capital, it may ask owners to put cash
+in or subordinate their loans to the company.
 
 CAPACITY ESTIMATES:
-Single Job (WC × 10):     $5,000,000  (Company only)
-                         $12,000,000  (With personal support)
+Single Job (Adj. WC × 10):       $4,000,000
+Aggregate, WC test (× 10-20):    $4,000,000 - $8,000,000
+Aggregate, net worth test (× 10): $8,000,000
+Planning estimate (Adj. WC × 15): $6,000,000
 
-Aggregate (Single × 2.5): $12,500,000 (Company only)
-                         $30,000,000  (With personal support)
-
-CURRENT BACKLOG:
-Project A (bonded):       $2,500,000  (50% complete)
-Project B (bonded):       $1,800,000  (75% complete)
-Project C (unbonded):       $500,000  (25% complete)
-Total Backlog:            $4,800,000
+CURRENT BACKLOG (work remaining, bonded AND unbonded):
+                    Contract    Complete   Remaining
+Project A (bonded)   $2,500,000    50%     $1,250,000
+Project B (bonded)   $1,800,000    75%       $450,000
+Project C (unbonded)   $500,000    25%       $375,000
+Total                $4,800,000            $2,075,000
 
 AVAILABLE AGGREGATE:
-Aggregate Limit:         $12,500,000
-Less Backlog:            ($4,800,000)
-Available:                $7,700,000
+Aggregate Planning Estimate:      $6,000,000
+Less Remaining Backlog:          ($2,075,000)
+Available:                        $3,925,000
+
+Ask your surety how it counts backlog: some use remaining cost to complete,
+others the full amount of bonds outstanding.
 
 ⚠️ These are estimates - actual capacity determined by surety
 ```
@@ -540,7 +563,10 @@ Available:                $7,700,000
 │                    FINANCIAL STATEMENT REQUIREMENTS                          │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  ANNUAL REVENUE       TYPICAL REQUIREMENT    BOND CAPACITY                  │
+│  ILLUSTRATIVE ONLY. There is no industry-wide revenue cut-off; each         │
+│  surety sets its own requirements. Ask before your year-end.                │
+│                                                                             │
+│  ANNUAL REVENUE       OFTEN REQUESTED        BOND PROGRAM                   │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │  Under $500K          Compiled               $100K - $500K single          │
 │  $500K - $2M          Compiled or Review     $500K - $2M single            │
@@ -554,19 +580,19 @@ Available:                $7,700,000
 │  COMPILED:                                                                   │
 │  • CPA presents management's numbers                                        │
 │  • No verification or testing                                               │
-│  • Lowest level of assurance                                               │
+│  • NO assurance is provided                                                 │
 │  • Lowest cost                                                              │
 │                                                                              │
 │  REVIEWED:                                                                   │
 │  • CPA performs analytical procedures                                       │
-│  • Limited testing and inquiries                                           │
-│  • Moderate level of assurance                                             │
+│  • Inquiries of management; no tests of controls or records                 │
+│  • Limited assurance                                                        │
 │  • Mid-range cost                                                           │
 │                                                                              │
 │  AUDITED:                                                                    │
 │  • CPA performs extensive testing                                          │
 │  • Verification of balances                                                │
-│  • Highest level of assurance                                              │
+│  • Reasonable (high, not absolute) assurance; the highest level             │
 │  • Highest cost                                                             │
 │                                                                              │
 │  ⚠️ Higher assurance level can improve bonding capacity!                   │
@@ -589,17 +615,17 @@ WHY:
 • Standard in the industry
 
 COMPLETED CONTRACT METHOD:
-• Generally NOT acceptable for bonding
+• Not a GAAP method under ASC 606, and generally NOT acceptable for bonding
 • Hides profitability issues
 • Cash basis even worse
-• May be OK for tax, not for bonding
+• May be allowed for tax (see your CPA), which is separate from bonding
 
 KEY GAAP REQUIREMENTS:
 • WIP schedule supporting revenue recognition
 • Over/under billing on balance sheet
 • Consistent application
 • Appropriate cost estimates
-• Loss recognition when identified
+• Full expected loss recognized when it becomes evident (ASC 605-35)
 ```
 
 ---
@@ -665,8 +691,8 @@ BONDING CAPACITY KILLERS:
    Example: $300K profit, $280K distribution = only $20K retained
    Fix: Limit distributions to what business can afford
 
-❌ AGGRESSIVE UNDER-BILLING
-   Problem: Reduces working capital, shows cash flow issues
+❌ LARGE UNDER-BILLING
+   Problem: Ties up cash, and the surety may exclude it from working capital
    Example: $500K more earned than billed = $500K financing customers
    Fix: Bill promptly and fully
 
@@ -711,6 +737,8 @@ Standard WIP Format for Sureties:
 │ TOTALS                             │$530,000│      │$650,000│$625,000│ $25K │
 └────────────────────────────────────┴───────┴──────┴───────┴───────┴───────┘
 
+Sign convention above: (parentheses) = overbilled, positive = underbilled.
+
 Additional columns sureties may want:
 • Start date / Expected completion
 • Bonded? (Yes/No and surety name)
@@ -729,9 +757,9 @@ RED FLAGS SURETIES WATCH FOR:
    Current estimate: 8% profit
    → Why did profit fade? Is it continuing?
 
-2. JOBS OVER 100% COMPLETE
-   Costs exceed original estimate
-   → Likely a loss situation
+2. JOBS AT OR OVER 100% OF ESTIMATED COST BUT NOT FINISHED
+   Costs have reached the estimate with work still to do
+   → The estimate is stale and a loss may be hiding
 
 3. SIGNIFICANT UNDER-BILLING
    Earned much more than billed
@@ -773,8 +801,9 @@ QBO REPORTS FOR SURETY PACKAGE:
    Customize: Fiscal year and YTD
    Export: PDF and Excel
 
-3. PROFIT AND LOSS BY CLASS
-   Navigation: Reports → Profit and Loss by Class
+3. PROFIT AND LOSS BY PROJECT (OR CLASS)
+   Navigation: Projects → open project → Project Reports, or
+               Reports → Profit and Loss by Class if you use classes for jobs
    Purpose: Shows profitability by project
    Critical for surety analysis
 
@@ -804,14 +833,17 @@ QBO REPORTS FOR SURETY PACKAGE:
 ```
 CREATING WIP SCHEDULE FROM QBO:
 
-Step 1: Run P&L by Class
-────────────────────────
-• Shows revenue and costs by project
-• This is your "costs to date" and "billings to date"
+Step 1: Run P&L by Project (or Class)
+────────────────────────────────
+• Set the date range to All Dates and the method to Accrual. A year-to-date
+  report misses prior-year costs and billings on jobs that span year-end
+• Shows billings and costs by project
+• This is your "costs to date" and "billings to date", as long as WIP
+  adjusting entries are not posted to the same project or class
 
 Step 2: Export to Excel
 ───────────────────────
-• Export the P&L by Class
+• Export the report
 • Organize by project
 
 Step 3: Add Contract Information
@@ -825,7 +857,7 @@ Step 4: Calculate WIP Elements
 ──────────────────────────────
 • % Complete = Costs to Date / Total Est. Cost
 • Earned Revenue = Contract × % Complete
-• Over/Under = Billed - Earned
+• Over/Under = Earned - Billed (positive = underbilled, negative = overbilled)
 
 Step 5: Format for Surety
 ─────────────────────────
@@ -904,10 +936,10 @@ TEMPLATE: See downloadable WIP template in /templates/
 │  • Performance Bond: Guarantee you'll complete work (100%)                 │
 │  • Payment Bond: Guarantee you'll pay subs/suppliers (100%)                │
 │                                                                              │
-│  CAPACITY RULES OF THUMB:                                                    │
-│  • Single Job = Working Capital × 10                                       │
-│  • Aggregate = Single Job × 2-3                                            │
-│  • Personal guarantees can increase capacity significantly                 │
+│  CAPACITY RULES OF THUMB:                                                   │
+│  • Single Job = Adjusted Working Capital × about 10                         │
+│  • Aggregate = lesser of Adjusted WC × 10-20 or Net Worth × about 10        │
+│  • Personal indemnity supports the program but is not working capital       │
 │                                                                              │
 │  KEY METRICS SURETIES EVALUATE:                                             │
 │  • Working Capital (Current Assets - Current Liabilities)                  │

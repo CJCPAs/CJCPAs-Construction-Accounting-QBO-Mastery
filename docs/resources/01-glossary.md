@@ -19,7 +19,7 @@ Money owed to you by customers for work completed or billed.
 *Example: $150,000 due from Smith Family for progress billing.*
 
 ### Accrual Accounting
-Recording revenue when earned and expenses when incurred, regardless of when cash changes hands. Required for proper construction accounting.
+Recording revenue when earned and expenses when incurred, regardless of when cash changes hands. Required for GAAP and for reliable job costing.
 *Example: Recording a $10,000 subcontractor bill when received (expense), even though payment is in 30 days.*
 
 ### AIA Forms
@@ -47,7 +47,7 @@ A financial statement showing assets, liabilities, and equity at a specific poin
 
 ### Billings in Excess of Costs
 A liability account showing when you've billed more than you've earned based on percentage of completion. Also called "overbilling."
-*Example: Job is 40% complete ($40,000 earned) but you've billed $55,000 = $15,000 billings in excess.*
+*Example: Job is 40% complete ($40,000 earned on a $100,000 contract) but you've billed $55,000 = $15,000 billings in excess.*
 
 ### Bond
 A guarantee from a surety company that you'll complete the work as contracted.
@@ -65,10 +65,10 @@ The additional costs on top of base wages, including payroll taxes, workers' com
 
 ### Capitalization
 Recording an expenditure as an asset on the balance sheet rather than expensing it immediately. Used for equipment and major purchases.
-*Example: A $75,000 backhoe is capitalized as a fixed asset and depreciated over 7 years.*
+*Example: A $75,000 backhoe is capitalized as a fixed asset and depreciated over the years you expect to use it. Tax depreciation follows separate IRS rules.*
 
 ### Cash Basis Accounting
-Recording revenue when cash is received and expenses when cash is paid. Not recommended for construction (use accrual instead).
+Recording revenue when cash is received and expenses when cash is paid. Not recommended for managing construction jobs (use accrual instead). Your tax return may still use it if you qualify.
 
 ### Change Order
 A written modification to the original construction contract, changing scope, price, or time.
@@ -78,38 +78,41 @@ A written modification to the original construction contract, changing scope, pr
 The complete list of accounts used to categorize financial transactions.
 
 ### Class
-A tracking dimension in QBO used to categorize transactions. Contractors use classes for jobs/projects.
+A tracking dimension in QBO used to categorize transactions. Best used for divisions, segments or types of work; use Projects for individual jobs. QBO Plus allows 40 classes and locations combined, Advanced is unlimited ([Intuit usage limits](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US)).
 
 ### Close the Books
 Restricting access to transactions in prior periods to prevent unauthorized changes.
 
 ### Completed Contract Method
-Recognizing all revenue and expenses when a project is substantially complete. (Alternative to percentage-of-completion.)
+Recognizing all revenue and expenses when a project is substantially complete. Allowed for tax in some cases (small contractors, home and some residential contracts). It is **not** a GAAP method under ASC 606.
+
+### Contract Asset / Contract Liability
+The ASC 606 terms for underbilling and overbilling. Each contract is shown net as one or the other. Retainage that still depends on more work or acceptance is included here, not in receivables.
 
 ### Cost Code
 A numbering system to categorize costs by type (labor, materials, equipment) and phase (foundation, framing, etc.).
 
 ### Cost in Excess of Billings
-An asset account showing when costs incurred exceed billings to date. Also called "underbilling."
-*Example: Costs of $80,000 incurred but only billed $60,000 = $20,000 costs in excess.*
+An asset account showing when revenue earned to date (costs plus estimated profit) exceeds billings to date. Full name: "Costs and Estimated Earnings in Excess of Billings." Also called "underbilling."
+*Example: Costs of $80,000 + estimated earnings of $20,000 = $100,000 earned. Billed $60,000 = $40,000 costs in excess.*
 
 ### Cost-to-Cost Method
 Calculating percentage of completion by dividing costs incurred to date by total estimated costs.
 *Formula: Costs to Date ÷ Total Estimated Costs = % Complete*
 
 ### Current Ratio
-Current Assets ÷ Current Liabilities. A measure of short-term liquidity. Target: 1.25 or higher.
+Current Assets ÷ Current Liabilities. A measure of short-term liquidity. Common target: 1.25 or higher.
 
 ---
 
 ## D
 
 ### Davis-Bacon Act
-Federal law requiring payment of prevailing wages on federal construction projects.
+Federal law requiring payment of prevailing wages on federal construction contracts over $2,000. Related laws extend it to many federally funded state and local projects.
 
 ### Depreciation
 Systematically allocating the cost of a fixed asset over its useful life.
-*Example: $60,000 equipment depreciated over 5 years = $12,000/year expense.*
+*Example: $60,000 equipment with no salvage value, depreciated straight-line over 5 years = $12,000/year expense.*
 
 ### Direct Costs
 Costs that can be directly attributed to a specific job, including labor, materials, subcontractors, and equipment used on that job.
@@ -181,7 +184,7 @@ Direct construction costs including labor, materials, equipment, and subcontract
 Costs that support construction but aren't directly tied to specific work, such as supervision, job site overhead, and general conditions.
 
 ### Invoice
-A bill from a vendor (what you receive) or a bill to a customer (what you send).
+A request for payment. In QBO, an **invoice** is what you send a customer; a **bill** is what you receive from a vendor.
 
 ---
 
@@ -206,7 +209,7 @@ A legal claim against property for unpaid work or materials.
 ### Lien Waiver
 A document releasing lien rights in exchange for payment.
 - **Conditional**: Becomes effective when payment clears
-- **Unconditional**: Effective immediately upon signing
+- **Unconditional**: Effective immediately upon signing, so never sign one before the money has cleared
 
 ### Location
 A tracking dimension in QBO used for branches, regions, or divisions.
@@ -216,13 +219,13 @@ A tracking dimension in QBO used for branches, regions, or divisions.
 ## M
 
 ### MACRS
-Modified Accelerated Cost Recovery System. The IRS-required depreciation method for tax purposes.
+Modified Accelerated Cost Recovery System. The general IRS depreciation system for tax purposes. Section 179 and bonus depreciation can speed it up.
 
 ### Matching Principle
-GAAP requirement to record expenses in the same period as the revenues they help generate.
+The idea that expenses are recorded in the same period as the revenues they help generate. Under current GAAP, job costs are expensed as incurred and revenue follows progress.
 
 ### Mechanic's Lien
-A lien placed on property by a contractor, subcontractor, or supplier for unpaid work or materials.
+A lien placed on property by a contractor, subcontractor, or supplier for unpaid work or materials. Deadlines are short and set by state law. Public property generally cannot be liened; unpaid subs and suppliers claim on the payment bond instead.
 
 ---
 
@@ -232,7 +235,7 @@ A lien placed on property by a contractor, subcontractor, or supplier for unpaid
 Revenue minus all costs and expenses (direct and overhead). Also called net income or bottom line.
 
 ### 1099
-IRS form reporting payments to independent contractors. 1099-NEC is required for payments of $600+ to non-corporate contractors.
+IRS forms reporting certain payments. Form 1099-NEC covers payments for services to independent contractors, generally those not taxed as corporations. The threshold is **$2,000 for payments made in 2026** and **$2,100 for 2027**; it was $600 through 2025 ([IRS Publication 15](https://www.irs.gov/publications/p15)). Some states may use a lower amount.
 
 ---
 
@@ -283,10 +286,10 @@ The process of verifying that records match (e.g., bank reconciliation compares 
 
 ### Retention/Retainage
 A percentage of each payment withheld until project completion.
-*Example: 10% retainage on $100,000 billing = $10,000 held, $90,000 paid.*
+*Example: 10% retainage on $100,000 billing = $10,000 held, $90,000 paid. Many states cap the percentage, so check yours.*
 
 ### Revenue Recognition
-The accounting rules for when to record revenue. Construction typically uses percentage-of-completion under ASC 606.
+The accounting rules for when to record revenue. Most construction contracts recognize revenue over time under ASC 606, usually measured by cost-to-cost (percentage-of-completion).
 
 ---
 
@@ -297,7 +300,7 @@ A breakdown of the contract price into component parts, used for progress billin
 *Example: Foundation: $50,000, Framing: $75,000, Roofing: $40,000, etc.*
 
 ### Section 179
-IRS provision allowing immediate deduction of qualifying asset purchases instead of depreciating.
+IRS provision allowing immediate deduction of qualifying asset purchases instead of depreciating. Limit: $2,560,000 for tax years beginning in 2026, reduced once purchases exceed $4,090,000 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)). Separately, bonus depreciation is 100% for qualifying property acquired after January 19, 2025.
 
 ### Soft Costs
 Non-construction costs like architectural fees, permits, financing, and legal. (Opposite of hard costs.)

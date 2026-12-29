@@ -50,7 +50,7 @@ Before you start, have ready:
 
 **HOW:**
 1. Log into QuickBooks Online
-2. Click **Banking** in the left navigation menu
+2. Go to **All apps** → **Accounting** → **Bank transactions** (older layouts call this **Banking** or **Transactions**; if your menu differs, type "bank transactions" in the search box)
 3. Click **Connect account** (or **Add account** if you have existing connections)
 
 ```
@@ -60,7 +60,7 @@ Before you start, have ready:
 │                                                                  │
 │  ☰ Dashboard                                                     │
 │                                                                  │
-│  💰 Banking  ◄─── Click here                                    │
+│  💰 Accounting > Bank transactions  ◄─── Click here             │
 │                                                                  │
 │  📊 Sales                                                        │
 │                                                                  │
@@ -92,11 +92,11 @@ Before you start, have ready:
 3. Contact your bank to ask if they support Intuit/QuickBooks connections
 4. As last resort, use manual import (CSV files)
 
-### Step 4: Enter Your Bank Credentials
+### Step 4: Sign In to Your Bank
 
 **HOW:**
-1. Enter your online banking username
-2. Enter your online banking password
+1. For many banks, QBO sends you to the *bank's own* sign-in page, where you approve access. QBO receives a token rather than your password
+2. For other banks, enter your online banking username and password in the QBO window
 3. Click **Continue** or **Sign in**
 
 ```
@@ -116,9 +116,11 @@ Before you start, have ready:
 ```
 
 **SECURITY NOTE:**
-- QBO uses bank-grade encryption
-- Your credentials are not stored by Intuit
-- Connection goes through secure third-party aggregators (Plaid, Yodlee)
+- Start the connection from inside QBO, never from a link in an email or text
+- Check the web address before typing a bank password
+- Where the bank allows it, use a login with view-only access for the feed
+- Never share a verification code with anyone who calls you
+- Intuit explains the current process in [Connect bank and credit card accounts](https://quickbooks.intuit.com/learn-support/en-us/help-article/banking/connect-bank-credit-card-accounts-quickbooks/L4yDAHMNH_US_en_US)
 
 ### Step 5: Complete Security Verification
 
@@ -194,7 +196,7 @@ For each connected account, QBO asks you to map it to a Chart of Accounts entry:
 
 QBO will ask how much transaction history to import:
 
-**Options:**
+**Options** (your bank sets how far back you can go):
 - Last 90 days (recommended for new setup)
 - Last 6 months
 - Last 12 months
@@ -221,11 +223,11 @@ WHY: Importing too much history creates a massive backlog
 
 ### What You'll See After Connection
 
-Once connected, go to **Banking** to see your bank feed:
+Once connected, go to **Bank transactions** to see your bank feed. Newer layouts label the tabs **Pending** and **Posted** instead of For Review and Categorized:
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────┐
-│  BANKING                                                                             │
+│  BANK TRANSACTIONS                                                                   │
 ├─────────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                      │
 │  Checking - Operating         Last updated: Today 8:15 AM        Balance: $45,678.90│
@@ -250,8 +252,8 @@ Once connected, go to **Banking** to see your bank feed:
 
 | Tab | Meaning | Action Needed |
 |-----|---------|---------------|
-| **For Review** | New transactions awaiting categorization | Categorize each one |
-| **Categorized** | Transactions you've accepted but not yet added | Click to add to books |
+| **For Review / Pending** | New transactions awaiting categorization | Categorize each one |
+| **Categorized / Posted** | Transactions already added or matched, so they **are in your books** | None, unless you need to undo one |
 | **Excluded** | Transactions you've marked to ignore | None (review periodically) |
 | **Recognized** | QBO auto-matched based on rules | Review and accept |
 
@@ -287,6 +289,8 @@ For each bank transaction, you have three choices:
 - No existing invoice, bill, or expense for this transaction
 - It's a new expense not yet recorded
 - It's a new deposit not yet recorded
+
+**Do NOT use Add for a customer payment on an invoice.** The invoice already recorded the income. Adding the deposit as income counts it twice and leaves the invoice showing unpaid. Match it instead.
 
 **HOW to Add an Expense:**
 1. Click on the transaction
@@ -354,7 +358,9 @@ QBO suggests:
 **Use When:**
 - Moving money between your bank accounts
 - Owner contributions or distributions (to/from equity)
-- Loan proceeds or payments (to/from liability)
+- Loan proceeds (to a liability account)
+
+**Loan payments are not simple transfers.** Split each payment between principal (reduces the loan liability) and interest (70500 Interest Expense), using the lender's statement.
 
 **HOW to Record a Transfer:**
 1. Click on the transaction
@@ -396,7 +402,7 @@ QBO auto-categorizes based on your rules:
 ### Creating a Bank Rule
 
 **HOW:**
-1. Go to **Banking** → **Rules** (or use gear icon)
+1. Go to **Bank transactions** → **Rules**
 2. Click **New rule**
 3. Set up the rule:
 
@@ -428,6 +434,8 @@ QBO auto-categorizes based on your rules:
 └─────────────────────────────────────────────────────────────────┘
 ```
 
+**Be careful with auto-add.** It posts to your books with no review. Use it only for predictable, low-risk overhead, never for job costs, and review what it posted every month.
+
 ### Recommended Rules for Construction Companies
 
 | Rule Name | Bank Text Contains | Category | Customer |
@@ -436,7 +444,7 @@ QBO auto-categorizes based on your rules:
 | Phone | ATT, VERIZON, TMOBILE | 63300 Telephone | (blank) |
 | Fuel - Non Job | SHELL, CHEVRON, EXXON | 62200 Fuel - Non-Job | (blank) |
 | Office Supplies | STAPLES, OFFICE DEPOT | 63100 Office Supplies | (blank) |
-| Insurance | STATE FARM, NATIONWIDE | 64000 Insurance | (blank) |
+| Insurance | STATE FARM, NATIONWIDE | 64000 Insurance (use prepaid if you pay an annual premium) | (blank) |
 
 **For Job-Specific Vendors:**
 Be careful with rules for job costs - you may need to assign different customers each time. Consider rules that pre-fill the vendor but let you choose the customer.
@@ -498,14 +506,14 @@ Reconciliation ensures your QBO balance matches your actual bank balance. It cat
 |-------|-------|----------|
 | **Connection error** | Bank changed security | Disconnect and reconnect |
 | **No transactions downloading** | Account not linked properly | Check account mapping |
-| **Duplicate transactions** | Manual + bank feed entry | Delete duplicate, set rule to match |
+| **Duplicate transactions** | Manual + bank feed entry | **Match** the feed line to the entry already in QBO. If the same bank line downloaded twice, **exclude** the extra feed line. Never delete a reconciled transaction |
 | **"Action Required"** | Bank needs re-authentication | Click to re-enter credentials |
 | **Transactions from wrong account** | Mapping error | Update account mapping |
 
 ### Refreshing a Stuck Connection
 
 **HOW:**
-1. Go to **Banking**
+1. Go to **Bank transactions**
 2. Click on the account with issues
 3. Click the **Update** button (or pencil icon → **Edit sign-in info**)
 4. Re-enter credentials if prompted
@@ -519,7 +527,7 @@ Reconciliation ensures your QBO balance matches your actual bank balance. It cat
 - Bank migrated to new system
 
 **HOW:**
-1. Go to **Banking**
+1. Go to **Bank transactions**
 2. Click pencil icon next to account
 3. Click **Disconnect this account on save**
 4. Save
@@ -550,6 +558,8 @@ Reconciliation ensures your QBO balance matches your actual bank balance. It cat
 - [ ] Missing expected deposits
 - [ ] Checks cleared out of sequence
 - [ ] Unusual transfers
+
+**If you suspect fraud, call the bank the same day** using the number on your card or statement. Business accounts usually have much shorter reporting windows and weaker protection than personal accounts. Ask about positive pay and ACH blocks.
 
 ---
 

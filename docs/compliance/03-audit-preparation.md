@@ -2,7 +2,7 @@
 
 ## Overview
 
-Construction companies face multiple types of audits: CPA financial audits, surety (bonding company) audits, bank audits, insurance audits, and government compliance audits. Each requires different documentation and has different focus areas.
+Construction companies face multiple types of reviews of their books: CPA financial statement engagements, surety (bonding company) underwriting reviews, bank reviews, insurance audits, and government compliance audits. People call all of these "audits," but only the CPA financial statement audit results in an audit opinion. Each requires different documentation and has different focus areas.
 
 This guide prepares you for any audit scenario and helps you maintain "audit-ready" books year-round.
 
@@ -16,7 +16,7 @@ This guide prepares you for any audit scenario and helps you maintain "audit-rea
 |------------|--------------|-----------|---------------|
 | **CPA Financial Audit** | External CPA firm | Annual (if required) | Overall financial statements |
 | **CPA Review** | External CPA firm | Annual (common) | Limited assurance on financials |
-| **CPA Compilation** | External CPA firm | Annual | No assurance, just formatting |
+| **CPA Compilation** | External CPA firm | Annual | No assurance; CPA presents management's numbers |
 | **Surety/Bonding Audit** | Bonding company or their CPA | Annual + as needed | WIP, financial strength, backlog |
 | **Bank Audit** | Bank or their consultant | Annual + covenants | Collateral, financial ratios |
 | **Insurance Audit** | Insurance company | Annual | Payroll verification |
@@ -111,7 +111,8 @@ LEVEL OF ASSURANCE SPECTRUM
 │  │     • Mailing address                                                    │   │
 │  │ □ Subsequent collections (payments received after year-end)              │   │
 │  │ □ Bad debt write-off detail and approval                                 │   │
-│  │ □ Allowance for doubtful accounts calculation                            │   │
+│  │ □ Allowance for credit losses calculation (receivables and               │   │
+│  │   contract assets; ASC 326)                                              │   │
 │  │ □ Credit memos issued detail                                             │   │
 │  │ □ Retention receivable schedule by job                                   │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
@@ -226,20 +227,22 @@ Bonding companies are guaranteeing your performance on contracts. They want to k
 2. **Do you have adequate working capital?** - Can you fund projects?
 3. **Are your estimates reliable?** - Do jobs come in at estimated costs?
 4. **What's your backlog?** - How much work do you have under contract?
-5. **Are you over-billed?** - Concerning cash flow pattern?
+5. **Are you over- or under-billed?** - Is overbilling backed by cash? Are underbillings supported?
 6. **Any problem jobs?** - Jobs losing money?
 
 ### Key Surety Metrics
 
-| Metric | Formula | Target Range |
+| Metric | Formula | Common Rule of Thumb |
 |--------|---------|--------------|
 | **Working Capital** | Current Assets - Current Liabilities | Positive, growing |
 | **Current Ratio** | Current Assets ÷ Current Liabilities | > 1.3 |
-| **Debt to Equity** | Total Debt ÷ Total Equity | < 3.0 |
+| **Debt to Equity** | Total Liabilities ÷ Total Equity | < 3.0 |
 | **Gross Profit Margin** | Gross Profit ÷ Revenue | 15-25% typical |
 | **Backlog to Equity** | Backlog ÷ Equity | < 10-15x |
 | **Overhead Ratio** | Overhead ÷ Revenue | < 10% |
 | **Revenue per Employee** | Revenue ÷ Employees | Industry benchmarks |
+
+These ranges are general guides, not published standards. Each surety sets its own, and margins vary widely by trade.
 
 ### Surety Audit Package
 
@@ -320,8 +323,8 @@ Bonding companies are guaranteeing your performance on contracts. They want to k
 
 | Red Flag | Why It Concerns Sureties | How to Address |
 |----------|--------------------------|----------------|
-| **Heavy over-billing** | Front-loading, cash problems | Bill accurately per % complete |
-| **Large under-billing** | Financing owner's project | Bill promptly for work completed |
+| **Heavy over-billing without cash** | Front-loading; cash already spent on other jobs | Bill to the schedule of values and keep job cash on hand |
+| **Large under-billing** | Financing owner's project; may hide fade or unapproved change orders | Bill promptly, document support for each underbilled job |
 | **Negative gross profit jobs** | Losing money | Explain circumstances, show recovery plan |
 | **Declining working capital** | Can't fund operations | Build cash reserves |
 | **Excessive debt** | Over-leveraged | Pay down debt |
@@ -432,7 +435,7 @@ Banks want to know if their loan is secure. They focus on:
 │  │ □ State unemployment reports (all quarters)                              │   │
 │  │ □ Payroll registers by employee                                          │   │
 │  │ □ Year-end W-2 summary                                                   │   │
-│  │ □ Overtime breakdown (may be excluded from premium calculation)          │   │
+│  │ □ Overtime breakdown (many states exclude the premium portion)           │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
 │  CLASSIFICATION SUPPORT                                                          │
@@ -472,7 +475,7 @@ Banks want to know if their loan is secure. They focus on:
 
 **What They Review:**
 - Total revenue by category
-- Subcontractor costs (usually deducted)
+- Subcontractor costs (insured subs are usually rated separately at a lower rate, so keep their certificates; uninsured subs may be charged like your own payroll)
 - Payroll (some policies)
 
 ---
@@ -481,7 +484,7 @@ Banks want to know if their loan is secure. They focus on:
 
 ### Certified Payroll Audits
 
-**When Required:** Government/public works projects with prevailing wage requirements
+**When Required:** Government/public works projects with prevailing wage requirements. Federal Davis-Bacon rules apply to construction contracts over $2,000; state thresholds differ ([DOL state table](https://www.dol.gov/agencies/whd/state/prevailing-wages)). The federal form is [WH-347](https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/wh347.pdf) (Rev. January 2025). The form is optional; the weekly payroll information is not.
 
 **What's Reviewed:**
 - Certified payroll reports accuracy
@@ -556,7 +559,7 @@ Banks want to know if their loan is secure. They focus on:
 ```
 📁 Financial Records
 ├── 📁 Bank Statements & Reconciliations
-│   ├── 📁 2024
+│   ├── 📁 2026
 │   │   ├── 01-January
 │   │   ├── 02-February
 │   │   └── ... (by month)
@@ -577,9 +580,9 @@ Banks want to know if their loan is secure. They focus on:
 │   │   ├── Pay Applications
 │   │   └── Job Cost Reports
 └── 📁 Annual Audits
-    ├── 📁 2024 CPA Audit
-    ├── 📁 2024 Surety Package
-    └── 📁 2024 WC Audit
+    ├── 📁 2026 CPA Audit
+    ├── 📁 2026 Surety Package
+    └── 📁 2026 WC Audit
 ```
 
 ---
@@ -592,7 +595,7 @@ Banks want to know if their loan is secure. They focus on:
 |--------------|------------|
 | **Unrecorded liabilities** | Cut-off procedures, review January bills |
 | **Unsupported WIP estimates** | Monthly PM meetings, document basis |
-| **Related party transactions** | Disclose all, document at arm's length |
+| **Related party transactions** | Disclose all, keep signed agreements; do not claim "arm's length" terms unless you can support it |
 | **Revenue recognition errors** | Understand ASC 606, consistent application |
 | **Fixed asset additions** | Keep all invoices, maintain detailed records |
 

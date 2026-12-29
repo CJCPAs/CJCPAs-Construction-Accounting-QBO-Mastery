@@ -9,7 +9,9 @@ Change orders are modifications to the original construction contract—changes 
 - Unapproved work is a major source of disputes
 - Change order margin often differs from original contract margin
 
-This chapter provides a complete system for managing change orders in QBO.
+This chapter provides a system for managing change orders in QBO.
+
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
 
 ---
 
@@ -47,7 +49,7 @@ This chapter provides a complete system for managing change orders in QBO.
 │  │ Formal change order proposal prepared                                            ││
 │  │ Pricing detailed: Labor + Materials + Equipment + OH&P                           ││
 │  │ Schedule impact documented                                                       ││
-│  │ Submitted to owner/architect                                                     ││
+│  │ Submitted to owner/architect by the contract's notice deadline                   ││
 │  └─────────────────────────────────────────────────────────────────────────────────┘│
 │                              │                                                       │
 │                              ▼                                                       │
@@ -103,7 +105,7 @@ Not all change orders are equal. Your tracking system must distinguish:
 | **Proposed** | No | No | Yes (separate) |
 | **Pending** | No | No | Yes (separate) |
 | **Approved** | Yes | Yes | Yes |
-| **Rejected** | No | No | Stop tracking |
+| **Rejected** | No | No | Stop the extra work. Keep cost records if you may dispute it |
 | **Complete** | Yes (if not fully billed) | Yes | Yes |
 
 ### The Danger of Pending Change Orders
@@ -122,7 +124,9 @@ Contractor: "But we already did the work!"
 RESULT: $25,000 unbillable cost
 ```
 
-**Best Practice**: Never bill for unapproved change orders. Track costs separately until approved.
+**Best Practice**: Do not bill for unapproved change orders unless the contract allows it (for example, under a construction change directive). Track costs separately until approved.
+
+⚠️ **Watch the notice clock.** Most contracts set a short deadline, sometimes only days, to give written notice of a change or claim. Missing it can cost you the right to be paid even when you are right.
 
 ---
 
@@ -143,16 +147,13 @@ RESULT: $25,000 unbillable cost
 
 | Account # | Name | Type | Purpose |
 |-----------|------|------|---------|
-| 51000 | Change Order Costs | COGS | Direct costs on COs |
-| 51010 | ↳ CO - Labor | COGS | Labor on COs |
-| 51020 | ↳ CO - Materials | COGS | Materials on COs |
-| 51030 | ↳ CO - Subcontractors | COGS | Sub costs on COs |
+| 56000 | Change Order Costs | COGS | Direct costs on COs |
+| 56010 | ↳ CO - Labor | COGS | Labor on COs |
+| 56020 | ↳ CO - Materials | COGS | Materials on COs |
+| 56030 | ↳ CO - Subcontractors | COGS | Sub costs on COs |
+| 56900 | ↳ CO - Pending | COGS | Costs on changes not yet approved |
 
-**Asset Account (for Pending COs):**
-
-| Account # | Name | Type | Purpose |
-|-----------|------|------|---------|
-| 14000 | Pending Change Order Costs | Other Current Assets | Costs incurred on unapproved COs |
+(56000 is used so these do not collide with 51000 Direct Materials in the [Chart of Accounts Templates](../templates/09-chart-of-accounts.md).)
 
 ### Products/Services for Change Orders
 
@@ -168,7 +169,7 @@ RESULT: $25,000 unbillable cost
 
 ### Change Order Log (External to QBO)
 
-QBO doesn't have native change order tracking. Maintain a log in Excel:
+QBO Simple Start, Essentials and Plus have no native change order tracking. QBO **Advanced** has included change orders since August/September 2026 ([Intuit](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/)). On any plan, a log like this one is still useful for pending and rejected items:
 
 ```
 CHANGE ORDER LOG
@@ -214,20 +215,17 @@ Track costs the same as base contract work, using your change order accounts.
 ### For Pending Change Orders (Critical!)
 
 **The Accounting Problem:**
-You've incurred real costs, but can't recognize revenue until approved.
+You've incurred real costs, but the added revenue may not be recognizable yet.
 
-**Solution**: Track costs in a separate asset account.
+**Solution**: Expense the costs to the job as incurred, in a separate COGS sub-account, so they are visible but not hidden.
 
 **HOW:**
 
-**Method 1: Direct to Asset Account**
-
-When entering costs for pending COs:
-
 1. Create Bill or Expense
-2. Use Account (not Product/Service): 14000 Pending Change Order Costs
+2. Use account 56900 CO - Pending (or an item mapped to it)
 3. Add memo: "Pending CO #3 - Rock removal labor"
 4. Assign to Customer (project)
+5. At month-end, review 56900 and follow up on approval status
 
 **When CO is Approved - Reclassify:**
 
@@ -238,21 +236,12 @@ Memo: Reclassify Pending CO #3 to approved - Rock removal
 
 Account                            Debit      Credit    Customer
 ────────────────────────────────────────────────────────────────────────
-51000 Change Order Costs          $18,000               ABC Office
-  14000 Pending CO Costs                     $18,000    ABC Office
+56000 Change Order Costs          $18,000               ABC Office
+  56900 CO - Pending                         $18,000    ABC Office
 ────────────────────────────────────────────────────────────────────────
 ```
 
-**Method 2: Track in COGS with Sub-Account**
-
-Some prefer keeping all costs in COGS but separating:
-
-| Account | Purpose |
-|---------|---------|
-| 51000 Change Order Costs - Approved | Costs on approved COs |
-| 51900 Change Order Costs - Pending | Costs on unapproved COs |
-
-At month-end, review 51900 and follow up on approval status.
+⚠️ **Do not park these costs on the balance sheet.** Some contractors hold pending change order costs in an asset account until approval. Work already performed on an over-time contract is generally a cost of the period (ASC 340-40-25-8). Holding it as an asset overstates profit and working capital, and the whole amount hits at once if the owner says no. Sureties and auditors look for this.
 
 ---
 
@@ -346,25 +335,35 @@ Total Est. Cost:        $1,214,450  (+$14,450)
 Est. Gross Profit:        $302,550  (+$2,550)
 Costs to Date:            $414,200  (+$14,200 from CO work)
 % Complete:               34.1%     (recalculated)
-Earned Revenue:           $517,300  (recalculated)
+Earned Revenue:           $517,388  (recalculated, using unrounded %)
 ```
 
 ### Pending COs and WIP
 
-**WHY Pending COs Are Excluded from WIP:**
+**Revenue side.** ASC 606 looks at whether the change is enforceable, not only whether a form is signed (ASC 606-10-25-10 and 25-11, paraphrased):
 
-> **GAAP Principle**: Revenue recognition requires a valid contract. Pending change orders are not contractually enforceable, therefore no revenue can be recognized.
+| Situation | Add to contract price? |
+|-----------|------------------------|
+| Scope and price both approved | Yes, in full |
+| Scope approved (in writing, orally, or by custom), price still open | Estimate the price, but include only what is **probable** not to be reversed later |
+| Scope not approved, no enforceable right | No. $0 until approved |
 
-**Proper Treatment:**
-- Contract Price: Original contract only
-- Costs: Exclude pending CO costs from % complete calculation
-- Disclosure: Note pending COs in WIP schedule footer
+Many contractors use a simpler, conservative rule for monthly reports: $0 until signed. That is a fine house policy, but your CPA may need to adjust it for GAAP statements.
+
+**Cost side.** Costs do **not** wait for approval:
+- Costs incurred: include pending CO costs once the work is performed
+- Total estimated cost: include the full cost of any changed work you will have to perform
+- Contract price: unchanged until the revenue test above is met
+- Disclosure: note pending COs in the WIP schedule footer
+
+Leaving pending costs off the schedule hides a possible loss. If adding them pushes total estimated cost above the contract price, book the loss provision described in [WIP Schedules](./04-wip-schedules.md).
 
 ```
 WIP SCHEDULE FOOTER:
 
-Note: The following change orders are pending approval and 
-excluded from contract values and earned revenue calculations:
+Note: The following change orders are pending approval. Their price
+is excluded from contract value; costs incurred are included in
+costs to date and in total estimated cost:
 
   CO #3 - Rock Removal: Proposed $25,000, Costs incurred $18,000
   CO #4 - Ceiling Height: Proposed $8,500, Costs incurred $0
@@ -406,15 +405,17 @@ As of: March 31, 2024
 COMPARISON:
 Base Contract Margin:     20.0%
 Change Order Margin:      21.7%
-Variance:                 +1.7%  (COs are more profitable)
+Variance:                 +1.7%
 ```
+
+**Read this with care:** the revenue is the full approved price, while the cost is cost *to date*. CO #2 is only 50% billed, so its 29.2% margin will shrink if more cost is coming. Use estimated **final** cost for any CO still in progress.
 
 ### Red Flags in CO Profitability
 
 | Indicator | Problem | Action |
 |-----------|---------|--------|
 | CO margin < Base margin | Underpricing COs | Review estimating process |
-| CO margin negative | Losing money on COs | Stop work, renegotiate |
+| CO margin negative | Losing money on COs | Review pricing and give notice of any added cost. Do **not** stop work without legal advice; many contracts require you to keep working during a dispute |
 | High CO volume, low margin | Scope creep issues | Review change control process |
 | No COs on complex project | Likely untracked changes | Audit for missing COs |
 
@@ -430,6 +431,8 @@ If verbal authorization is given:
 1. Document the conversation in writing
 2. Send email confirming: "Per our conversation, we will proceed with [work] while the formal CO is processed."
 3. Get written acknowledgment before significant spending
+
+If the owner *directs* the work but will not sign, many contracts oblige you to proceed. Follow the contract's written notice steps, record costs daily, and call your construction attorney early.
 
 ### Pricing Change Orders
 
@@ -452,6 +455,8 @@ Markup:
 ─────────────────────────────────────────
 TOTAL CHANGE ORDER:             $XX,XXX
 ```
+
+These percentages are examples. Many contracts cap change order markup or set separate rates for your own work and for subs' work, so check yours first.
 
 **WHY Standard Markup:**
 - Consistent pricing builds trust
@@ -494,9 +499,7 @@ For every change order, maintain:
 - Disclose in financial statement notes
 
 **When to Recognize:**
-Only when:
-1. Dispute is resolved in your favor, OR
-2. Resolution is probable and amount is estimable (requires strong documentation)
+Only when you have an enforceable right to payment **and** it is probable that including the amount will not lead to a significant reversal of revenue later (ASC 606-10-32-11). That takes strong documentation, and usually a legal opinion, before the dispute is settled. Costs of the disputed work are expensed as incurred either way.
 
 ---
 
@@ -544,6 +547,7 @@ Only when:
 
 ### When Change is Identified:
 - [ ] Document the change in writing
+- [ ] Send contract notice before the deadline
 - [ ] Assign CO number
 - [ ] Begin cost estimate
 - [ ] Log in change order register
@@ -571,7 +575,7 @@ Only when:
 ### Upon Rejection:
 - [ ] Document rejection in writing
 - [ ] Status: REJECTED in log
-- [ ] Stop any work in progress
+- [ ] Check the contract before stopping work; it may require you to proceed under protest
 - [ ] Evaluate dispute options if applicable
 
 ---

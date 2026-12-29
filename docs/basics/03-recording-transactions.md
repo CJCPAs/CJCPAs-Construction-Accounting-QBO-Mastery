@@ -35,6 +35,8 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 
 ---
 
+> **Menu names:** the **+ Create** button was labeled **+ New** in older layouts.
+
 ## Part 1: Recording Expenses
 
 ### Method 1: Enter a Bill (For Invoices You'll Pay Later)
@@ -54,7 +56,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 **STEP-BY-STEP:**
 
 1. **Navigate to Bills**
-   - Go to **+ New** → **Bill**
+   - Go to **+ Create** → **Bill**
    
 2. **Fill in Header Information**
 ```
@@ -122,7 +124,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 **STEP-BY-STEP:**
 
 1. **Navigate to Expense**
-   - Go to **+ New** → **Expense**
+   - Go to **+ Create** → **Expense**
 
 2. **Fill in Payment Information**
 ```
@@ -174,7 +176,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 **STEP-BY-STEP:**
 
 1. **Navigate to Check**
-   - Go to **+ New** → **Check**
+   - Go to **+ Create** → **Check**
 
 2. **Fill in Check Details**
 ```
@@ -212,7 +214,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 **STEP-BY-STEP:**
 
 1. **Navigate to Invoice**
-   - Go to **+ New** → **Invoice**
+   - Go to **+ Create** → **Invoice**
 
 2. **Fill in Header Information**
 ```
@@ -220,7 +222,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 │                                  INVOICE                                             │
 ├─────────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                      │
-│  Customer: [Smith Residence ▼]                                                       │
+│  Customer: [Johnson (Owner) ▼]                                                       │
 │                                                                                      │
 │  Project: [2024-015-Johnson-Kitchen ▼]  ◄── CRITICAL: Select project                │
 │                                                                                      │
@@ -274,7 +276,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
    - Verify math
 
 6. **Save and Send**
-   - **Save and close**: Save draft
+   - **Save and close**: Records the invoice. It posts to A/R and income right away, even if you never send it
    - **Save and send**: Email to customer
    - **Print or preview**: Create PDF
 
@@ -288,7 +290,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 **STEP-BY-STEP:**
 
 1. **Navigate to Receive Payment**
-   - Go to **+ New** → **Receive Payment**
+   - Go to **+ Create** → **Receive Payment**
 
 2. **Fill in Payment Details**
 ```
@@ -296,7 +298,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 │                              RECEIVE PAYMENT                                         │
 ├─────────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                      │
-│  Customer: [Smith Residence ▼]                                                       │
+│  Customer: [Johnson (Owner) ▼]                                                       │
 │                                                                                      │
 │  Payment date: [04/10/2024]                                                          │
 │  Payment method: [Check ▼]                                                          │
@@ -316,7 +318,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 ├─────────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                      │
 │  ☑  Invoice #1045  03/31/24  Due 04/30/24  $15,300.00  Payment: [$15,300.00]       │
-│  ☐  Invoice #1032  02/28/24  Due 03/30/24   $8,500.00  Payment: [$0.00]            │
+│  ☐  Invoice #1032  02/28/24  Due 03/29/24   $8,500.00  Payment: [$0.00]            │
 │                                                                                      │
 │  Amount to apply: $15,300.00                                                         │
 │  Amount to credit: $0.00                                                             │
@@ -333,10 +335,12 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 - Moving from Undeposited Funds to bank
 - Recording actual bank deposit
 
+The holding account is **Undeposited Funds** (some screens say **Payments to deposit**). Group only the payments that reach the bank as **one** amount. Below, the two checks go in together. The ACH arrived on its own, so leave it out and record it as a separate deposit.
+
 **STEP-BY-STEP:**
 
 1. **Navigate to Bank Deposit**
-   - Go to **+ New** → **Bank Deposit**
+   - Go to **+ Create** → **Bank Deposit**
 
 2. **Select Payments to Include**
 ```
@@ -351,18 +355,19 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 │  SELECT PAYMENTS TO DEPOSIT                                                          │
 │  ──────────────────────────────────────────────────────────────────────────────────  │
 │                                                                                      │
-│  ☑  04/10  Smith Residence      Payment      Check #5678      $15,300.00            │
+│  ☑  04/10  Johnson (Owner)      Payment      Check #5678      $15,300.00            │
 │  ☑  04/10  Johnson Commercial   Payment      Check #9012       $8,500.00            │
-│  ☑  04/09  ABC Corporation      Payment      ACH              $25,000.00            │
+│  ☐  04/09  ABC Corporation      Payment      ACH              $25,000.00            │
 │                                                                                      │
 │  ──────────────────────────────────────────────────────────────────────────────────  │
-│  SELECTED PAYMENTS TOTAL:                                      $48,800.00            │
+│  SELECTED PAYMENTS TOTAL:                                      $23,800.00            │
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 3. **Add Cash/Other Items (if any)**
    - Add any cash received
    - Add any items not previously recorded
+   - Do not type a customer payment here if there is an open invoice. Use Receive Payment first, or the income is counted twice
 
 4. **Save**
    - Creates single deposit matching your bank statement
@@ -381,7 +386,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 **STEP-BY-STEP:**
 
 1. **Navigate to Pay Bills**
-   - Go to **+ New** → **Pay Bills**
+   - Go to **+ Create** → **Pay Bills**
 
 2. **Select Bills to Pay**
 ```
@@ -409,6 +414,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
    - **Print later**: Generate checks to print
    - **Check no.**: Enter manual check number
    - **ACH/Online**: Record electronic payment
+   - Recording a payment does not send money unless you use a bill payment service
 
 4. **Save and Print/Pay**
 
@@ -444,7 +450,7 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 **STEP-BY-STEP:**
 
 1. **Navigate to Journal Entry**
-   - Go to **+ New** → **Journal Entry**
+   - Go to **+ Create** → **Journal Entry**
 
 2. **Fill in the Entry**
 ```
@@ -458,8 +464,8 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 │  ──────────────────────────────────────────────────────────────────────────────────  │
 │  #  │ ACCOUNT                  │ DEBITS    │ CREDITS   │ DESCRIPTION  │ CUSTOMER    │
 │  ──────────────────────────────────────────────────────────────────────────────────  │
-│  1  │ 50420 Equipment - Owned  │ $2,500.00 │           │ Excavator    │ Johnson Kit │
-│  2  │ 60430 Depreciation Exp   │           │ $2,500.00 │ Offset       │             │
+│  1  │ 54100 Equipment - Owned  │ $2,500.00 │           │ Excavator    │ Johnson Kit │
+│  2  │ 62600 Depreciation Exp   │           │ $2,500.00 │ Offset       │             │
 │  ──────────────────────────────────────────────────────────────────────────────────  │
 │                                 $2,500.00   $2,500.00   ◄── Must balance!            │
 │                                                                                      │
@@ -475,6 +481,8 @@ This chapter provides detailed, step-by-step instructions for recording every ty
 - Attach supporting documentation
 
 ### Common Construction Journal Entries
+
+**Before posting WIP entries (1 and 2):** the amounts are the *change* needed to bring each account to the balance on this month's WIP schedule. If last month's entry was not reversed, post only the difference. Posting the full balance every month counts the same revenue twice.
 
 **1. WIP Adjustment (Under-billing)**
 ```
@@ -492,11 +500,12 @@ Memo: WIP adjustment per schedule dated 3/31/24
 
 **3. Equipment Allocation**
 ```
-Dr. 50420 Equipment - Owned              $3,500  [Johnson Kitchen]
-Dr. 50420 Equipment - Owned              $2,000  [Smith Addition]
-    Cr. 60430 Equipment Depreciation                $5,500
+Dr. 54100 Equipment - Owned              $3,500  [Johnson Kitchen]
+Dr. 54100 Equipment - Owned              $2,000  [Smith Addition]
+    Cr. 62600 Depreciation - Equipment                $5,500
 Memo: Monthly equipment allocation per usage log
 ```
+This moves equipment cost already in overhead onto the jobs. If you charge more than the overhead recorded, credit an equipment cost applied account instead and review the difference.
 
 **4. Depreciation Entry**
 ```

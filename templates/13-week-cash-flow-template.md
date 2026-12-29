@@ -4,6 +4,8 @@
 
 Use this template to forecast cash flow for the next 13 weeks. Copy into Excel or Google Sheets for automatic calculations.
 
+Enter receipts **net of retainage** (cash you will actually get) in the week you expect the money, not the week you bill. Put retainage on its own line when it is due.
+
 ---
 
 ## Company Information
@@ -59,7 +61,7 @@ MINIMUM CASH TARGET: $____________________
 
 ### Week 8-13
 
-| Line Item | Week 8 | Week 9 | Week 10 | Week 11 | Week 12 | Week 13 | TOTAL |
+| Line Item | Week 8 | Week 9 | Week 10 | Week 11 | Week 12 | Week 13 | TOTAL (Wks 1-13) |
 |-----------|--------|--------|---------|---------|---------|---------|-------|
 | **Week Ending Date** | ___/___/___ | ___/___/___ | ___/___/___ | ___/___/___ | ___/___/___ | ___/___/___ | |
 | | | | | | | | |
@@ -132,7 +134,7 @@ MINIMUM CASH TARGET: $____________________
 | Rent | $3,500 | 1st | Week varies |
 | Insurance | $8,500 | 15th | Week varies |
 | Loan Payment | $5,000 | 20th | Week varies |
-| Utilities | $1,200 | Various | $300/week avg |
+| Utilities | $1,200 | Various | about $277/week avg ($1,200 × 12 ÷ 52) |
 | | | | |
 
 ### Variable Disbursements
@@ -140,7 +142,7 @@ MINIMUM CASH TARGET: $____________________
 | Category | This Period Estimate | Timing | Based On |
 |----------|---------------------|--------|----------|
 | Materials | $45,000 | As invoiced | Job schedules |
-| Subcontractors | $80,000 | After collection | Pay-when-paid |
+| Subcontractors | $80,000 | By contract and state prompt pay law | Do not assume you can wait for the owner to pay |
 | Equipment Rental | $12,000 | Monthly | Rental agreements |
 | | | | |
 

@@ -26,7 +26,7 @@ CONSTRUCTION INSURANCE TYPES
 │  ┌───────────────────────────────────────────────────────────────────────────┐  │
 │  │ WORKERS' COMPENSATION (WC)                                                │  │
 │  │ • Employee injury coverage                                                │  │
-│  │ • State-mandated (most states)                                            │  │
+│  │ • Mandatory in most states (optional for most private employers in Texas)  │  │
 │  │ • Rates vary by classification                                            │  │
 │  │ • Experience modification factor (EMR)                                    │  │
 │  └───────────────────────────────────────────────────────────────────────────┘  │
@@ -44,7 +44,7 @@ CONSTRUCTION INSURANCE TYPES
 │  ┌───────────────────────────────────────────────────────────────────────────┐  │
 │  │ PROFESSIONAL LIABILITY (E&O) - Design-Build                               │  │
 │  │ • Errors & omissions in design                                            │  │
-│  │ • Required for design-build                                               │  │
+│  │ • Commonly required for design-build                                      │  │
 │  └───────────────────────────────────────────────────────────────────────────┘  │
 │  ┌───────────────────────────────────────────────────────────────────────────┐  │
 │  │ BUILDER'S RISK                                                            │  │
@@ -56,6 +56,8 @@ CONSTRUCTION INSURANCE TYPES
 ```
 
 ### Minimum Coverage Requirements
+
+These are illustrative ranges, not standards. The contract, the owner, and your broker set the real requirement.
 
 | Coverage Type | Typical Minimum | Commercial Projects | Large Projects |
 |---------------|-----------------|--------------------|--------------------|
@@ -97,19 +99,21 @@ KEY DATES:
 
 **Chart of Accounts:**
 ```
-64000 Insurance Expense
+50300 Workers Comp - Direct (field crew, job cost)
+55600 Insurance - Job Specific (builder's risk, project policies)
+60700 Workers Comp - Overhead (office staff)
+
+64000 Insurance Expense (overhead)
 ├── 64100 General Liability Insurance
-├── 64200 Workers' Compensation Insurance
-├── 64300 Commercial Auto Insurance
-├── 64400 Umbrella Insurance
-├── 64500 Builder's Risk Insurance
-├── 64600 Professional Liability Insurance
-├── 64700 Health Insurance (Employee)
-└── 64800 Other Insurance
+├── 64200 Auto Insurance
+├── 64300 Umbrella Insurance
+└── 64400 Professional Liability
 ```
 
+Numbers match the [COA CSV template](../../templates/construction-coa-general-contractor.csv). Account 12710 (Prepaid Insurance) holds premiums paid in advance; expense them monthly.
+
 **For Project-Specific Insurance:**
-- Track to the project using Customer/Class
+- Track to the project using the Project field (keep classes for segments)
 - Builder's risk often billed to specific job
 
 ### Workers' Compensation by Class Code
@@ -119,7 +123,7 @@ Track WC premium by classification for audit preparation:
 ```
 WC CLASSIFICATION TRACKING
 
-Class Code    Description              Rate      Payroll        Premium
+Class Code    Description              Rate/$100 Payroll        Premium
 ────────────────────────────────────────────────────────────────────────────
 5403          Carpentry                $8.50     $450,000       $38,250
 5221          Concrete Work            $12.00    $200,000       $24,000
@@ -130,6 +134,8 @@ TOTAL ESTIMATED PREMIUM                                         $75,275
 
 Experience Modification Rate (EMR): 0.92
 MODIFIED PREMIUM: $75,275 × 0.92 = $69,253
+
+Rates are made up. Codes and rates vary by state; some states do not use NCCI codes.
 ```
 
 ---
@@ -163,7 +169,8 @@ CERTIFICATE OF INSURANCE - REQUIRED ELEMENTS
 │  □ ADDITIONAL INSURED STATUS                                                    │
 │    • Your company listed as Additional Insured                                  │
 │    • Project/location may be specified                                          │
-│    • "Additional Insured as required by written contract"                       │
+│    • Get the actual endorsement, not just the box checked on the COI            │
+│      (ask your broker about ongoing AND completed operations forms)             │
 │                                                                                  │
 │  □ WAIVER OF SUBROGATION                                                        │
 │    • Waiver in favor of your company                                            │
@@ -171,14 +178,16 @@ CERTIFICATE OF INSURANCE - REQUIRED ELEMENTS
 │                                                                                  │
 │  □ CERTIFICATE HOLDER                                                           │
 │    • Your company name and address                                              │
-│    • Where cancellation notice is sent                                          │
-│                                                                                  │
+│    • Being the holder gives you no coverage and no right to notice             │
+│                                                                                 │
 │  □ CANCELLATION NOTICE                                                          │
-│    • 30-day notice of cancellation                                              │
-│    • Some policies say "endeavor to" (weaker)                                   │
+│    • The COI alone does not promise you notice                                  │
+│    • Require a notice endorsement, and re-check policies yourself               │
 │                                                                                  │
 └─────────────────────────────────────────────────────────────────────────────────┘
 ```
+
+> **A certificate is information only.** It does not amend the policy or create coverage. For larger subcontracts, get copies of the additional insured, waiver of subrogation, and notice endorsements.
 
 ### Subcontractor Insurance Tracking System
 
@@ -248,7 +257,7 @@ Step 1: Before Subcontract Award
 Step 2: During Project
 ├── Track expiration dates
 ├── Request renewal COIs 30 days before expiration
-├── Hold payment if coverage lapses
+├── Hold payment if coverage lapses AND the subcontract allows it
 └── Maintain current COI on file
 
 Step 3: Expiration Management
@@ -278,9 +287,9 @@ While QBO doesn't have built-in insurance tracking, you can:
    - Open Vendor → Notes section
    - Track key dates and status
 
-2. **Use vendor sub-types:**
-   - Create "Compliant Subs" and "Non-Compliant Subs" categories
-   - Filter payment runs by compliance status
+2. **Use vendor custom fields (QBO Advanced):**
+   - Add fields such as "COI expires" and "Compliance status"
+   - On other plans, keep the [compliance tracker](../../templates/subcontractor-compliance-tracker.md) and check it before each payment run
 
 3. **Create recurring reminders:**
    - Use QBO Tasks or external calendar
@@ -294,7 +303,7 @@ When you purchase project-specific insurance:
 
 Bill Entry:
   Vendor: GHI Insurance Company
-  Account: 64500 Builder's Risk Insurance
+  Account: 55600 Insurance - Job Specific
   Amount: $15,000
   Customer/Project: Office Building Project
   Memo: Builder's Risk policy for project duration
@@ -304,10 +313,10 @@ Bill Entry:
 ```
 To allocate insurance to projects via journal entry:
 
-Debit: 50600 Job Cost - Insurance (Job A)    $2,500
-Debit: 50600 Job Cost - Insurance (Job B)    $1,800
-Debit: 50600 Job Cost - Insurance (Job C)    $1,200
-Credit: 64100 General Liability Insurance             $5,500
+Debit: 55600 Insurance - Job Specific (Job A)    $2,500
+Debit: 55600 Insurance - Job Specific (Job B)    $1,800
+Debit: 55600 Insurance - Job Specific (Job C)    $1,200
+Credit: 64100 General Liability Insurance                 $5,500
 ```
 
 ---
@@ -338,7 +347,7 @@ Credit: 64100 General Liability Insurance             $5,500
 **QBO Reports for WC Audit:**
 - Payroll Summary by Employee
 - Payroll Detail by Date Range
-- Vendor payments (subcontractors) - 1099 report
+- Vendor payments to subcontractors (a 1099 report omits card payments and small vendors)
 
 ### General Liability Audit
 
@@ -362,13 +371,13 @@ Credit: 64100 General Liability Insurance             $5,500
 WRAP-UP INSURANCE PROGRAMS
 
 OCIP (Owner-Controlled Insurance Program)
-├── Owner provides GL and WC for entire project
+├── Owner provides GL and usually WC for on-site work
 ├── All contractors "wrap into" owner's program
 ├── Contractor credits insurance cost from bid
 └── Reduces coverage gaps, centralizes claims
 
 CCIP (Contractor-Controlled Insurance Program)
-├── GC provides GL and WC for entire project
+├── GC provides GL and usually WC for on-site work
 ├── Subcontractors wrap into GC's program
 ├── Sub credits insurance cost from bid
 └── GC controls coverage and claims
@@ -377,7 +386,7 @@ BENEFITS:
 • Volume purchasing power
 • Uniform coverage (no gaps)
 • Centralized claims management
-• Eliminates certificate tracking (mostly)
+• Less certificate tracking (still track auto and off-site coverage)
 
 CHALLENGES:
 • Complex administration
@@ -396,8 +405,9 @@ Net Subcontract Value: $97,000
 ```
 
 **QBO Treatment:**
-- Bill subcontractor for full amount
-- Record insurance credit as reduction or separate line
+- Record the credit once: as a deductive change order, or as a negative line on the sub's bill
+- Code the credit to the same job cost account as the subcontract, so the job shows $97,000
+- Retainage and 1099 totals follow the net amount actually billed and paid
 
 ---
 
@@ -407,7 +417,7 @@ Net Subcontract Value: $97,000
 
 **Risk:** You may be liable if sub is uninsured during work
 **Solution:**
-1. Hold all payments until renewed COI received
+1. Hold payments until a renewed COI is received, if the subcontract and state prompt pay law allow it
 2. Contact sub's insurance agent directly
 3. Have backup sub available if needed
 
@@ -477,7 +487,7 @@ Net Subcontract Value: $97,000
 ## Key Takeaways
 
 1. **Insurance is non-negotiable** - Don't let coverage lapse
-2. **Verify before you pay** - No current COI = no payment
+2. **Verify before you pay** - Make a current COI a payment condition in the subcontract
 3. **Track expirations proactively** - 30-day advance warning
 4. **Additional insured matters** - Protects you from sub's claims
 5. **Audit preparation** - Track payroll by WC class code

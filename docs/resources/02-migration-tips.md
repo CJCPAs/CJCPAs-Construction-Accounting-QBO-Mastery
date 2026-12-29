@@ -6,6 +6,12 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 
 > ⚠️ **Disclaimer**: This guide is for informational purposes only. Migration involves risk to your financial data. Consider engaging a QuickBooks ProAdvisor for complex migrations. See full [disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).
 
+### Desktop Timeline (as of December 2026)
+
+- Intuit stopped selling new Desktop Pro Plus, Premier Plus, Mac Plus and Enhanced Payroll subscriptions after September 30, 2024. Existing subscribers can renew, and Enterprise is still sold ([Intuit](https://quickbooks.intuit.com/r/whats-new/quickbooks-desktop-stop-sell/)).
+- Desktop **2023** lost payroll, bank feeds, updates and support on May 31, 2026 ([secondary source](https://www.sdocpa.com/quickbooks-desktop-discontinued/)). If you still run payroll or feeds from it, plan your move now.
+- Desktop **2024**: sources conflict on an end date. Check Intuit's discontinuation page before you set your schedule.
+
 ---
 
 ## Table of Contents
@@ -115,14 +121,15 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 │                                                                              │
 │  PROCESS:                                                                    │
 │  1. In Desktop: File → Export → Company File to QuickBooks Online           │
+│     (menu wording varies by version; in some it is under Company)           │
 │  2. Sign in to QBO account                                                   │
 │  3. Tool converts and uploads data                                          │
 │  4. Review in QBO                                                            │
 │                                                                              │
 │  PROS:                                                                       │
 │  ✅ Transfers most data automatically                                       │
-│  ✅ Maintains transaction history                                           │
-│  ✅ Preserves account balances                                              │
+│  ✅ Brings over transaction history (check it; links may be lost)            │
+│  ✅ Brings over account balances (verify against Desktop)                    │
 │                                                                              │
 │  CONS:                                                                       │
 │  ❌ Some features don't convert                                             │
@@ -130,14 +137,17 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 │  ❌ Custom fields may not transfer                                          │
 │  ❌ Job costing structure may change                                        │
 │                                                                              │
-│  FILE SIZE LIMITS:                                                           │
-│  • QBO Plus: Files with target count < 750,000                              │
-│  • QBO Advanced: Larger files supported                                     │
-│  • "Target count" = customers + vendors + employees + chart of accounts     │
-│                     + items + transactions                                   │
+│  FILE SIZE LIMIT:                                                           │
+│  • 750,000 "targets" for supported Desktop versions, whichever QBO plan     │
+│    you are moving to                                                        │
+│  • Press F2 in Desktop to see "Total Targets"                               │
+│  • Over the limit? Condense the file or start clean with opening balances   │
+│  • Also check QBO Plus limits: 250 accounts, 40 classes and locations       │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Sources: [750,000 target limit](https://quickbooks.intuit.com/learn-support/en-us/banking/migrating-from-quickbooks-enterprise-desktop-version-to/00/1366754) (Intuit community answer), [QBO usage limits](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US).
 
 ### Method 2: Manual/Clean Start
 
@@ -194,7 +204,7 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 │  • Training on new system                                                    │
 │  • Support during transition                                                 │
 │                                                                              │
-│  COST: $500 - $5,000+ depending on complexity                               │
+│  COST: Often $500 - $5,000+ (rough estimate; get written quotes)            │
 │                                                                              │
 │  RECOMMENDED FOR:                                                            │
 │  • Large or complex files                                                    │
@@ -229,24 +239,30 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 │  ⚠️ Customer/Sub-customer hierarchy (may flatten)                          │
 │  ⚠️ Job costing structure                                                  │
 │  ⚠️ Custom fields (may not transfer)                                       │
-│  ⚠️ Notes and attachments                                                   │
+│  ⚠️ Attachments (moved separately; files over 30 MB are skipped)            │
+│  ⚠️ Memorized transactions (Intuit pages conflict; groups do not move)      │
+│  ⚠️ Some payroll detail                                                     │
 │  ⚠️ Estimates (may not link properly)                                      │
-│  ⚠️ Progress invoicing history                                             │
+│  ⚠️ Progress invoicing history                                              │
+│  ⚠️ Links between bills and purchase orders                                 │
 │                                                                              │
 │  DOES NOT TRANSFER:                                                          │
 │  ❌ Memorized reports (recreate in QBO)                                     │
-│  ❌ Memorized transactions                                                  │
-│  ❌ Credit card downloads rules                                             │
+│  ❌ Bank rules                                                               │
+│  ❌ Reconciliation reports (save PDFs first)                                 │
+│  ❌ Custom form templates                                                    │
 │  ❌ Bank feed connections                                                    │
 │  ❌ User permissions (re-setup)                                              │
-│  ❌ Multi-currency settings                                                 │
+│  ❌ Multi-currency files (check Intuit's current support first)              │
 │  ❌ Price levels                                                             │
 │  ❌ Sales orders                                                             │
-│  ❌ Purchase orders (may convert to bills)                                  │
+│  ❌ Purchase orders (print open POs and re-enter them)                       │
 │  ❌ Audit trail                                                              │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Source: [Intuit: how features and data transfer from Desktop to Online](https://quickbooks.intuit.com/learn-support/en-us/help-article/import-export-data-files/expect-switch-quickbooks-desktop-quickbooks-online/L0dEyNosU_US_en_US). Intuit updates this list; read it just before you migrate.
 
 ### Desktop-Only Features Not in QBO
 
@@ -255,28 +271,36 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 │                    FEATURES NOT IN QBO                                       │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  ENTERPRISE FEATURES NOT IN QBO:                                             │
-│  • Advanced inventory                                                        │
-│  • FIFO costing                                                              │
-│  • Serial/lot tracking                                                       │
-│  • Bin location tracking                                                     │
-│  • Advanced pricing                                                          │
-│  • Barcode scanning                                                          │
+│  ENTERPRISE FEATURES NOT IN QBO (or handled differently):                   │
+│  • Advanced inventory                                                       │
+│  • Serial/lot tracking                                                      │
+│  • Bin location tracking                                                    │
+│  • Advanced pricing                                                         │
+│                                                                             │
+│  INVENTORY COSTING CHANGES:                                                 │
+│  • QBO uses FIFO. Desktop Pro/Premier use average cost, so inventory value  │
+│    and cost of goods sold can change when you convert                       │
+│  • QBO Advanced also offers moving average cost                             │
+│  • Ask your CPA first: a change in inventory method can affect GAAP         │
+│    statements and may need Form 3115 for tax                                │
 │                                                                              │
 │  CONTRACTOR EDITION FEATURES:                                                │
 │  • Built-in job costing reports (recreate as custom)                        │
 │  • Progress invoicing (works differently in QBO)                            │
-│  • WIP reports (manual in QBO)                                              │
+│  • WIP reports (manual in Plus and lower plans; Advanced has had a WIP      │
+│    over/under-billing report since August/September 2026)                   │
 │  • Unit cost reports                                                         │
 │                                                                              │
 │  WORKAROUNDS:                                                                │
 │  • Use QBO's Projects feature                                               │
-│  • Use Classes for job tracking                                              │
+│  • Use Classes for divisions or types of work                               │
 │  • Create custom reports                                                     │
 │  • Use third-party apps for specialty needs                                 │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Inventory source: [Intuit: how FIFO is used](https://quickbooks.intuit.com/learn-support/en-us/help-article/inventory-management/fifo-used-inventory-cost-accounting/L1x3hkunE_US_en_US).
 
 ---
 
@@ -293,7 +317,7 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 │  Customer → Job → Sub-job                                                    │
 │  Example:                                                                    │
 │  Smith Family (Customer)                                                     │
-│    └── 2024-001 Smith Residence (Job)                                       │
+│    └── 2026-001 Smith Residence (Job)                                       │
 │          ├── Phase 1: Foundation                                            │
 │          ├── Phase 2: Framing                                               │
 │          └── Phase 3: Finishes                                              │
@@ -303,31 +327,31 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 │  OPTION 1: Sub-Customers                                                     │
 │  ─────────────────────────                                                   │
 │  Smith Family (Customer)                                                     │
-│    └── 2024-001 Smith Residence (Sub-customer)                             │
+│    └── 2026-001 Smith Residence (Sub-customer)                             │
 │                                                                              │
 │  • Similar to Desktop structure                                              │
-│  • Limited to 4 levels                                                       │
+│  • Number of sub-levels is limited; test your deepest job first             │
 │  • Works for simple structures                                               │
 │                                                                              │
 │  OPTION 2: Projects (QBO Plus/Advanced)                                      │
 │  ─────────────────────────────────────                                       │
 │  Customer: Smith Family                                                      │
-│  Project: 2024-001 Smith Residence                                          │
+│  Project: 2026-001 Smith Residence                                          │
 │                                                                              │
 │  • Better dashboard and reporting                                           │
 │  • Time tracking integration                                                 │
 │  • Recommended for QBO                                                       │
 │                                                                              │
-│  OPTION 3: Classes for Jobs                                                  │
-│  ────────────────────────────                                                │
-│  Customer: Smith Family                                                      │
-│  Class: 2024-001 Smith Residence                                            │
-│                                                                              │
-│  • Most flexible for reporting                                              │
-│  • Works across all transaction types                                       │
+│  OPTION 3: Classes for Jobs (QBO Advanced, or only a few jobs)              │
+│  ─────────────────────────────────────────────────────────────────────────  │
+│  Customer: Smith Family                                                     │
+│  Class: 2026-001 Smith Residence                                            │
+│                                                                             │
+│  • QBO Plus allows 40 classes and locations COMBINED, so this runs out      │
+│  • Works across most transaction types                                      │
 │  • Can use hierarchical classes                                             │
 │                                                                              │
-│  RECOMMENDATION: Use Projects + Classes for best tracking                   │
+│  RECOMMENDATION: Projects for jobs + Classes for divisions/work types       │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -370,7 +394,8 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 │                    RETAINAGE MIGRATION                                       │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  QBO doesn't have built-in retainage tracking like Desktop Contractor.      │
+│  No QBO plan has built-in retainage tracking. (Intuit Enterprise Suite has  │
+│  a beta as of December 2026.) Use accounts and items as below.              │
 │                                                                              │
 │  MIGRATION APPROACH:                                                         │
 │                                                                              │
@@ -384,11 +409,11 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 │     • Retainage Payable (Liability)                                         │
 │                                                                              │
 │  3. ENTER OPENING BALANCES                                                   │
-│     Journal entry or individual transactions                                │
-│     to establish retainage balances                                         │
+│     One entry per job, with the customer or vendor on each line.            │
+│     Do not enter the same amount in both AR/AP and retainage.               │
 │                                                                              │
 │  4. SET UP WORKFLOW                                                          │
-│     See: [Retention Tracking Guide](../tutorials/06-retention-tracking.md)  │
+│     See the Retention Tracking Guide (docs/tutorials/06-retention-tracking.md)│
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -405,6 +430,8 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 □ Clean up lists (merge duplicates, make inactive)
 □ Document custom fields and their usage
 □ Export memorized reports (for recreation)
+□ Print or save PDFs: open POs, bank reconciliation reports, audit trail,
+  payroll history, job cost and WIP reports
 □ Create full backup
 □ Document open estimates and progress billing status
 □ Document retainage balances by job
@@ -418,12 +445,14 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 □ Create final backup
 □ Run migration tool (or begin manual setup)
 □ Wait for conversion to complete
-□ Do NOT enter transactions in Desktop after this point
+□ Do NOT enter transactions in Desktop after this point (unless you are
+  running a planned parallel period)
 ```
 
 ### Phase 3: Verification (1-2 weeks after)
 
 ```
+□ Set both systems to accrual basis, all dates, same as-of date
 □ Compare account balances (TB to TB)
 □ Verify customer balances (AR aging)
 □ Verify vendor balances (AP aging)
@@ -439,7 +468,8 @@ Migrating from QuickBooks Desktop (or other accounting systems) to QuickBooks On
 ### Phase 4: Go-Live
 
 ```
-□ Connect bank feeds
+□ Connect bank feeds (start after the last converted transaction date, or you
+  will download duplicates)
 □ Set up user accounts and permissions
 □ Configure recurring transactions
 □ Set up invoicing templates
@@ -508,7 +538,8 @@ If balances don't match:
    • Rounding differences
    • Date cutoff issues
 3. Search for transaction matching the difference
-4. Make adjusting entry if needed (with documentation)
+4. Make adjusting entry only for a small, explained difference (with
+   documentation and your CPA's approval)
 ```
 
 ---
@@ -528,7 +559,7 @@ SOLUTIONS:
 2. Look for pending/uncleared transactions
 3. Verify all transactions converted
 4. Check for transactions on cutoff date
-5. Make adjusting JE if small difference
+5. Make adjusting JE only for a small, explained difference
 ```
 
 ### Problem: Jobs Not Structured Correctly
@@ -542,8 +573,8 @@ SYMPTOMS:
 SOLUTIONS:
 1. Edit customers to make sub-customers
 2. Assign to correct parent
-3. Use Classes for job tracking
-4. Set up Projects for better tracking
+3. Set up Projects for jobs (recommended)
+4. Use Classes for divisions or types of work
 ```
 
 ### Problem: Progress Invoicing History Lost
@@ -627,7 +658,8 @@ SOLUTIONS:
 After successful migration:
 
 KEEP DESKTOP FOR:
-• Historical reference (keep read-only)
+• Historical reference (keep read-only). Confirm you can still open the file
+  if your Desktop subscription ends, and save key reports as PDF
 • Looking up old transactions
 • Answering audit questions
 • Backup for emergency
@@ -640,8 +672,10 @@ DO NOT:
 TIMELINE:
 • 3 months: Occasional reference
 • 6 months: Rare reference
-• 1 year: Archive Desktop file
-• 3 years: Maintain archive for audit support
+• 1 year: Archive Desktop file and PDF reports
+• Keep the archive at least 7 years as a cautious policy. Tax, certified
+  payroll, contract and construction-defect claim periods differ by state;
+  ask your CPA and attorney before deleting anything
 ```
 
 ---
@@ -672,10 +706,10 @@ TIMELINE:
 │  • Train team                                                                │
 │                                                                              │
 │  CONSTRUCTION FOCUS:                                                         │
-│  • Jobs → Sub-customers or Projects + Classes                               │
+│  • Jobs → Projects (Classes for divisions or work types)                    │
 │  • Retainage → Manual setup required                                        │
 │  • Progress invoicing → Test workflow                                       │
-│  • Job costs → Verify by class                                              │
+│  • Job costs → Verify by project                                            │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```

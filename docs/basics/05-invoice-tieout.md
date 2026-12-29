@@ -13,7 +13,7 @@ This chapter provides detailed procedures for tying out your invoices to pay app
 A **Pay Application** (Pay App) is a formal request for payment, typically using AIA forms (G702/G703), that documents:
 - Work completed to date
 - Materials stored
-- Previous payments received
+- Previous certificates for payment (amounts already certified, whether or not collected)
 - Retention held
 - Current amount due
 
@@ -28,12 +28,12 @@ A **Pay Application** (Pay App) is a formal request for payment, typically using
 │  ────────────────────────────                 ─────────────────────                  │
 │                                                                                      │
 │  Application for Payment #3                   Invoice #1045                          │
-│  Period: 03/01/24 - 03/31/24                 Date: 04/01/24                          │
+│  Period: 03/01/24 - 03/31/24                 Date: 03/31/24                          │
 │                                                                                      │
 │  ┌─────────────────────────────┐             ┌─────────────────────────────┐        │
 │  │ Total Completed: $620,000   │ ═══════════▶│ Amount: Matches pay app     │        │
 │  │ Retention: ($62,000)        │             │ Retention: ($62,000)        │        │
-│  │ Previous Payments: $378,000 │             │ Previously Invoiced         │        │
+│  │ Previous Certs:    $378,000 │             │ Previously Invoiced         │        │
 │  │ Current Due: $180,000       │             │ Current Invoice: $180,000   │        │
 │  └─────────────────────────────┘             └─────────────────────────────┘        │
 │                                                                                      │
@@ -88,7 +88,7 @@ PAY APP VERIFICATION CHECKLIST:
 
 **HOW:**
 
-1. Go to **+ New** → **Invoice**
+1. Go to **+ Create** → **Invoice**
 
 2. **Header Information:**
 ```
@@ -99,8 +99,8 @@ PAY APP VERIFICATION CHECKLIST:
 │  Customer: [ABC Development LLC ▼]                                                   │
 │  Project:  [2024-001-ABC-OfficeBuildout ▼]                                          │
 │                                                                                      │
-│  Invoice date: [04/01/2024]  ◄── Date of pay app submission                         │
-│  Due date:     [05/01/2024]  ◄── Per contract terms (usually Net 30)                │
+│  Invoice date: [03/31/2024]  ◄── Last day of the billing period                     │
+│  Due date:     [04/30/2024]  ◄── Per contract terms (usually Net 30)                │
 │  Terms:        [Net 30 ▼]                                                           │
 │                                                                                      │
 │  Invoice no.:  [1045]                                                                │
@@ -112,6 +112,8 @@ PAY APP VERIFICATION CHECKLIST:
 │                                                                                      │
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
+
+   **Date it in the period the work was done.** An April 1 date on March work pushes the billing into April and throws off March A/R, revenue, and the WIP schedule. If your payment terms run from submission or approval, adjust the due date, not the invoice date.
 
 3. **Line Items - Two Methods:**
 
@@ -180,7 +182,7 @@ At any point, your total invoices should tie to your contract progress:
 ├─────────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                      │
 │  PROJECT: 2024-001-ABC-OfficeBuildout                                               │
-│  DATE: 04/01/2024                                                                    │
+│  DATE: 03/31/2024                                                                    │
 │                                                                                      │
 │  ──────────────────────────────────────────────────────────────────────────────────  │
 │                                                                                      │
@@ -226,11 +228,11 @@ Customer: ABC Development - Office Buildout
 
 Date        Type      Num     Amount      Balance
 ──────────────────────────────────────────────────────
-02/01/24    Invoice   1043    $180,000    $180,000
+01/31/24    Invoice   1043    $180,000    $180,000
 02/28/24    Payment           ($180,000)  $0
-03/01/24    Invoice   1044    $198,000    $198,000
+02/29/24    Invoice   1044    $198,000    $198,000
 03/28/24    Payment           ($198,000)  $0
-04/01/24    Invoice   1045    $180,000    $180,000
+03/31/24    Invoice   1045    $180,000    $180,000
 ──────────────────────────────────────────────────────
                               BALANCE:    $180,000
 ```
@@ -242,10 +244,12 @@ Date        Type      Num     Amount      Balance
 ### Tracking Retention Separately
 
 **WHY SEPARATE RETENTION:**
-- Retention isn't due until project completion
+- Retention isn't due until the contract's release conditions are met
 - Different aging than regular AR
 - Need to track for final billing
 - Bonding company requires breakdown
+
+> **Financial statement note:** Retainage that still depends on finishing or having the work accepted is part of the contract asset or liability under ASC 606, not a plain receivable. Track it in its own account either way, so your CPA can classify and disclose it. See the [FASB staff paper on retainage (April 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf).
 
 ### Retention Tie-Out Process
 
@@ -270,9 +274,9 @@ Customer: ABC Development - Office Buildout
 
 Date        Type      Num     Memo                    Amount      Balance
 ──────────────────────────────────────────────────────────────────────────────
-02/01/24    Invoice   1043    10% retention           $20,000     $20,000
-03/01/24    Invoice   1044    10% retention           $22,000     $42,000
-04/01/24    Invoice   1045    10% retention           $20,000     $62,000
+01/31/24    Invoice   1043    10% retention           $20,000     $20,000
+02/29/24    Invoice   1044    10% retention           $22,000     $42,000
+03/31/24    Invoice   1045    10% retention           $20,000     $62,000
 ──────────────────────────────────────────────────────────────────────────────
                               BALANCE:                             $62,000  ✓
 ```
@@ -312,7 +316,7 @@ AR BREAKDOWN:
 │  ─────────────────────────────────                                                   │
 │  Work performed but not yet billed                                                   │
 │  Not in AR until invoiced                                                            │
-│  Action: Bill promptly                                                               │
+│  Action: Bill promptly; check for unapproved COs or cost overruns                    │
 │                                                                                      │
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -339,6 +343,8 @@ TOTAL                       $195,300  $25,000  $12,500  $0       $0       $232,8
 
 ### Following Up on Overdue Invoices
 
+**Protect lien and bond rights before you need them.** Deadlines usually run from when you *furnished labor or materials*, not from when your invoice went past due. California, for example, ties its preliminary notice to 20 days after first furnishing. By day 60 of a collection effort, a right may already be gone. Calendar every notice and filing deadline when the job starts, and confirm them with a construction attorney in the project's state.
+
 **COLLECTION WORKFLOW:**
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────┐
@@ -360,12 +366,12 @@ TOTAL                       $195,300  $25,000  $12,500  $0       $0       $232,8
 │  DAY 45 (15 days overdue)                                                           │
 │  ├── Escalate to project manager                                                    │
 │  ├── Send formal demand letter                                                      │
-│  └── Consider stopping work                                                         │
+│  └── Check lien/bond notice deadlines NOW (do not wait for day 60)                  │
 │                                                                                      │
 │  DAY 60+ (30+ days overdue)                                                         │
 │  ├── Escalate to management                                                         │
-│  ├── Review lien rights                                                             │
-│  └── Consider legal action                                                          │
+│  ├── Lien/bond claim with attorney, before the deadline                             │
+│  └── Stop work ONLY after contract and legal review                                 │
 │                                                                                      │
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -406,7 +412,7 @@ Your AR should reconcile to your WIP schedule:
 
 | Issue | Cause | Resolution |
 |-------|-------|------------|
-| AR higher than WIP | Invoice entered but not on WIP | Add to WIP or delete duplicate invoice |
+| AR higher than WIP | Invoice entered but not on WIP | Add to WIP or void duplicate invoice |
 | AR lower than WIP | Billing not entered in QBO | Enter missing invoice |
 | Retention doesn't match | Wrong retention % or calculation error | Review each pay app |
 | Collections different | Payment not applied or misapplied | Review payment applications |
@@ -441,7 +447,7 @@ Your AR should reconcile to your WIP schedule:
 
 ### Monthly Summary Report
 
-Create a monthly summary for management:
+Create a monthly summary for management. Billed amounts here are *net of retention*. For % billed against the contract, gross is the better measure: ABC is $620,000 ÷ $1,550,000 = 40% gross, 36% net.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────┐
@@ -463,6 +469,8 @@ Create a monthly summary for management:
 │                                                                                      │
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
+
+The A/R here ($220,300) covers active jobs only. Add the $12,500 owed by XYZ Corp on a finished job to reach the $232,800 on the aging report.
 
 ---
 
@@ -489,7 +497,7 @@ Create a monthly summary for management:
 
 **RESOLUTION:**
 1. Identify duplicate
-2. Void or delete duplicate invoice
+2. Void the duplicate (voiding keeps the number and audit trail; if its period is closed, use a credit memo dated in the current period)
 3. Notify customer if already sent
 4. Review process to prevent recurrence
 
@@ -502,7 +510,7 @@ Create a monthly summary for management:
 **RESOLUTION:**
 1. Review each invoice for retention line
 2. Add missing retention entries
-3. Adjust retention receivable as needed
+3. Correct the source invoice so A/R and retention both change; avoid plugging the retention account by journal entry
 
 ### Issue: Payment Applied to Wrong Invoice
 

@@ -28,8 +28,10 @@ This template helps track critical compliance documents for subcontractors. Recr
 
 **Notes:**
 - W-9 required BEFORE first payment
-- 1099 required if payments ≥ $600 in calendar year
-- TIN verification recommended (IRS TIN Matching)
+- 1099-NEC required if payments reach **$2,000** in 2026 or **$2,100** in 2027 (it was $600 through 2025). Your state may use a lower amount. [IRS Publication 15](https://www.irs.gov/publications/p15)
+- Payments by credit card or through a payment app are reported by the processor, not on your 1099-NEC
+- No W-9 or wrong TIN: 24% backup withholding may apply
+- TIN verification recommended (IRS TIN Matching, free with IRS e-Services)
 
 ---
 
@@ -51,7 +53,7 @@ Umbrella:             $2,000,000 (for subs over $500K contract)
 Your company should be listed as:
 □ Additional Insured (GL)
 □ Certificate Holder
-□ 30-day cancellation notice
+□ 30-day cancellation notice (by policy endorsement; the certificate alone does not promise it)
 ```
 
 ---
@@ -109,7 +111,7 @@ PROJECT: ________________________________
 | S001   |         | Final     | $      | Y/N               |              | Y/N                 | Y/N          |
 | S002   |         | 1         | $      | Y/N               |              | Y/N                 | N/A          |
 
-**Lien Waiver Types:**
+**Lien Waiver Types** (California, Texas, and other states require specific forms; check yours):
 ```
 CONDITIONAL WAIVER ON PROGRESS PAYMENT
 - Provided with pay application
@@ -129,7 +131,7 @@ CONDITIONAL WAIVER ON FINAL PAYMENT
 UNCONDITIONAL WAIVER ON FINAL PAYMENT
 - Provided after final payment received
 - Releases all lien rights
-- Required before retention release
+- Give or accept only AFTER the final and retention payment has cleared
 ```
 
 ---
@@ -151,6 +153,7 @@ UNCONDITIONAL WAIVER ON FINAL PAYMENT
 □ Fringe benefits documented
 □ Statement of compliance signed
 □ Received within 7 days of pay date
+□ No full SSNs or home addresses on the submitted copy
 □ Apprentice ratios verified (if applicable)
 ```
 
@@ -191,7 +194,7 @@ BEFORE FIRST PAYMENT:
 □ General liability certificate received
    □ Limits adequate
    □ Your company as additional insured
-   □ 30-day cancellation notice
+   □ 30-day cancellation notice endorsement
 □ Workers compensation certificate received
    □ Or exemption affidavit if applicable
 □ Auto liability certificate received (if applicable)
@@ -248,15 +251,21 @@ BEFORE YEAR-END:
 JANUARY 1-15:
 ────────────────────────────────────────────────────────────────
 □ Run vendor payment report for prior year
-□ Identify vendors with $600+ in payments
-□ Exclude corporations (unless attorney fees)
+□ Identify vendors at or over the threshold for that year:
+   $600 (2025 and earlier), $2,000 (2026), $2,100 (2027)
+□ Leave out credit card and payment app payments
+□ Exclude C and S corporations (unless attorney fees). An LLC is
+   excluded only if its W-9 shows it is taxed as a corporation
 □ Verify mailing addresses current
 □ Prepare 1099-NEC forms (or use QBO 1099 filing)
 
 JANUARY 15-31:
 ────────────────────────────────────────────────────────────────
-□ Mail 1099s to recipients by January 31
-□ File with IRS by January 31 (electronic) or February 28 (paper)
+□ Send 1099-NECs to recipients by January 31
+□ File 1099-NEC with IRS by January 31, paper OR electronic
+   (tax year 2026: due Monday, February 1, 2027)
+□ E-file if you file 10 or more information returns in total,
+   counting W-2s and 1099s together
 □ File state copies if required
 □ Retain copies for records
 
@@ -316,7 +325,7 @@ Reviewed by: _________________ Date: _________
 ## Tips for Maintaining Compliance
 
 1. **Calendar Expiration Dates** - Set reminders 60 days before expirations
-2. **Don't Pay Without Documents** - Establish policy requiring compliance
+2. **Don't Pay Without Documents** - Put the document requirements in the subcontract, so holding payment is allowed under your contract and prompt pay law
 3. **Use Checklists** - Consistent process prevents gaps
 4. **Verify, Don't Trust** - Check licenses and insurance directly
 5. **Document Everything** - Keep organized files by subcontractor

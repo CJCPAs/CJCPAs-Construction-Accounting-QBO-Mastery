@@ -4,6 +4,10 @@
 
 Subcontractor management is one of the most critical aspects of construction accounting. This guide covers vendor setup for subs, the complete 1099 compliance workflow, and lien waiver tracking—all within QuickBooks Online.
 
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
+
+> ⚠️ **1099 rules changed for 2026.** The reporting threshold for Forms 1099-NEC and 1099-MISC (most boxes) rose from $600 to **$2,000 for payments made in 2026**, and is $2,100 for 2027 ([IRS Pub. 1099](https://www.irs.gov/publications/p1099)). Payments made in 2025 and earlier used $600. **States may still use a lower amount**, so check each state where you file. The change does not affect whether the sub owes tax on the income.
+
 > ⚠️ **Disclaimer**: This guide is for informational purposes only. Tax laws and lien requirements vary by state. Consult with a qualified CPA and attorney before implementing. See full [disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).
 
 ---
@@ -30,32 +34,36 @@ Subcontractor management is one of the most critical aspects of construction acc
 │                    MISCLASSIFICATION RISKS                                   │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  Treating an EMPLOYEE as a SUBCONTRACTOR can result in:                     │
+│  Treating an EMPLOYEE as a SUBCONTRACTOR can result in:                      │
 │                                                                              │
-│  IRS Penalties:                                                              │
-│  • 100% of employee's FICA (employer + employee portions)                   │
-│  • 100% of federal income tax withholding                                   │
-│  • Penalties up to 40% of unreported wages                                  │
-│  • Interest on all amounts                                                   │
+│  Federal tax (IRC §3509, if NOT intentional):                                │
+│  • Employer share of FICA (7.65%)                                            │
+│  • 20% of the employee's share of FICA (40% if no 1099 was filed)            │
+│  • 1.5% of wages for income tax (3% if no 1099 was filed)                    │
+│  • Plus interest, and possible penalties                                     │
 │                                                                              │
-│  State Penalties:                                                            │
-│  • State tax withholding                                                     │
-│  • Unemployment insurance                                                    │
+│  If the IRS finds INTENTIONAL disregard, the reduced rates do not apply.     │
+│  Full FICA and withholding can be assessed, plus penalties.                  │
+│                                                                              │
+│  State and other exposure (often the larger cost):                           │
+│  • State withholding, unemployment insurance, state penalties                │
 │  • Workers' comp premium back charges                                        │
-│  • Potential criminal charges in some states                                │
+│  • Overtime and wage claims, and benefit plan problems                       │
+│  • Potential criminal charges in some states                                 │
 │                                                                              │
-│  Example: $50,000 misclassified worker                                       │
-│  ─────────────────────────────────────────────────────────────────────────  │
-│  FICA (15.3%):                    $7,650                                    │
-│  Federal withholding (est 22%):   $11,000                                   │
-│  State withholding (est 5%):      $2,500                                    │
-│  Penalty (35%):                   $17,500                                   │
-│  Interest (est):                  $2,000                                    │
-│  ─────────────────────────────────────────────────────────────────────────  │
-│  TOTAL EXPOSURE:                  $40,650+                                  │
+│  Example: $50,000 misclassified worker, FEDERAL TAX ONLY                     │
+│  ─────────────────────────────────────────────────────────────────           │
+│                                 1099 filed   No 1099   Intentional           │
+│  Employer FICA (7.65%)              $3,825    $3,825        $3,825           │
+│  Employee FICA (20%/40%/100%)         $765    $1,530        $3,825           │
+│  Income tax (1.5%/3%/22% est.)        $750    $1,500       $11,000           │
+│  ─────────────────────────────────────────────────────────────────           │
+│  TOTAL before interest/penalties    $5,340    $6,855       $18,650           │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Sources: [IRC §3509](https://uscode.house.gov/us/usc/119-120/t26/s3509/) and [Rev. Rul. 2025-3](https://www.irs.gov/pub/irs-drop/rr-25-03.pdf). The 22% rate is an assumption. If you find a mistake yourself, ask your CPA about IRS settlement programs before you change how the worker is paid.
 
 ### IRS Classification Factors
 
@@ -96,6 +104,8 @@ Subcontractor management is one of the most critical aspects of construction acc
 
 ### Safe Harbor for Subcontractors
 
+These facts *support* contractor status. They are **not** a legal safe harbor, and none of them settles the question alone: a worker with an LLC, a W-9 and insurance can still be your employee if you control how the work is done. The actual federal relief rule is **Section 530**, which generally looks at whether you had a reasonable basis, treated similar workers the same way, and filed the required 1099s. State tests can be stricter.
+
 ```
 To support subcontractor classification:
 
@@ -120,7 +130,7 @@ To support subcontractor classification:
 **Step 1: Navigate to Vendors**
 
 ```
-Navigation: Expenses → Vendors → New Vendor
+Navigation: All apps → Expenses & Bills → Vendors → New Vendor
 ```
 
 **Step 2: Enter Basic Information**
@@ -171,7 +181,7 @@ Navigation: Expenses → Vendors → New Vendor
 │  ○ SSN (Social Security Number)                                             │
 │  └── Select based on W-9 provided                                           │
 │                                                                              │
-│  Default expense account: 50200 - Subcontractor Costs                       │
+│  Default expense account: 52000 - Subcontractors                            │
 │  └── Pre-fills on bills for this vendor                                     │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -180,7 +190,8 @@ Navigation: Expenses → Vendors → New Vendor
 **Step 4: Add Custom Fields**
 
 ```
-If you've created custom fields for vendors:
+If you've created custom fields for vendors (vendor custom fields need QBO Advanced;
+on other plans, use the Notes field):
 
 Trade: [Electrical ▼]
 Options: Electrical, Plumbing, HVAC, Framing, Concrete, Roofing, etc.
@@ -262,12 +273,15 @@ TRADE CATEGORIES:
 │  • Close prior year books                                                    │
 │  • Run 1099 report in QBO                                                   │
 │  • Review for accuracy                                                       │
-│  • Verify $600+ threshold by vendor                                         │
+│  • Verify threshold by vendor ($2,000+ for 2026 payments; $600+ for 2025)    │
 │                                                                              │
-│  JANUARY 31:                                                                 │
-│  • File 1099-NEC with IRS                                                   │
+│  JANUARY 31 (tax year 2026: MONDAY, FEBRUARY 1, 2027, since the 31st         │
+│  is a Sunday):                                                               │
+│  • File 1099-NEC with IRS                                                    │
 │  • Furnish copies to vendors                                                 │
-│  • ⚠️ DEADLINE - Penalties for late filing!                                │
+│  • ⚠️ DEADLINE - Penalties for late filing!                                  │
+│                                                                              │
+│  1099-MISC (rent, etc.) has its own dates: see IRS instructions              │
 │                                                                              │
 │  FEBRUARY - MARCH:                                                           │
 │  • Respond to vendor inquiries                                               │
@@ -343,14 +357,17 @@ TRADE CATEGORIES:
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  MUST ISSUE 1099-NEC IF:                                                    │
-│  ✅ Paid $600 or more during calendar year                                  │
-│  ✅ Paid for services (not products)                                        │
+│  ✅ Paid $2,000 or more in 2026 ($600 for 2025; $2,100 for 2027)              │
+│  ✅ Paid for services (include parts/materials the sub supplied as part       │
+│     of the job)                                                              │
 │  ✅ Paid to non-employee                                                    │
-│  ✅ Paid to individual, partnership, LLC, or estate                         │
+│  ✅ Paid to individual, partnership, estate, or an LLC that is NOT taxed      │
+│     as a corporation (see the LLC box on the W-9)                            │
 │                                                                              │
 │  DO NOT ISSUE 1099 IF:                                                       │
-│  ❌ Paid to corporation (C-Corp or S-Corp)*                                 │
-│  ❌ Payments under $600 for the year                                        │
+│  ❌ Paid to corporation (C-Corp, S-Corp, or LLC taxed as one)*                │
+│  ❌ Payments under the threshold for the year (check your state too)          │
+│  ❌ Paid by credit card or a payment network such as PayPal business          │
 │  ❌ Payments for merchandise/products only                                  │
 │  ❌ Payments to employees (use W-2)                                         │
 │                                                                              │
@@ -368,19 +385,23 @@ TRADE CATEGORIES:
 │  ─────────────────────────────────────────────────────────────────────────  │
 │  • Material suppliers (product purchases)                                   │
 │  • Corporations (verify on W-9)                                             │
-│  • Equipment rental without operator                                        │
+│  • Equipment rental without operator: not 1099-NEC, but it IS rent for       │
+│    1099-MISC box 1 (unless the lessor is a corporation)                      │
 │  • Utilities                                                                 │
 │  • Credit card payments (card company reports)                              │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+**Backup withholding:** if a vendor has not given you a TIN, federal rules generally require you to withhold **24%** from reportable payments and send it to the IRS. For 2026 this starts once payments reach $2,000. Collecting the W-9 before the first payment avoids the problem. See the [IRS instructions for 1099-MISC and 1099-NEC](https://www.irs.gov/instructions/i1099mec).
+
 ### Running 1099 Reports in QBO
 
 **Step 1: Review Vendor Settings**
 
 ```
-Navigation: Reports → 1099 Contractor Report (or Vendors → Prepare 1099s)
+Navigation: All apps → Expenses & Bills → 1099s
+(or Payroll → Contractors → Prepare 1099s; menus vary, so search "1099")
 
 Review shows:
 • Vendors with "Track payments for 1099" checked
@@ -404,7 +425,7 @@ WRONG TAX ID:
 
 VENDOR NOT TRACKED FOR 1099:
 → Edit vendor → Check "Track payments for 1099"
-→ Note: Only tracks going forward; may need manual adjustment
+→ Then re-run the 1099 review and confirm the whole year's payments appear
 
 CORPORATION SHOWING ON LIST:
 → Verify W-9 shows corporation
@@ -414,7 +435,7 @@ CORPORATION SHOWING ON LIST:
 **Step 3: Generate 1099s**
 
 ```
-Navigation: Taxes → 1099 filings → Prepare 1099s (or use 1099 wizard)
+Navigation: All apps → Expenses & Bills → 1099s → Prepare 1099s
 
 Steps:
 1. Select tax year
@@ -423,6 +444,8 @@ Steps:
 4. Verify amounts
 5. E-file or print forms
 ```
+
+See [Intuit: create and file 1099s](https://quickbooks.intuit.com/learn-support/en-us/help-article/form-1099-nec/create-file-1099s-using-quickbooks-online/L2BapEpb1_US_en_US).
 
 ### Account Mapping for 1099
 
@@ -437,15 +460,16 @@ Steps:
 │                                                                              │
 │  Account                          │  1099 Box          │  Include?          │
 │  ─────────────────────────────────┼────────────────────┼───────────────────│
-│  50200 Subcontractor Costs        │  Box 1 (NEC)       │  ✅ Yes           │
-│  50400 Direct Labor (1099)        │  Box 1 (NEC)       │  ✅ Yes           │
-│  60500 Professional Fees          │  Box 1 (NEC)       │  ✅ Yes           │
-│  60510 Legal Fees                 │  Box 1 (NEC)       │  ✅ Yes           │
-│  50100 Materials                  │  N/A               │  ❌ No (products) │
-│  50300 Equipment Rental           │  Box 1 (if w/op)   │  ⚠️ Maybe        │
-│  60200 Rent                       │  Box 1 (MISC)      │  ⚠️ Maybe        │
+│  52000 Subcontractors             │  Box 1 (NEC)       │  ✅ Yes           │
+│  65100 Accounting Fees            │  Box 1 (NEC)       │  ✅ Yes           │
+│  65200 Legal Fees                 │  Box 1 (NEC)       │  ✅ Yes           │
+│  51000 Direct Materials           │  N/A               │  ❌ No (products) │
+│  54200 Equipment - Rental         │  MISC box 1 *      │  ⚠️ Maybe        │
+│  61100 Rent                       │  Box 1 (MISC)      │  ⚠️ Maybe        │
 │                                                                              │
-│  ⚠️ CRITICAL: Map accounts correctly BEFORE running 1099 wizard            │
+│  * Without operator: 1099-MISC box 1. With operator: 1099-NEC box 1.         │
+│                                                                              │
+│  ⚠️ CRITICAL: Map accounts correctly BEFORE running 1099 wizard              │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -460,7 +484,7 @@ Steps:
 │  OPTION 1: E-FILE THROUGH QBO                                               │
 │  ──────────────────────────────                                              │
 │  • QBO submits to IRS electronically                                        │
-│  • Additional fee applies (~$15-20/form depending on plan)                  │
+│  • Additional fee applies (check the current price in QBO)                   │
 │  • QBO mails copy to vendors (or email)                                     │
 │  • Easiest option, maintains records in QBO                                 │
 │                                                                              │
@@ -468,8 +492,9 @@ Steps:
 │  ─────────────────────────                                                   │
 │  • Purchase official 1099 forms (from IRS or office supply)                 │
 │  • Print from QBO                                                            │
-│  • Mail Copy B to vendors by Jan 31                                         │
-│  • File Copy A with IRS (e-file if 10+ forms)                               │
+│  • Mail Copy B to vendors by the deadline below                              │
+│  • File Copy A with IRS (e-file REQUIRED if you file 10+ information         │
+│    returns of all types combined, including W-2s)                            │
 │  • Keep Copy C for your records                                              │
 │                                                                              │
 │  OPTION 3: USE THIRD-PARTY SERVICE                                           │
@@ -481,7 +506,8 @@ Steps:
 │                                                                              │
 │  DEADLINE REMINDER:                                                          │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  January 31: File with IRS AND furnish to recipients                        │
+│  January 31: File with IRS AND furnish to recipients                         │
+│  (next business day if a weekend: February 1, 2027 for tax year 2026)        │
 │  Both due same day for 1099-NEC!                                            │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -610,10 +636,14 @@ Maintain spreadsheet or use compliance tracking software:
 │                                                                              │
 │  WHY LIEN WAIVERS MATTER:                                                    │
 │  ─────────────────────────                                                   │
-│  • Protect property owner from double payment                               │
+│  • Protect property owner from double payment                                │
 │  • Protect GC from sub's liens                                               │
-│  • Required by most contracts and lenders                                   │
-│  • Failure to collect = potential liability                                 │
+│  • Required by most contracts and lenders                                    │
+│  • Failure to collect = potential liability                                  │
+│                                                                              │
+│  ⚠️ FORMS ARE A STATE LAW MATTER. Some states prescribe the wording. In      │
+│  Texas, a waiver is unenforceable unless it substantially follows the        │
+│  statutory form (Property Code §53.281-53.284). Use attorney-approved forms. │
 │                                                                              │
 │  TYPES OF LIEN WAIVERS:                                                      │
 │  ─────────────────────                                                       │
@@ -626,12 +656,14 @@ Maintain spreadsheet or use compliance tracking software:
 │  2. UNCONDITIONAL WAIVER ON PROGRESS PAYMENT                                 │
 │     • Given AFTER payment received and cleared                              │
 │     • Effective immediately upon signing                                    │
-│     • Use only after confirming funds received                              │
+│  • Use only after funds clear. NEVER sign one, or ask a sub to sign one,     │
+│    before payment: it can release rights even if the check bounces           │
 │                                                                              │
 │  3. CONDITIONAL WAIVER ON FINAL PAYMENT                                      │
 │     • Given with final pay application                                       │
 │     • Becomes effective when final payment clears                           │
-│     • Covers entire contract amount                                          │
+│  • Covers all remaining rights, so check for unpaid retention, pending       │
+│    change orders and claims BEFORE signing                                   │
 │                                                                              │
 │  4. UNCONDITIONAL WAIVER ON FINAL PAYMENT                                    │
 │     • Given AFTER final payment received                                     │
@@ -658,9 +690,9 @@ Maintain spreadsheet or use compliance tracking software:
 │          │                               │                        │         │
 │          ▼                               ▼                        ▼         │
 │   ┌─────────────┐               ┌─────────────────┐       ┌──────────────┐ │
-│   │ Conditional │    →          │ GC holds until  │   →   │ Sub provides │ │
-│   │ Waiver      │               │ waiver received │       │ Unconditional│ │
-│   │ (current $) │               │                 │       │ Waiver for   │ │
+│   │ Conditional │    →          │ GC pays when    │   →   │ Sub provides │ │
+│   │ Waiver      │               │ documents are   │       │ Unconditional│ │
+│   │ (current $) │               │ complete        │       │ Waiver for   │ │
 │   └─────────────┘               └─────────────────┘       │ PRIOR payment│ │
 │   Plus:                                                    └──────────────┘ │
 │   Unconditional                                                             │
@@ -691,6 +723,8 @@ Maintain spreadsheet or use compliance tracking software:
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+**Exchange, do not hold hostage:** the sub gives a *conditional* waiver with the pay app, you pay, and the sub gives the *unconditional* waiver once funds clear. Confirm your right to withhold for a missing waiver in the subcontract. Prompt-payment laws limit how long you can hold money that is due (in Texas, 7 days after you are paid on private work and 10 days on public work: [Prop. Code ch. 28](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.28.htm), Gov't Code ch. 2251).
 
 ### Tracking Lien Waivers in QBO
 
@@ -748,7 +782,11 @@ Uncond waiver for PA#2 received 03/15/24"
 │  123 HVAC         PA #1    $35,000    03/10/24    03/25/24      4532        │
 │  Smith Lumber     Invoice  $8,450     N/A*        03/12/24      4518        │
 │                                                                              │
-│  * Material suppliers may provide unconditional with delivery               │
+│  * Supplier signed unconditional after its payment cleared. Suppliers have   │
+│    lien rights too, so get a conditional waiver before paying them.          │
+│                                                                              │
+│  Amounts are GROSS (before 10% retention). Retention below = 10% of each     │
+│  sub's billings to date: $37,500, $40,500 and $35,000.                       │
 │                                                                              │
 │  RETENTION WAIVERS: (Due at project closeout)                               │
 │  ABC Electric     Retention  $3,750   Pending     Pending       -           │
@@ -790,14 +828,14 @@ Uncond waiver for PA#2 received 03/15/24"
 │  ─────────────────────────                                                   │
 │  □ Create bill from PO (if applicable)                                      │
 │  □ Verify line items match pay app                                          │
-│  □ Assign to correct job (Class)                                            │
+│  □ Assign to correct Customer/Project on every line                          │
 │  □ Attach all documents to bill                                             │
 │  □ Add memo with pay app details                                            │
 │                                                                              │
 │  STEP 4: CALCULATE RETENTION                                                 │
 │  ────────────────────────────                                                │
 │  If contract has retention:                                                  │
-│  □ Calculate retention amount (typically 10%)                               │
+│  □ Calculate retention per the subcontract (often 5-10%; many states cap it) │
 │  □ Create retention payable entry                                           │
 │  □ Net payment = Gross - Retention                                          │
 │                                                                              │
@@ -838,13 +876,13 @@ Uncond waiver for PA#2 received 03/15/24"
 │  ├─────────────────┬───────────────────────────────┬──────────────────┤    │
 │  │ CATEGORY        │ DESCRIPTION                   │ AMOUNT           │    │
 │  ├─────────────────┼───────────────────────────────┼──────────────────┤    │
-│  │ 50200 Subcontr  │ Rough plumbing complete       │ $18,500.00       │    │
+│  │ 52000 Subcontr  │ Rough plumbing complete       │ $18,500.00       │    │
 │  │                 │ Per Pay App #2                │                  │    │
-│  │ Class: 2024-001 │                               │                  │    │
+│  │ Proj: 2024-001  │                               │                  │    │
 │  ├─────────────────┼───────────────────────────────┼──────────────────┤    │
-│  │ 23100 Retention │ 10% Retention Held            │ ($1,850.00)      │    │
+│  │ 20200 Retention │ 10% Retention Held            │ ($1,850.00)      │    │
 │  │ Payable         │ Pay App #2                    │                  │    │
-│  │ Class: 2024-001 │                               │                  │    │
+│  │ Proj: 2024-001  │                               │                  │    │
 │  ├─────────────────┴───────────────────────────────┼──────────────────┤    │
 │  │                              NET AMOUNT DUE:    │ $16,650.00       │    │
 │  └──────────────────────────────────────────────────┴──────────────────┘    │
@@ -854,10 +892,12 @@ Uncond waiver for PA#2 received 03/15/24"
 └─────────────────────────────────────────────────────────────────────────────┘
 
 RESULT:
-• 50200 Subcontractor Costs: DEBIT $18,500 (full cost to job)
-• 23100 Retention Payable: CREDIT $1,850 (liability for retention)
+• 52000 Subcontractors: DEBIT $18,500 (full cost to job)
+• 20200 Retention Payable: CREDIT $1,850 (liability for retention)
 • 20000 Accounts Payable: CREDIT $16,650 (net amount owed now)
 ```
+
+⚠️ Retention Payable must be an **Other Current Liabilities** account. QBO will not save a bill that uses two A/P-type accounts. (23100 is Federal Withholding in the [Chart of Accounts Templates](../templates/09-chart-of-accounts.md); do not mix the two.)
 
 ---
 
@@ -878,7 +918,7 @@ RESULT:
 │  • Products/Completed Operations: $1,000,000                                │
 │                                                                              │
 │  Verify:                                                                     │
-│  □ Your company listed as Additional Insured                                │
+│  □ Your company listed as Additional Insured (get the ENDORSEMENT itself)    │
 │  □ Policy covers construction operations                                    │
 │  □ Current (not expired)                                                    │
 │                                                                              │
@@ -894,7 +934,8 @@ RESULT:
 │  □ Classification codes appropriate for work                                │
 │                                                                              │
 │  Note: Some states allow exemptions for owners/small subs                   │
-│  Get signed waiver if sub claims exemption                                  │
+│  Get the state exemption certificate. A private signed waiver may not        │
+│  protect you, and your own carrier may charge premium for uninsured subs.    │
 │                                                                              │
 │  AUTO LIABILITY:                                                             │
 │  ──────────────                                                              │
@@ -940,13 +981,15 @@ RESULT:
 │                                                                              │
 │  CERTIFICATE HOLDER:                                                         │
 │  └── Should be YOUR company name and address                                │
-│  └── This is who gets notified of cancellation                              │
+│  └── Does NOT by itself entitle you to notice of cancellation                │
 │                                                                              │
 │  CANCELLATION:                                                               │
-│  └── Notice period before policy cancelled (usually 30 days)                │
+│  └── Notice is given only as the policy provides. Ask for a notice of        │
+│      cancellation endorsement, and require notice in the subcontract         │
 │                                                                              │
 │  ⚠️ IMPORTANT:                                                              │
-│  A certificate is EVIDENCE of insurance, not a guarantee.                   │
+│  A certificate is informational only. It gives you no rights and does not    │
+│  change the policy. An additional insured note on it is not proof.           │
 │  Policies can be cancelled mid-term. Request notification endorsement.      │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -987,14 +1030,14 @@ For each subcontractor vendor:
 │     • Signed subcontract                                                     │
 │                                                                              │
 │  2. VERIFY TAX ID BEFORE YEAR-END                                           │
-│     • Use IRS TIN Matching program (free)                                   │
+│  • Use IRS TIN Matching program (free; e-Services registration needed)       │
 │     • Catches errors before 1099 filing                                     │
 │     • Avoid B-Notices and penalties                                         │
 │                                                                              │
 │  3. NO PAY WITHOUT LIEN WAIVER                                               │
-│     • Make it policy: "No waiver, no check"                                 │
-│     • Train PMs and accounting staff                                        │
-│     • Include requirement in subcontract                                    │
+│  • Conditional waiver WITH the payment, unconditional after it clears        │
+│  • Train PMs and accounting staff                                            │
+│  • Include requirement in subcontract, within prompt-payment law             │
 │                                                                              │
 │  4. TRACK INSURANCE EXPIRATIONS PROACTIVELY                                  │
 │     • Set calendar reminders 60 days before expiration                      │
@@ -1028,7 +1071,7 @@ For each subcontractor vendor:
 │                                                                              │
 │  ❌ MISTAKE 1: Paying without W-9 on file                                   │
 │     Fix: Strict policy - W-9 before first payment                           │
-│     Risk: Can't file 1099, IRS backup withholding                           │
+│     Risk: Can't file a correct 1099; you may owe 24% backup withholding      │
 │                                                                              │
 │  ❌ MISTAKE 2: Not checking "Track payments for 1099"                       │
 │     Fix: Verify checkbox on EVERY new vendor                                │
@@ -1051,16 +1094,19 @@ For each subcontractor vendor:
 │     Risk: Uninsured loss, your policy becomes primary                       │
 │                                                                              │
 │  ❌ MISTAKE 7: Paying ahead of waiver exchange                              │
-│     Fix: Waiver received BEFORE or WITH payment                             │
+│     Fix: Conditional waiver BEFORE or WITH payment, unconditional after      │
 │     Risk: No leverage to get waiver after payment                           │
 │                                                                              │
 │  ❌ MISTAKE 8: Not assigning sub costs to jobs                              │
-│     Fix: Class/job on EVERY sub bill line                                   │
+│     Fix: Customer/Project on EVERY sub bill line                             │
 │     Risk: Inaccurate job costing, can't calculate profitability             │
 │                                                                              │
 │  ❌ MISTAKE 9: Missing 1099 filing deadline                                 │
 │     Fix: Calendar reminders, prepare in early January                       │
-│     Risk: $50-$280 penalty PER late form                                    │
+│     Risk: Penalty PER form. For returns due in 2026: $60 if up to 30 days    │
+│     late, $130 by August 1, $340 after that; more if intentional.            │
+│     Adjusted each year; look up the amount for returns due in 2027:          │
+│     https://www.irs.gov/payments/information-return-penalties                │
 │                                                                              │
 │  ❌ MISTAKE 10: Verbal subcontracts only                                    │
 │     Fix: Written agreement for ALL subs                                     │
@@ -1068,6 +1114,8 @@ For each subcontractor vendor:
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Penalty amounts change each year; see [IRS information return penalties](https://www.irs.gov/payments/information-return-penalties).
 
 ---
 
@@ -1102,7 +1150,7 @@ For each subcontractor vendor:
 │  • Throughout year: Collect W-9s, verify tracking                           │
 │  • November: Review vendor list                                              │
 │  • January 1-15: Run reports, prepare forms                                 │
-│  • January 31: FILE AND FURNISH DEADLINE                                    │
+│  • January 31: FILE AND FURNISH DEADLINE (Feb 1, 2027 for tax year 2026)     │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```

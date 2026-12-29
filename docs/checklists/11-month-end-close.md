@@ -44,6 +44,7 @@ Day 11+:   Close period, distribute reports
   - Follow up on missing timesheets
   - Verify hours are coded to correct projects
   - Note any unbilled overtime
+  - Accrue wages for days worked but not yet paid
 
 - [ ] **Vendor Invoices**
   - Request copies of any missing invoices
@@ -56,6 +57,7 @@ Day 11+:   Close period, distribute reports
   - Verify work completed matches billing
   - Note retention amounts
   - Confirm lien waivers attached
+  - Accrue sub and supplier costs for work done but not yet billed to you (missing costs understate % complete and revenue)
 
 - [ ] **Project Documentation**
   - Gather approved change orders
@@ -80,7 +82,7 @@ Day 11+:   Close period, distribute reports
   - Code to correct expense accounts
   - Assign to correct projects
   - Record any retention payable
-  - Apply early payment discounts if applicable
+  - Note early payment discounts available (record them when you pay within the discount window)
 
 - [ ] **AP Review**
   - Review AP aging for duplicates
@@ -150,7 +152,7 @@ Reconciled By: ________ Date: ________
 - [ ] **Reconcile All Cards**
   - Match statement to QBO balance
   - Review all charges for proper coding
-  - Identify any personal charges
+  - Identify any personal charges and book them to owner draw or a receivable
   - Note unusual or duplicate charges
 
 ### Loan Reconciliations
@@ -205,12 +207,31 @@ _________________________________
   - Calculate earned revenue
   - Calculate over/under billing
   - Identify jobs with concerns
+  - For any job expected to lose money, record the **whole** remaining loss now (see below)
 
 - [ ] **WIP Analysis**
   - Review for reasonableness
   - Compare to prior month
   - Flag significant changes
   - Document explanations
+
+### Loss Contracts
+
+When total estimated cost exceeds the contract price, GAAP requires a provision for the entire expected loss in the period you identify it, not spread over the rest of the job (ASC 605-35-25).
+
+```
+Contract value:                      $500,000
+Revised total estimated cost:        $540,000
+Total expected loss:                 ($40,000)
+% complete:                               60%
+Loss already in revenue and cost:    ($24,000)   (60% x $40,000)
+Provision still needed:              ($16,000)   (40% x $40,000)
+
+  Dr. 55950 Contract Loss Provision (COGS)             $16,000
+    Cr. 24600 Provision for Losses on Contracts (liability)      $16,000
+```
+
+Reverse the liability as the remaining work is performed.
 
 ### WIP Adjusting Entry
 
@@ -288,6 +309,11 @@ _________________________________
     Cr. Accrued Interest                        $X,XXX
   ```
 
+- [ ] **Credit Loss Allowance**
+  - Review old receivables, retention and contract assets
+  - Adjust the allowance for expected credit losses (ASC 326)
+  - Private companies may elect simplifications for current receivables and contract assets under [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf); ask your CPA
+
 - [ ] **Equipment Allocation**
   - Review equipment usage logs
   - Calculate job allocations
@@ -302,7 +328,8 @@ _________________________________
 
 - [ ] **Pending Change Order Review**
   - Update pending CO cost tracking
-  - Reclassify approved COs
+  - Add approved COs to contract value and budget
+  - Unapproved COs: ask your CPA whether revenue may be included. ASC 606 allows it only when the change is enforceable and it is probable the revenue will not be significantly reversed later. Cost of the extra work is recorded either way
   - Write off rejected CO costs if applicable
 
 ### Intercompany Entries (if applicable)
@@ -311,7 +338,7 @@ _________________________________
   - Equipment rentals between entities
   - Management fees
   - Allocated expenses
-  - Verify intercompany balances zero
+  - Verify each Due To agrees to the other entity's Due From (they net to zero when combined; each balance need not be zero)
 
 ---
 
@@ -364,7 +391,7 @@ _________________________________
   KEY PERFORMANCE INDICATORS
 
   Revenue Metrics:
-  - Backlog (contracts - billings):        $__________
+  - Backlog (contracts - earned rev.):     $__________
   - Billings This Month:                   $__________
   - Billings YTD:                          $__________
 
@@ -381,7 +408,7 @@ _________________________________
   WIP Summary:
   - Total Under-Billing:                   $__________
   - Total Over-Billing:                    $__________
-  - Net Position:                          $__________
+  - Net (Under - Over):                    $__________
   ```
 
 ---
@@ -410,9 +437,10 @@ _________________________________
 ### Close the Period
 
 - [ ] **Lock the Period (if desired)**
-  - In QBO: Settings → Advanced → Close the books
+  - In QBO: Settings → Account and settings → Advanced → Accounting → Close the books
   - Set closing date to last day of month
-  - Require password to modify prior periods
+  - Require a password to change prior periods, and limit who has it
+  - Check the Exceptions to Closing Date report monthly
 
 - [ ] **Archive Reports**
   - Save PDF copies of key reports
@@ -485,6 +513,7 @@ WIP & PROJECTS (Day 7-8)
 [ ] Cost-to-complete meeting held
 [ ] WIP schedule completed
 [ ] WIP adjustment entry recorded
+[ ] Loss provision recorded for losing jobs
 
 ADJUSTING ENTRIES (Day 8-9)
 [ ] Depreciation recorded
@@ -516,7 +545,7 @@ Owner/CFO:  _________________ Date: _________
 
 | Issue | Likely Cause | Resolution |
 |-------|--------------|------------|
-| BS doesn't balance | Missing entry, one-sided JE | Review journal entries |
+| Balance sheet looks out of balance | QBO will not save a one-sided entry, so suspect the report: cash vs. accrual basis, a class/location/customer filter, or a display glitch | Remove filters, switch to accrual, rerun; contact Intuit if it persists |
 | Bank rec won't balance | Timing, missing transactions | Review outstanding items |
 | AR doesn't match detail | Payment application errors | Review customer balances |
 | AP doesn't match detail | Unapplied payments | Review vendor balances |
@@ -526,8 +555,8 @@ Owner/CFO:  _________________ Date: _________
 | Issue | Likely Cause | Resolution |
 |-------|--------------|------------|
 | % complete seems wrong | Bad cost estimate | Meet with PM |
-| Large over-billing | Front-loaded billing | May be OK, document |
-| Large under-billing | Behind on billing | Bill immediately |
+| Large over-billing | Front-loaded billing, or total cost estimated too high | Document. The cash must still pay for unfinished work, so do not spend it elsewhere |
+| Large under-billing | Behind on billing, unapproved change orders, or a cost overrun not yet in the estimate | Find out which. Bill what is billable; if the estimate is stale, fix it, because revenue may be overstated |
 
 ---
 

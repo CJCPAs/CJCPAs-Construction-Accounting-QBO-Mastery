@@ -49,7 +49,7 @@ Construction sales and use tax is one of the most complex areas of tax complianc
 │  • Typically applies to retail-type sales, not installation                │
 │                                                                              │
 │  THE COMPLICATION:                                                          │
-│  Some states treat contractors as resellers                                 │
+│  Some states treat contractors as resellers (or tax the whole job)          │
 │  Some have different rules for different contract types                     │
 │  Some tax labor, some don't                                                 │
 │  Some have special rules for certain industries                             │
@@ -78,7 +78,7 @@ TANGIBLE PERSONAL PROPERTY:
 ───────────────────────────
 Items that remain movable/removable
 • Contractor may be RESELLER
-• May charge tax on these items
+• May have to charge tax on these items
 • Or may be subject to other rules
 
 Examples:
@@ -118,19 +118,21 @@ THE GRAY AREAS:
 │  Treatment: Reseller of materials                                           │
 │  Tax on purchases: NO (resale certificate)                                  │
 │  Tax on billings: YES (on materials, possibly labor)                        │
-│  Common in: Arizona, New Mexico, Hawaii (on all)                            │
+│  Seen in: WA custom contracts, TX separated contracts;                      │
+│     AZ, NM, HI use gross receipts-type taxes instead (see below)            │
 │                                                                              │
 │  TYPE 3: HYBRID                                                              │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │  Treatment: Depends on contract type                                        │
 │  Lump sum contracts: Consumer treatment                                     │
 │  T&M contracts: May have different treatment                                │
-│  Common in: Several states have this distinction                            │
+│  Example: Texas (lump-sum vs. separated contracts)                          │
 │                                                                              │
 │  TYPE 4: EXEMPT WORK                                                         │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │  Treatment: Work for exempt entities                                        │
-│  Government projects: Often exempt                                          │
+│  Government projects: Owner is often exempt, but in many states             │
+│     YOU still owe tax on materials you buy for the job                      │
 │  Non-profit: May be exempt                                                  │
 │  Must have proper exemption certificates                                    │
 │                                                                              │
@@ -146,9 +148,9 @@ START: What type of work are you doing?
        │
        ├─► Installing materials into real property?
        │   │
-       │   └─► YES: Are you in AZ, NM, HI, or similar?
+       │   └─► YES: Are you in AZ, NM, HI, WA, or similar?
        │         │
-       │         ├─► YES: You're likely a retailer, charge tax
+       │         ├─► YES: Tax may apply to the contract price
        │         │
        │         └─► NO: You're likely a consumer, pay tax on purchases
        │
@@ -158,7 +160,7 @@ START: What type of work are you doing?
        │
        ├─► Repair vs. new construction?
        │   │
-       │   └─► CHECK: Some states have different rules for repair
+       │   └─► CHECK: TX, NY and others tax many repairs
        │
        └─► Working for government/exempt entity?
            │
@@ -185,10 +187,10 @@ START: What type of work are you doing?
 │  ─────────────────────────────────┼────────────┼────────────┤               │
 │  New construction - lump sum      │ YES        │ NO         │ Typical       │
 │  New construction - T&M           │ YES*       │ NO*        │ Varies        │
-│  Remodel - lump sum               │ YES        │ NO         │ Typical       │
+│  Remodel - lump sum               │ YES        │ NO*        │ TX/NY tax     │
 │  Remodel - T&M                    │ YES*       │ NO*        │ Varies        │
-│  Repair only (no materials)       │ N/A        │ NO*        │ Usually no    │
-│  Repair with materials            │ YES        │ NO         │ Typical       │
+│  Repair only (no materials)       │ N/A        │ NO*        │ Varies        │
+│  Repair with materials            │ YES*       │ NO*        │ Varies        │
 │  Maintenance contract             │ YES        │ MAYBE      │ Varies        │
 │  Equipment installation (perm.)   │ YES        │ NO         │ Typical       │
 │  Appliance sale + delivery        │ RESALE     │ YES        │ Retail sale   │
@@ -206,22 +208,29 @@ START: What type of work are you doing?
 ```
 IS LABOR TAXABLE?
 
-Most states: Labor for real property improvement is NOT taxable
-Some states: Tax applies to TOTAL contract (materials + labor)
+Many states: Labor for real property improvement is NOT taxable
+Some states: Tax applies to all or most of the contract price
 
-TAX-ON-TOTAL STATES (as of 2024):
-• Arizona - Tax on gross receipts (TPT)
-• Hawaii - GET on gross receipts
+TAX REACHES THE CONTRACT PRICE (as of December 2026):
+• Arizona - Transaction privilege tax on prime contracting
+  (modification work), generally on 65% of gross after deductions
+• Hawaii - General excise tax on gross receipts
 • New Mexico - Gross receipts tax
-• Washington - Some B&O tax implications
+• Washington - Retail sales tax on the total price of custom
+  construction for a consumer, labor included, plus B&O tax
 
-LABOR-EXEMPT STATES (most others):
-• Texas - Labor exempt, materials taxed at purchase
-• California - Labor exempt, tax on materials at purchase
-• Florida - Labor exempt for real property
-• (Most states follow this pattern)
+DEPENDS ON THE TYPE OF WORK:
+• Texas - Labor NOT taxed on new construction or residential work.
+  Repair, remodeling and restoration of NONRESIDENTIAL real property
+  IS taxed on the full price, labor included
+• New York - Capital improvements not taxed to the customer;
+  repair, maintenance and installation generally are taxed
 
-⚠️ EVEN IN LABOR-EXEMPT STATES:
+LABOR GENERALLY NOT TAXED ON REAL PROPERTY CONTRACTS:
+• California - Tax on materials at purchase; fixtures differ
+• Florida - Tax on materials at purchase for most contracts
+
+⚠️ EVEN WHERE CONSTRUCTION LABOR IS NOT TAXED:
 • Fabrication labor may be taxable
 • Repair labor (vs. improvement) may differ
 • Some services ancillary to construction may be taxable
@@ -255,7 +264,7 @@ LABOR-EXEMPT STATES (most others):
 │  ─────────────────────────────────────────────────────────────────────────  │
 │  You buy specialty materials online from out-of-state vendor                │
 │  Purchase price: $5,000                                                     │
-│  Sales tax charged: $0 (vendor has no nexus in your state)                 │
+│  Sales tax charged: $0 (vendor did not collect your state's tax)           │
 │  Your state sales/use tax rate: 8.25%                                       │
 │  Use tax you owe: $5,000 × 8.25% = $412.50                                 │
 │                                                                              │
@@ -275,20 +284,24 @@ Review all purchases for:
 • No sales tax on invoice
 • Out-of-state vendor
 • Items that will be used in your state
+• Tax charged at a lower rate, or paid to another state
 
 Step 2: Calculate Use Tax Due
 ─────────────────────────────
 Purchase Amount × State/Local Rate = Use Tax
+Less: credit for sales tax properly paid to another state, if your
+state allows it (most do; keep the receipt)
 
 Step 3: Record in QBO
 ──────────────────────
 Option A: Add to purchase
-  Debit: Expense/Asset Account (full amount)
-  Debit: Use Tax Expense (or track as liability)
-  Credit: Cash/AP
+  Debit: Materials / Job Cost (purchase price)
+  Debit: Materials / Job Cost (use tax, coded to the same job)
+  Credit: Cash/AP (amount owed the vendor)
+  Credit: Use Tax Payable (amount owed the state)
 
 Option B: Accrue monthly
-  Debit: Use Tax Expense
+  Debit: Use Tax Expense or Job Cost (split by project)
   Credit: Use Tax Payable
 
 Step 4: Remit to State
@@ -321,15 +334,15 @@ At month-end, review all out-of-state/untaxed purchases:
 Dr. Use Tax Expense (or COGS)         $XXX.XX
   Cr. Use Tax Payable                          $XXX.XX
 
-Memo: Use tax accrual - January 2024
+Memo: Use tax accrual - January 2027
 
-Method 3: QBO Automated Sales Tax
-─────────────────────────────────
-If using QBO's automated sales tax:
-• Some versions can track use tax
-• Check Settings → Sales Tax → Use Tax
-• May auto-calculate on qualifying purchases
+When you pay the state (either method):
+──────────────────────────────────────
+Dr. Use Tax Payable            $412.50
+  Cr. Checking                              $412.50
 ```
+
+QBO's Sales Tax Center tracks tax you *collect* on sales. Intuit's guidance for [use tax](https://quickbooks.intuit.com/learn-support/en-us/help-article/sales-taxes/track-usage-tax/L6K1s10sT_US_en_US) is to track it yourself, so set up a **Use Tax Payable** liability account and use one of the methods above.
 
 ---
 
@@ -365,7 +378,7 @@ If using QBO's automated sales tax:
 │                                                                              │
 │  4. CONTRACTOR EXEMPTION                                                     │
 │     Purpose: Some states have contractor-specific exemptions                │
-│     Example: Texas has exemption for "new construction" materials          │
+│     Example: materials for certain exempt-owner projects                   │
 │     Risk: Must meet specific criteria                                       │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -376,13 +389,14 @@ If using QBO's automated sales tax:
 ```
 EXEMPTION CERTIFICATE MANAGEMENT:
 
-RECEIVING FROM VENDORS (When you're buying):
+GIVING TO VENDORS (When you're buying):
 ────────────────────────────────────────────
 Most contractors should NOT give resale certificates to vendors
 because you're the consumer, not reseller.
 
-Exception: Items you actually resell (e.g., appliances, fixtures
-sold separately from installation)
+Exceptions: Items you actually resell (e.g., appliances sold separately
+from installation), and states or contract types that treat you as the
+seller (such as Texas separated contracts or Washington custom jobs)
 
 RECEIVING FROM CUSTOMERS (When you're selling):
 ───────────────────────────────────────────────
@@ -397,12 +411,17 @@ If customer claims exemption:
 4. Organize by customer
 
 COMMON EXEMPT CUSTOMERS:
-• Federal government (always exempt)
+• Federal government (direct purchases are exempt)
 • State/local government (usually exempt)
 • Schools and universities (often exempt)
 • Non-profits 501(c)(3) (varies by state/purchase type)
 • Religious organizations (varies)
 • Manufacturers (for manufacturing equipment/materials)
+
+⚠️ THE OWNER'S EXEMPTION IS NOT AUTOMATICALLY YOURS. In many states a
+contractor working for a government or nonprofit still pays tax on
+materials. Some states allow a pass-through certificate or an owner
+direct-purchase program. Settle this BEFORE you bid.
 
 QBO STORAGE:
 • Attach certificates to customer record
@@ -421,27 +440,27 @@ QBO STORAGE:
 │                    STATE TAX TREATMENT CATEGORIES                            │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  CATEGORY 1: CONTRACTOR AS CONSUMER (Most States)                           │
+│  CATEGORY 1: CONTRACTOR GENERALLY THE CONSUMER (Most States)                │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  States: TX, CA, FL, NY, IL, PA, OH, MI, GA, NC, and most others           │
+│  Examples: CA, FL, IL, PA, OH, MI, GA, NC (each has exceptions)            │
 │  Treatment:                                                                  │
 │  • Pay tax when you buy materials                                           │
-│  • Don't charge tax on contracts (real property)                           │
+│  • Generally don't charge tax on real property contracts                   │
 │  • May charge tax on some retail items                                     │
 │                                                                              │
 │  CATEGORY 2: GROSS RECEIPTS TAX (Tax on Everything)                         │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  States: AZ, HI, NM                                                         │
+│  States: AZ, HI, NM (WA also taxes custom contracts in full)                │
 │  Treatment:                                                                  │
-│  • Tax on total contract amount (or gross receipts)                        │
+│  • Tax on the contract amount, sometimes after deductions (AZ)             │
 │  • May buy materials tax-free (for resale)                                 │
 │  • Very different from sales tax model                                     │
 │                                                                              │
 │  CATEGORY 3: MIXED/COMPLEX RULES                                            │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  States: Many have nuances                                                  │
+│  States: TX, NY, WA, and many others have nuances                           │
 │  Examples:                                                                   │
-│  • Some tax repair but not new construction                                │
+│  • TX (nonresidential) and NY tax repair but not new construction          │
 │  • Some have different rules for residential vs. commercial                │
 │  • Some have contractor-specific exemptions                                │
 │                                                                              │
@@ -460,46 +479,73 @@ QBO STORAGE:
 ```
 TEXAS:
 ──────
-• Contractors are consumers
-• Pay tax on materials when purchased
-• Don't charge tax on real property contracts
-• Exemptions: Manufacturing, certain new construction
+• NEW CONSTRUCTION and RESIDENTIAL work: labor is not taxable
+• NONRESIDENTIAL repair, remodeling, restoration: TAXABLE on the
+  full charge, labor AND materials
+• Lump-sum contract (nontaxable work): you are the consumer and pay
+  tax on materials when you buy them
+• Separated contract: you may buy incorporated materials for resale,
+  then collect tax from the customer on the materials charge
+• Exempt owner: materials incorporated into the job may be exempt
+  with proper certificates; equipment you rent is still taxable
 • Rate: 6.25% state + up to 2% local
 
 CALIFORNIA:
 ───────────
-• Contractors are consumers
-• Pay tax on materials at purchase
-• "Fixtures" vs. "materials" distinction matters
+• Contractors are generally CONSUMERS of materials: pay tax at purchase
+• Contractors are generally RETAILERS of fixtures: tax is due on the
+  sale of the fixture
 • Fabrication has special rules
-• Rate: 7.25% state + local (up to ~10.75%)
+• Rate: 7.25% base; combined rates run above 11% in some places.
+  Look up the job address with CDTFA
 
 FLORIDA:
 ────────
-• Contractors are consumers
-• Pay tax on materials
-• Real property contracts not taxable
-• Repair vs. improvement distinction exists
-• Rate: 6% state + local discretionary
+• Contractors on most real property contracts (lump sum, cost-plus)
+  are consumers: pay tax on materials, charge none to the customer
+• A contract that itemizes materials and labor separately, with a
+  separate price for each, can be treated as a retail sale
+• Rate: 6% state + local discretionary surtax
 
 ARIZONA:
 ────────
-• Transaction Privilege Tax (TPT) - gross receipts
-• Prime contractors taxed on total contract
-• May deduct subcontractor payments
-• Complex local (city) taxes
-• State rate: 5.6% + local varies significantly
+• Prime contracting TPT applies to MODIFICATION work, generally on 65%
+  of gross proceeds after deductions
+• Maintenance, repair, replacement and alteration (MRRA) work directly
+  for the property owner: no prime contracting tax; you pay tax on
+  materials at purchase instead
+• Subcontractors are generally not taxed when working for a taxable
+  prime contractor with the right certificate (Form 5005)
+• City taxes add complexity
+• State rate: 5.6% + county and city rates
 
 NEW YORK:
 ─────────
-• Contractors are consumers
-• Capital improvement exemption available
-• Must give customer Form ST-124
-• Installation of TPP may be taxable
+• Contractors pay tax on materials, even for capital improvements
+• Capital improvement: the CUSTOMER gives YOU Form ST-124, and you do
+  not charge tax. Without it, you may be liable for the tax
+• ST-124 does NOT let you buy materials tax-free
+• Repair, maintenance and installation work is generally taxable to the
+  customer, labor included
 • Rate: 4% state + local (NYC = 8.875% total)
+
+WASHINGTON:
+───────────
+• Custom work for a consumer: collect retail sales tax on the TOTAL
+  charge, labor included; buy incorporated materials for resale
+• Speculative builders (building on land they own): pay tax on
+  materials and subcontractor charges
+• B&O tax applies separately
 
 ⚠️ THESE ARE SUMMARIES ONLY - Consult state-specific guidance!
 ```
+
+**Primary sources (rules change; read the current version):**
+- Texas: [Repair and remodeling, Pub. 94-116](https://comptroller.texas.gov/taxes/publications/94-116.php) and [Real property construction, Pub. 96-259](https://comptroller.texas.gov/taxes/publications/96-259.php)
+- California: [CDTFA Publication 9, Construction and Building Contractors](https://cdtfa.ca.gov/formspubs/pub9.pdf)
+- Arizona: [ADOR MRRA contracting](https://azdor.gov/transaction-privilege-tax/contracting-guidelines/mrra-contracting)
+- New York: [Capital improvements bulletin](https://tax.ny.gov/pubs_and_bulls/tg_bulletins/st/capital_improvements.htm)
+- Washington: [DOR construction industry guide](https://dor.wa.gov/education/industry-guides/construction/overview)
 
 ---
 
@@ -512,15 +558,15 @@ QBO SALES TAX SETUP FOR CONTRACTORS:
 
 Step 1: Enable Sales Tax
 ────────────────────────
-Navigation: Settings ⚙️ → Sales Tax → Set up sales tax
+Navigation: All apps → Sales tax (or search "sales tax")
 • Enter business address
-• QBO will determine your rates
+• QBO suggests rates from addresses. It does NOT know whether your
+  contract is taxable; you decide that
 
 Step 2: Configure Tax Rates
 ───────────────────────────
 QBO will auto-populate rates based on location
 You may need to add:
-• Use tax rate (if not automatic)
 • Specific local rates
 • Special rates for certain transactions
 
@@ -567,11 +613,8 @@ Benefits:
 • Useful for analysis
 • May help with exemption claims
 
-Option 3: Use QBO's Expense Tax Feature
-───────────────────────────────────────
-If available in your QBO version:
-• Settings → Expenses → Track sales tax
-• QBO will track tax on expense transactions
+Do not post tax you PAID to vendors into "Sales Tax Payable." That
+account is for tax you COLLECTED and owe the state.
 ```
 
 ### Sales Tax Reporting
@@ -587,7 +630,7 @@ For Contractors (Tax Paid on Purchases):
 
 For Contractors Who Collect Tax:
 ───────────────────────────────
-Navigation: Taxes → Sales Tax
+Navigation: All apps → Sales tax
 • See tax collected
 • See tax owed
 • File returns (if using QBO filing)
@@ -625,7 +668,7 @@ Use Tax Tracking:
 │     Fix: Track and remit use tax monthly/quarterly                         │
 │                                                                              │
 │  3. WRONG TREATMENT IN GROSS RECEIPTS STATES                                │
-│     Mistake: Treating AZ/HI/NM like consumer states                        │
+│     Mistake: Treating AZ/HI/NM/WA like consumer states                     │
 │     Result: Significant tax liability                                      │
 │     Fix: Understand your state's system                                    │
 │                                                                              │
@@ -722,7 +765,8 @@ IF AUDITED:
 • Respond promptly to requests
 • Provide only what's requested
 • Keep copies of everything provided
-• Consider professional representation
+• Consider professional representation before the first meeting
+• Never alter, backdate or withhold records an auditor has requested
 • Know your appeal rights
 ```
 
@@ -737,12 +781,12 @@ IF AUDITED:
 │                                                                              │
 │  GENERAL RULE (Most States):                                                │
 │  • Pay tax when you BUY materials                                           │
-│  • Don't charge tax on contracts for real property improvement             │
+│  • Often no tax on contracts for real property improvement                 │
 │  • May charge tax on items sold separately                                  │
 │                                                                              │
 │  USE TAX:                                                                    │
 │  • Owe when no sales tax was charged                                        │
-│  • Rate = your local sales tax rate                                         │
+│  • Rate = usually the rate where the item is used (often the job site)      │
 │  • Report on sales tax return or separately                                │
 │                                                                              │
 │  EXEMPTION CERTIFICATES:                                                     │
@@ -754,7 +798,9 @@ IF AUDITED:
 │  • Arizona - Transaction Privilege Tax                                      │
 │  • Hawaii - General Excise Tax                                              │
 │  • New Mexico - Gross Receipts Tax                                          │
-│  • Washington - B&O Tax considerations                                      │
+│  • Washington - Sales tax on full custom contract price, plus B&O           │
+│  • Texas - Nonresidential repair/remodel taxed, labor included              │
+│  • New York - Repairs taxed; need ST-124 for capital improvements           │
 │                                                                              │
 │  WHEN IN DOUBT:                                                              │
 │  • Consult your state's tax authority website                              │

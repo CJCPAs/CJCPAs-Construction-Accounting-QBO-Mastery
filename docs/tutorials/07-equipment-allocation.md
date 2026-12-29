@@ -10,6 +10,8 @@ Construction companies use significant equipment—from small tools to heavy mac
 
 This chapter covers equipment tracking strategies and implementation in QBO.
 
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
+
 ---
 
 ## The Equipment Cost Problem
@@ -74,6 +76,7 @@ Your internal equipment rate should recover all costs of owning and operating eq
 
 ```
 Annual Equipment Cost = Depreciation + Insurance + Maintenance + Storage + Licensing + Interest
+(Fuel and the operator are NOT in this rate. Charge them to the job separately.)
 
 Hourly Rate = Annual Equipment Cost ÷ Estimated Annual Hours of Use
 
@@ -105,9 +108,9 @@ Estimated annual use: 1,500 hours
 Hourly Rate: $43,000 ÷ 1,500 = $28.67/hour
 
 Alternate Rates:
-Daily (8 hours):  $28.67 × 8 = $230/day
+Daily (8 hours):  $28.67 × 8 = $229.36, rounded to $230/day
 Weekly (5 days):  $230 × 5 = $1,150/week
-Monthly:          $1,150 × 4.33 = $4,980/month
+Monthly:          $1,150 × 4.33 = $4,980/month (rounded)
 ```
 
 ### Rate Comparison: Own vs. Rent
@@ -118,7 +121,8 @@ Your Internal Rate: $230/day
 Rental Company Rate: $450/day
 
 Break-Even Analysis:
-If you use the excavator 95+ days/year, ownership is cheaper.
+$43,000 annual cost ÷ $450/day = 95.6 days
+If you use the excavator 96+ days/year, ownership is cheaper.
 Actual use last year: 180 days
 Decision: Ownership is correct.
 
@@ -136,32 +140,39 @@ Equipment profit: $220/day
 
 **Step 1: Create Fixed Asset Accounts**
 
-1. Go to **Settings ⚙️** → **Chart of Accounts**
+1. Go to **All apps** → **Accounting** → **Chart of Accounts** (or **Settings ⚙️** → **Chart of Accounts**)
 2. Create accounts:
 
 | Account # | Name | Type | Detail Type |
 |-----------|------|------|-------------|
-| 15000 | Equipment & Vehicles | Fixed Assets | Machinery & Equipment |
-| 15100 | ↳ Excavators | Fixed Assets | Machinery & Equipment |
-| 15200 | ↳ Loaders | Fixed Assets | Machinery & Equipment |
-| 15300 | ↳ Trucks | Fixed Assets | Machinery & Equipment |
-| 15400 | ↳ Small Equipment | Fixed Assets | Machinery & Equipment |
-| 15500 | ↳ Tools | Fixed Assets | Machinery & Equipment |
-| 15900 | Accumulated Depreciation - Equip | Fixed Assets | Accumulated Depreciation |
+| 15300 | Vehicles (trucks) | Fixed Assets | Vehicles |
+| 15350 | Accumulated Depreciation - Vehicles | Fixed Assets | Accumulated Depreciation |
+| 15400 | Equipment - Heavy (excavators, loaders) | Fixed Assets | Machinery & Equipment |
+| 15450 | Accumulated Depreciation - Heavy Equip | Fixed Assets | Accumulated Depreciation |
+| 15500 | Equipment - Small/Office | Fixed Assets | Machinery & Equipment |
+| 15550 | Accumulated Depreciation - Small Equip | Fixed Assets | Accumulated Depreciation |
+
+Keep the detail for each machine in a fixed asset register rather than in separate accounts.
 
 **Step 2: Create Equipment Cost Accounts**
 
 | Account # | Name | Type | Detail Type |
 |-----------|------|------|-------------|
-| 50400 | Equipment Costs - Direct | COGS | Equipment Rental-COS |
-| 50410 | ↳ Equipment - Owned | COGS | Equipment Rental-COS |
-| 50420 | ↳ Equipment - Rental | COGS | Equipment Rental-COS |
-| 50430 | ↳ Equipment - Fuel | COGS | Equipment Rental-COS |
-| 50440 | ↳ Small Tools | COGS | Supplies & Materials-COGS |
-| 60400 | Equipment Expenses - Overhead | Expense | Equipment Rental |
-| 60410 | ↳ Equipment Maintenance | Expense | Repairs & Maintenance |
-| 60420 | ↳ Equipment Insurance | Expense | Insurance |
-| 60430 | ↳ Equipment Depreciation | Expense | Depreciation |
+| 54000 | EQUIPMENT - DIRECT | COGS | Equipment Rental-COS |
+| 54100 | ↳ Equipment - Owned Charges | COGS | Equipment Rental-COS |
+| 54200 | ↳ Equipment - Rental | COGS | Equipment Rental-COS |
+| 54300 | ↳ Equipment - Fuel (Job) | COGS | Equipment Rental-COS |
+| 54400 | ↳ Small Tools - Job | COGS | Supplies & Materials-COGS |
+| 62000 | VEHICLES & EQUIPMENT - OVERHEAD | Expense | Equipment Rental |
+| 62400 | ↳ Equipment Maintenance - Shop | Expense | Repair & Maintenance |
+| 62600 | ↳ Depreciation - Equipment | Expense | Depreciation |
+| 62700 | ↳ Equipment Insurance | Expense | Insurance |
+| 62800 | ↳ Small Tools & Supplies - Shop | Expense | Supplies & Materials |
+| 62900 | ↳ Equipment Costs Applied to Jobs (contra) | Expense | Equipment Rental |
+
+**62900 Equipment Costs Applied to Jobs** collects the credits when you charge equipment to jobs. The actual depreciation, insurance and maintenance accounts stay untouched, so you can compare what you spent with what you recovered.
+
+These numbers match the [Job Costing Setup](./03-job-costing-setup.md) tutorial and [Chart of Accounts Template 1](../templates/09-chart-of-accounts.md).
 
 **Step 3: Create Internal Equipment "Vendor"**
 
@@ -176,14 +187,14 @@ Equipment profit: $220/day
 
 | Name | Type | Income Account | Expense Account |
 |------|------|----------------|-----------------|
-| Equipment - Excavator | Service | 40400 Equipment Income | 50410 Equipment-Owned |
-| Equipment - Loader | Service | 40400 Equipment Income | 50410 Equipment-Owned |
-| Equipment - Skid Steer | Service | 40400 Equipment Income | 50410 Equipment-Owned |
-| Equipment Rental Expense | Service | N/A | 50420 Equipment-Rental |
+| Equipment - Excavator | Service | 40400 Equipment Revenue | 54100 Equipment - Owned Charges |
+| Equipment - Loader | Service | 40400 Equipment Revenue | 54100 Equipment - Owned Charges |
+| Equipment - Skid Steer | Service | 40400 Equipment Revenue | 54100 Equipment - Owned Charges |
+| Equipment Rental Expense | Service | N/A | 54200 Equipment - Rental |
 
 ### Option 2: Equipment as Inventory (For Equipment-Heavy Operations)
 
-For companies that manage large equipment fleets, consider:
+Despite the heading, do not record your own fleet as *inventory* in QBO. Inventory is goods held for sale; a fleet is fixed assets. For companies that manage large equipment fleets, consider:
 - Dedicated equipment management software
 - Integration with QBO for financials
 - Examples: EquipmentShare, HCSS Equipment
@@ -239,27 +250,28 @@ Memo: Equipment allocations per usage log
 
 Account                           Debit      Credit    Customer
 ───────────────────────────────────────────────────────────────────────────
-50410 Equipment - Owned          $2,300                Job A
-50410 Equipment - Owned          $1,840                Job B
-50410 Equipment - Owned            $900                Job A
-50410 Equipment - Owned          $1,800                Job B
-50410 Equipment - Owned            $900                Job C
-50410 Equipment - Owned          $2,250                Job A
-50410 Equipment - Owned            $750                Job C
-60430 Equipment Depreciation       $460                (Shop/Idle)
-  60430 Equipment Depreciation               $11,200
+54100 Equipment - Owned          $2,300                Job A
+54100 Equipment - Owned          $1,840                Job B
+54100 Equipment - Owned            $900                Job A
+54100 Equipment - Owned          $1,800                Job B
+54100 Equipment - Owned            $900                Job C
+54100 Equipment - Owned          $2,250                Job A
+54100 Equipment - Owned            $750                Job C
+  62900 Equipment Costs Applied             $10,740    (none)
 ───────────────────────────────────────────────────────────────────────────
+Total                           $10,740     $10,740
 
 Summary by Job:
 Job A: $2,300 + $900 + $2,250 = $5,450
 Job B: $1,840 + $1,800 = $3,640
 Job C: $900 + $750 = $1,650
-Overhead (Idle): $460
+Charged to jobs: $10,740
+Overhead (Idle): $460 (no entry; the cost is already in overhead)
 ```
 
 **WHY This Entry Works:**
 - Debits go to job-level COGS (with Customer assignment)
-- Credit offsets the overhead depreciation expense
+- Credit goes to a contra-expense that offsets actual equipment costs in overhead
 - Net effect: Equipment costs moved from overhead to jobs
 
 ### Method 2: Bills from Internal Equipment Company
@@ -268,7 +280,7 @@ Create a bill from your internal equipment "vendor" for each allocation.
 
 **HOW:**
 
-1. Go to **+ New** → **Bill**
+1. Go to **+ Create** → **Bill**
 2. Vendor: Internal Equipment Charges
 3. Bill Date: Last day of month
 4. Add line items:
@@ -276,7 +288,8 @@ Create a bill from your internal equipment "vendor" for each allocation.
    - **Amount**: $2,300
    - **Customer**: Job A
 5. Repeat for each job/equipment combination
-6. Save
+6. Add one final line, in **Category details**, for the **negative total** to 62900 Equipment Costs Applied (no customer). The bill then totals $0
+7. Save
 
 **WHY Bills Work:**
 - Creates clear paper trail
@@ -284,11 +297,12 @@ Create a bill from your internal equipment "vendor" for each allocation.
 - Appears in job cost reports naturally
 
 **The Payment Problem:**
-These bills need to be "paid" to clear AP. Create a journal entry:
+If you leave out the offsetting line, the bill creates a payable to nobody. To clear one that already exists:
 ```
-Debit: Internal Equipment Clearing (or Equity account)
-Credit: Accounts Payable (to Internal Equipment vendor)
+Debit:  Accounts Payable (vendor: Internal Equipment Charges)
+Credit: 62900 Equipment Costs Applied
 ```
+Then apply the journal entry to the open bill in **Pay bills**. Do not use an equity account: that would overstate both expense and equity.
 
 ### Method 3: Time Tracking for Equipment
 
@@ -296,13 +310,14 @@ Use QBO's time tracking to log equipment hours.
 
 **HOW:**
 
-1. Create an "employee" for each equipment unit: "Excavator - CAT 320"
+1. Create a placeholder **vendor** (not an employee) for each equipment unit: "Excavator - CAT 320". An "employee" would mix machines into payroll and headcount
 2. Create service item: "Equipment - Excavator" with hourly rate
 3. Log "time" entries for equipment usage:
    - Time: 8 hours
    - Customer: Job A
    - Service: Equipment - Excavator
 4. At month-end, these hours appear in time reports by customer
+5. Time entries do not post cost to the books. Use the hours to prepare the Method 1 journal entry
 
 **Pros**: Uses existing QBO feature, easy logging
 **Cons**: Confuses equipment with labor, reporting challenges
@@ -317,7 +332,7 @@ When renting equipment:
 
 **HOW:**
 
-1. Go to **+ New** → **Bill** (or Expense)
+1. Go to **+ Create** → **Bill** (or Expense)
 2. Vendor: Rental company name
 3. In line items:
    - **Product/Service**: Equipment Rental Expense
@@ -379,6 +394,8 @@ Skid Steer       │ 65             │ 58        │ 89%         │ $8,700  �
 ─────────────────┴────────────────┴───────────┴─────────────┴─────────┴─────────┴────────
 
 * Loaders and Skid Steer charged at internal cost only (not billed to customers)
+Cost = days used × internal daily rate. The cost of idle days is not shown here,
+so low-utilization machines cost more than this table suggests.
 
 Analysis:
 - Excavator #2 at 58% utilization - consider selling or increasing marketing
@@ -408,11 +425,11 @@ RENTAL COST:
 Daily rate: $350/day
 
 BREAK-EVEN:
-$25,000 ÷ $350 = 71 days
+$25,000 ÷ $350 = 71.4 days
 
 DECISION:
-If using > 71 days/year: OWN
-If using < 71 days/year: RENT
+If using 72+ days/year: OWN
+If using 71 or fewer:   RENT
 
 Your projected usage: 120 days/year
 Recommendation: OWN (saves $17,000/year vs. rental)
@@ -455,7 +472,7 @@ Date    │ Equipment     │ Gallons │ Price  │ Job      │ Amount
    - **Product/Service**: Fuel - Job
    - **Amount**: Fuel cost
    - **Customer**: Assign to project
-3. For shop/general fuel, leave Customer blank (goes to overhead)
+3. For shop/general fuel, use a **separate item mapped to an overhead account**. Leaving Customer blank does not move the cost to overhead; it stays in COGS with no job
 
 ---
 
@@ -477,12 +494,14 @@ Small tools (< $500) and consumables are typically:
 | $100 - $500 | Yes | Expense to job |
 | > $500 | N/A | Evaluate capitalization |
 
+These dollar cut-offs are examples; set your own written policy. For federal tax, the de minimis safe harbor election generally allows expensing items up to $2,500 each ($5,000 with an applicable financial statement such as an audit) if your books treat them the same way ([IRS](https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations)).
+
 ### Recording Small Tools
 
 **HOW:**
 1. Use Product/Service: "Small Tools"
-2. Expense account: 50440 Small Tools (COGS) if assigning to job
-3. Expense account: 60450 Small Tools & Supplies if overhead
+2. Expense account: 54400 Small Tools - Job (COGS) if assigning to job
+3. Expense account: 62800 Small Tools & Supplies - Shop if overhead
 
 ---
 
@@ -490,35 +509,36 @@ Small tools (< $500) and consumables are typically:
 
 ### Monthly Reconciliation
 
-**Goal**: Verify equipment costs allocated to jobs equal (or approximate) actual equipment costs.
+**Goal**: Compare what equipment actually cost with what you charged to jobs. They rarely match exactly; the gap tells you whether your rates are right.
 
 ```
 EQUIPMENT COST RECOVERY CHECK - January 2024
 
-ACTUAL EQUIPMENT COSTS:
-Depreciation expense:         $11,200
-Insurance (allocated):         $1,500
-Maintenance:                   $2,800
-Fuel (direct to jobs):        $4,200
-────────────────────────────────────────
-Total Equipment Cost:         $19,700
+ACTUAL OWNING AND OPERATING COSTS (before fuel):
+Depreciation expense:              $6,500
+Insurance (allocated):               $900
+Maintenance:                       $3,000
+Storage, licensing, interest:      $1,250
+─────────────────────────────────────────
+Total to recover:                 $11,650
 
-COSTS ALLOCATED TO JOBS:
-Per journal entries/bills:    $18,500
-Overhead (idle time):          $1,200
-────────────────────────────────────────
-Total Allocated:              $19,700
+RECOVERED:
+Charged to jobs (62900 credit):   $10,740
+Idle time at standard rate:          $460  (stays in overhead)
+─────────────────────────────────────────
+Total explained:                  $11,200
 
-Difference:                        $0 ✓
+Under-recovered:                     $450  (rates slightly low, or cost spike)
 
-Job Detail:
+Job Detail (fuel is charged to jobs directly):
 Job A:  $5,450 equipment + $1,800 fuel = $7,250
 Job B:  $3,640 equipment + $1,400 fuel = $5,040
 Job C:  $1,650 equipment + $1,000 fuel = $2,650
-Idle:   $1,200
-────────────────────────────────────────
-Total:                        $16,140 (excluding insurance, shop fuel)
+─────────────────────────────────────────
+Total to jobs: $10,740 + $4,200 fuel   = $14,940
 ```
+
+If the under- or over-recovery is large, adjust the internal rates. For year-end GAAP statements, your CPA may spread a significant difference across jobs.
 
 ---
 

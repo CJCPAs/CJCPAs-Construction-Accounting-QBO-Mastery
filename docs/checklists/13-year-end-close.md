@@ -4,7 +4,7 @@
 
 Year-end close for construction companies is more complex than typical businesses. You're dealing with WIP adjustments, 1099s for dozens of subcontractors, equipment depreciation, and often an external CPA preparing tax returns.
 
-This comprehensive checklist guides you through the entire year-end process, from initial preparation through final closing and tax filing.
+This checklist guides you through the entire year-end process, from initial preparation through final closing and tax filing.
 
 ---
 
@@ -37,8 +37,8 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │     • Post WIP adjusting entry                                                             │
 │  │                                                                                            │
 │  ├── Week 2-3: Tax Documents                                                                  │
-│  │     • Process W-2s (due to employees by 1/31)                                              │
-│  │     • Process 1099s (due to recipients by 1/31)                                            │
+│  │     • Process W-2s (due 1/31, or next business day)                                        │
+│  │     • Process 1099s (due 1/31, or next business day)                                       │
 │  │     • Review accuracy of all forms                                                         │
 │  │                                                                                            │
 │  ├── Week 4: CPA Preparation                                                                  │
@@ -81,7 +81,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │                                                                                  │
 │  VENDOR/SUBCONTRACTOR TAX INFORMATION                                            │
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
-│  │ □ Pull list of all vendors paid >$600 this year                          │   │
+│  │ □ Pull list of all vendors at/over 1099 threshold ($2,000 for 2026)      │   │
 │  │ □ Verify W-9 on file for each 1099 vendor                                │   │
 │  │ □ Missing W-9s (need to obtain by 12/31):                                │   │
 │  │     1. _________________________ Contact: _____________                  │   │
@@ -103,7 +103,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │     Asset: _________________ Date: _______ Proceeds: $_________          │   │
 │  │     Asset: _________________ Date: _______ Proceeds: $_________          │   │
 │  │ □ Confirm asset records match QBO fixed asset accounts                   │   │
-│  │ □ Section 179 elections planned: Yes / No                                │   │
+│  │ □ Section 179 / bonus depreciation planned: Yes / No                     │   │
 │  │     Assets for 179: ____________________________________________         │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
@@ -179,13 +179,13 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │ □ Bad debt identified: $_____________                                    │   │
 │  │ □ Write-offs to process: $_____________                                  │   │
 │  │ □ Retention receivable verified: $_____________                          │   │
-│  │ □ All work completed in 2024 has been invoiced                           │   │
+│  │ □ All work completed by 12/31 has been invoiced or accrued               │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
 │  ACCOUNTS PAYABLE                                                                │
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
 │  │ □ AP Aging reviewed - total: $_____________                              │   │
-│  │ □ All 2024 invoices entered (check for late-arriving bills)              │   │
+│  │ □ All bills for work through 12/31 entered (watch late arrivals)         │   │
 │  │ □ Retention payable verified: $_____________                             │   │
 │  │ □ Accrued expenses identified:                                           │   │
 │  │     Item: _________________________ Amount: $_____________               │   │
@@ -240,7 +240,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │ □ December vendor bills entered                                          │   │
 │  │ □ December customer invoices created                                     │   │
 │  │ □ Cash receipts through 12/31 recorded                                   │   │
-│  │ □ Cut-off verified (no 2025 transactions in 2024)                        │   │
+│  │ □ Cut-off verified (no next-year transactions in this year)              │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
 │  DECEMBER RECONCILIATIONS                                                        │
@@ -257,7 +257,8 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │                                                                          │   │
 │  │ □ All other bank accounts reconciled                                     │   │
 │  │ □ All credit cards reconciled to December statements                     │   │
-│  │ □ Outstanding check list reviewed (old checks written off?)              │   │
+│  │ □ Outstanding check list reviewed                                        │   │
+│  │    Stale checks: contact payee; state unclaimed property law applies     │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
 │  YEAR-END ADJUSTING ENTRIES                                                      │
@@ -269,6 +270,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │     Costs in Excess of Billings (Asset): $_____________                  │   │
 │  │     Billings in Excess of Costs (Liability): $_____________              │   │
 │  │ □ WIP entry ties to WIP schedule                                         │   │
+│  │ □ Full loss provision booked for any job expected to lose money          │   │
 │  │                                                                          │   │
 │  │ DEPRECIATION                                                             │   │
 │  │ □ Depreciation schedule received from CPA                                │   │
@@ -289,7 +291,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │                                                                          │   │
 │  │ BAD DEBT                                                                 │   │
 │  │ □ Uncollectible accounts written off: $_____________                     │   │
-│  │ □ Bad debt reserve adjusted (if using reserve method): $_____________    │   │
+│  │ □ Allowance for credit losses adjusted (GAAP books): $_____________      │   │
 │  │                                                                          │   │
 │  │ INVENTORY (if applicable)                                                │   │
 │  │ □ Physical inventory count performed: Date: _________                    │   │
@@ -326,7 +328,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │                    Tax Year: _______________                                     │
 ├─────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                  │
-│  DEADLINE: January 31 (to employees and SSA)                                     │
+│  DEADLINE: January 31, or next business day (2026 W-2s: February 1, 2027)        │
 │                                                                                  │
 │  PRE-PROCESSING VERIFICATION                                                     │
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
@@ -337,6 +339,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │ □ Verify employee SSNs are correct                                       │   │
 │  │ □ Verify employee addresses are current                                  │   │
 │  │ □ Review for any employees with >$200K (Additional Medicare)             │   │
+│  │ □ 2026: qualified overtime in Box 12, code TT                            │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
 │  W-2 PROCESSING (Payroll Service or In-House)                                    │
@@ -346,8 +349,8 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │ □ Spot-check several employees for correct information                   │   │
 │  │ □ Verify state W-2s generated (if applicable)                            │   │
 │  │ □ Print or save PDF copies                                               │   │
-│  │ □ Mail/distribute to employees by 1/31: □ Complete                       │   │
-│  │ □ File with SSA (electronic or paper) by 1/31: □ Complete                │   │
+│  │ □ Mail/distribute to employees by due date: □ Complete                   │   │
+│  │ □ File with SSA by due date: □ Complete                                  │   │
 │  │ □ File with state (if required) by deadline: □ Complete                  │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
@@ -377,18 +380,18 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │                    Tax Year: _______________                                     │
 ├─────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                  │
-│  DEADLINE: January 31 (to recipients and IRS)                                    │
+│  DEADLINE: January 31, or next business day (2026 forms: February 1, 2027)       │
 │                                                                                  │
 │  WHO NEEDS A 1099-NEC?                                                           │
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
 │  │ Must issue 1099-NEC if ALL of the following:                             │   │
-│  │ • Paid $600 or more during the year                                      │   │
+│  │ • Paid $2,000+ in 2026 ($2,100+ in 2027; $600+ for 2025)                 │   │
 │  │ • For services (not materials/products)                                  │   │
 │  │ • To non-employee (not W-2 employee)                                     │   │
 │  │ • To individual or non-corporate entity                                  │   │
 │  │                                                                          │   │
 │  │ Generally EXEMPT from 1099:                                              │   │
-│  │ • Corporations (C-Corp and S-Corp) - EXCEPT attorneys                    │   │
+│  │ • Corporations (C-Corp and S-Corp), except attorneys and medical         │   │
 │  │ • Payments for merchandise/products only                                 │   │
 │  │ • Payments via credit card (reported by card processor)                  │   │
 │  │ • Rent payments (use 1099-MISC instead)                                  │   │
@@ -396,7 +399,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │                                                                                  │
 │  VENDOR REVIEW                                                                   │
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
-│  │ □ Run QBO report: Vendors paid $600+ for services                        │   │
+│  │ □ Run QBO report: Vendors at/over threshold for services                 │   │
 │  │ □ Total vendors requiring 1099: _______                                  │   │
 │  │ □ Review each vendor for:                                                │   │
 │  │     □ W-9 on file with TIN                                               │   │
@@ -412,22 +415,22 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │                                                                                  │
 │  1099 PREPARATION IN QBO                                                         │
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
-│  │ □ Go to Settings → Expenses → 1099 contractor settings                   │   │
+│  │ □ Go to Expenses → Vendors → Prepare 1099s (menus vary; use search)      │   │
 │  │ □ Verify company information is correct                                  │   │
 │  │ □ Map accounts to 1099 boxes (usually Box 1 - Nonemployee Compensation)  │   │
 │  │ □ Review contractor setup for each vendor                                │   │
 │  │ □ Run 1099 Detail report                                                 │   │
-│  │ □ Verify totals match accounts payable payments                          │   │
+│  │ □ Tie totals to cash PAID in the year (not bills), less card payments    │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
 │  1099 FILING                                                                     │
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
 │  │ □ Print/generate 1099-NEC forms                                          │   │
 │  │ □ Review each 1099 for accuracy                                          │   │
-│  │ □ Mail Copy B to recipients by 1/31: □ Complete                          │   │
-│  │ □ E-file with IRS by 1/31: □ Complete                                    │   │
+│  │ □ Send Copy B to recipients by due date: □ Complete                      │   │
+│  │ □ E-file with IRS (IRIS) by due date: □ Complete                         │   │
 │  │     OR                                                                   │   │
-│  │ □ Mail Copy A to IRS by 1/31: □ Complete                                 │   │
+│  │ □ Mail Copy A if under 10 total returns: □ Complete                      │   │
 │  │ □ File with state (if required): □ Complete                              │   │
 │  │ □ Retain copies for records (4 years minimum)                            │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
@@ -449,6 +452,12 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │                                                                                  │
 └─────────────────────────────────────────────────────────────────────────────────┘
 ```
+
+**Notes on 2026 forms (filed in early 2027):**
+- **Threshold:** $2,000 for payments made in 2026 and $2,100 for 2027, per [IRS Pub. 15](https://www.irs.gov/publications/p15). States may be lower. Any payment with backup withholding is reportable regardless of amount.
+- **Rent and attorneys:** Rent goes on Form 1099-MISC. Attorney fees for services to your business go on 1099-NEC; gross proceeds paid to an attorney (such as a settlement) go on 1099-MISC, box 10.
+- **E-filing:** If you file 10 or more information returns in total, *counting W-2s and 1099s together*, you must e-file. Starting January 1, 2027 the IRS accepts 1099s electronically only through [IRIS](https://www.irs.gov/FIRE); the old FIRE system is retired. If you file 1099s yourself, get your IRIS access early, since approval can take weeks.
+- **Overtime:** Box 12 code TT reports qualified overtime for the employee's deduction. See the [W-2 instructions](https://www.irs.gov/pub/irs-pdf/iw2w3.pdf). Only the FLSA-required premium portion counts.
 
 ---
 
@@ -515,6 +524,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  CONSTRUCTION-SPECIFIC SCHEDULES                                                 │
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
 │  │ □ WIP Schedule (final year-end version)                                  │   │
+│  │ □ Signed contracts/COs and estimates supporting large jobs               │   │
 │  │ □ Contract backlog report                                                │   │
 │  │ □ Job profitability summary                                              │   │
 │  │ □ Completed contracts list (jobs finished this year)                     │   │
@@ -599,7 +609,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  CLOSE THE YEAR IN QBO                                                           │
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
 │  │ □ Set closing date in QBO:                                               │   │
-│  │     Go to: Settings → Account and Settings → Advanced → Closing Date     │   │
+│  │     Go to: Settings → Account and Settings → Advanced → Close the books  │   │
 │  │     Set date to: 12/31/____                                              │   │
 │  │     Set password (recommended)                                           │   │
 │  │ □ Verify retained earnings rolled forward correctly                      │   │
@@ -611,7 +621,7 @@ This comprehensive checklist guides you through the entire year-end process, fro
 │  │ □ Receive draft tax return from CPA                                      │   │
 │  │ □ Review for obvious errors                                              │   │
 │  │ □ Compare to prior year                                                  │   │
-│  │ □ Verify gross receipts match QBO                                        │   │
+│  │ □ Reconcile gross receipts to QBO (tax method may differ)                │   │
 │  │ □ Approve return for filing                                              │   │
 │  │ □ Sign return (e-sign or physical)                                       │   │
 │  │ □ Pay any tax due                                                        │   │
@@ -638,17 +648,22 @@ This comprehensive checklist guides you through the entire year-end process, fro
 
 ### Federal Tax Deadlines
 
-| Form | Description | Due Date |
-|------|-------------|----------|
-| **W-2** | Employee wages | January 31 (to employees AND SSA) |
-| **1099-NEC** | Nonemployee compensation | January 31 (to recipients AND IRS) |
-| **1099-MISC** | Rents, royalties, other | January 31 (to recipients), February 28/March 31 (to IRS) |
-| **940** | Annual FUTA | January 31 |
-| **941 (Q4)** | Quarterly payroll | January 31 |
-| **1065** | Partnership return | March 15 (K-1s to partners by this date) |
-| **1120-S** | S-Corp return | March 15 (K-1s to shareholders by this date) |
-| **1120** | C-Corp return | April 15 |
-| **Schedule C** | Sole proprietor | April 15 (with personal return) |
+Calendar-year businesses. When a date falls on a weekend or legal holiday, it moves to the next business day. January 31, 2027 is a Sunday.
+
+| Form | Description | Usual Due Date | For 2026 (filed in 2027) |
+|------|-------------|----------------|--------------------------|
+| **W-2** | Employee wages (to employees AND SSA) | January 31 | Mon, February 1, 2027 |
+| **1099-NEC** | Nonemployee compensation (to recipients AND IRS) | January 31 | Mon, February 1, 2027 |
+| **1099-MISC** | Rents, royalties, other: to recipients | January 31 (February 15 if only boxes 8 or 10) | Mon, February 1, 2027 |
+| **1099-MISC** | To IRS | February 28 paper / March 31 e-file | March 1 / March 31, 2027 |
+| **940** | Annual FUTA | January 31 | Mon, February 1, 2027 |
+| **941 (Q4)** | Quarterly payroll | January 31 | Mon, February 1, 2027 |
+| **1065** | Partnership return and K-1s | March 15 | Mon, March 15, 2027 |
+| **1120-S** | S-Corp return and K-1s | March 15 | Mon, March 15, 2027 |
+| **1120** | C-Corp return | April 15 | Thu, April 15, 2027 |
+| **Schedule C** | Sole proprietor (with Form 1040) | April 15 | Thu, April 15, 2027 |
+
+The 1099 dates come from [IRS Pub. 1099](https://www.irs.gov/publications/p1099); the others apply the same weekend rule. Confirm them against the current [IRS Pub. 509 tax calendar](https://www.irs.gov/publications/p509). State dates can differ.
 
 ### Extension Deadlines
 
@@ -659,6 +674,8 @@ This comprehensive checklist guides you through the entire year-end process, fro
 | C-Corps (1120) | April 15 | October 15 |
 | Individuals (1040) | April 15 | October 15 |
 
+**An extension gives you more time to file, not more time to pay.** Estimate and pay any tax by the original due date.
+
 ---
 
 ## Construction-Specific Year-End Issues
@@ -667,21 +684,28 @@ This comprehensive checklist guides you through the entire year-end process, fro
 
 **Critical Items:**
 1. Meet with ALL project managers before finalizing cost-to-complete
-2. Include only APPROVED change orders in contract values
+2. Include approved change orders in contract values. Keep unapproved ones on a separate list for your CPA: ASC 606 allows their revenue only when the change is enforceable and it is probable the revenue will not be significantly reversed later
 3. Verify costs match QBO job cost reports
 4. Calculate over/under billing for each job separately
 5. Document reasoning for any significant estimate changes
+6. Record the full expected loss on any losing contract now
+7. Compare last year's job estimates to final results. Profit fade (margins that shrink as jobs finish) is something sureties and auditors look for
 
 ### Completed Contract Recognition
 
-If using completed contract method (small contractors):
-- Identify all jobs substantially complete in December
+The completed contract method is a **tax** method. It is not a GAAP method under ASC 606, so GAAP financial statements use over-time or point-in-time recognition instead. Tax-basis statements may follow the tax method if they are labeled that way.
+
+If your *tax return* uses it:
+- Broadly available to contractors with average gross receipts of $32 million or less over the three prior tax years (2026 tax years) on contracts expected to finish within two years, and for home construction contracts. See [IRC §460](https://www.law.cornell.edu/uscode/text/26/460)
+- Identify jobs that meet the tax completion rules by year-end (customer use with 5% or less of cost remaining, or final completion and acceptance)
 - Recognize full revenue and cost for those jobs
-- Jobs still in progress: defer recognition
+- Jobs still in progress: defer income and direct costs
+- Give your CPA both the GAAP WIP schedule and the completed/uncompleted job list, since book and tax will differ
+- Some contracts reported on percentage of completion need a look-back interest calculation (Form 8697) when they finish
 
 ### Retention Considerations
 
-- Retention receivable: Asset on balance sheet
+- Retention receivable: Asset on balance sheet. If it still depends on finishing or acceptance, GAAP groups it with contract assets/liabilities
 - Retention payable: Liability on balance sheet
 - Ensure retention accounts are accurate before year-end
 - Consider collectibility of old retention
@@ -694,6 +718,10 @@ Before year-end, decide:
 - Timing of equipment purchases (this year vs. next)
 - Equipment disposals to recognize
 
+**2026 federal limits:** Section 179 up to $2,560,000, reduced once purchases exceed $4,090,000 ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)). Bonus depreciation is 100% for qualifying property *acquired* after January 19, 2025. Equipment must be **placed in service** (ready and available for use) by December 31, not just ordered or paid for. Many states do not follow the federal rules.
+
+Do not buy equipment only for the deduction. As an illustration, a $100,000 purchase that saves $30,000 of tax still uses $70,000 of cash or borrowing power.
+
 ---
 
 ## Common Year-End Mistakes
@@ -703,7 +731,7 @@ Before year-end, decide:
 | Missing W-9s | Can't file accurate 1099s | Collect W-9s throughout year |
 | Stale WIP estimates | Incorrect revenue recognition | Monthly PM meetings |
 | Unreconciled accounts | Incorrect balances | Monthly reconciliations |
-| Late CPA package | Extension required | Start preparation in December |
+| Late CPA package | Extension may be needed | Start preparation in December |
 | Missing 1099 deadline | IRS penalties | Calendar reminder, early prep |
 | Incorrect cut-off | Wrong year's expenses | Review transaction dates |
 | Forgetting accruals | Understated expenses | Use accrual checklist |
@@ -728,8 +756,8 @@ Before year-end, decide:
 - [ ] Finalize WIP schedule
 
 ### January Tasks (Weeks 2-3)
-- [ ] Process W-2s (due 1/31)
-- [ ] Process 1099s (due 1/31)
+- [ ] Process W-2s (due 1/31; February 1 in 2027)
+- [ ] Process 1099s (due 1/31; February 1 in 2027)
 - [ ] Verify all tax documents accurate
 
 ### January Tasks (Week 4)

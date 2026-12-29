@@ -2,7 +2,7 @@
 
 ## Overview
 
-Reports transform your QuickBooks Online data into actionable insights. This guide covers every essential report for construction contractors, including standard reports, custom configurations, and construction-specific metrics.
+Reports transform your QuickBooks Online data into actionable insights. This guide covers the main reports for construction contractors, including standard reports, custom configurations, and construction-specific metrics. The sample reports below use one fictional company and tie to each other. Report names and menus change; if you do not see one, use the search box on the Reports page.
 
 > ⚠️ **Disclaimer**: This guide is for informational purposes only. Consult with a qualified CPA before making business decisions based on reports. See full [disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).
 
@@ -120,14 +120,16 @@ Reports transform your QuickBooks Online data into actionable insights. This gui
 
 ### Profit and Loss by Class
 
-**The most important report for construction contractors.**
+**The most important report for construction contractors.** If you track jobs with Projects (recommended, since QBO Plus allows only 40 classes and locations combined), use Profit and Loss by Customer or the project's own reports the same way.
+
+This sample is dated after the month-end WIP entry, so revenue equals earned revenue, not billings.
 
 ```
 Navigation: Reports → Profit and Loss by Class (or search "profit loss class")
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    PROFIT AND LOSS BY CLASS                                  │
-│                    January 1 - March 31, 2024                                │
+│                    January 1 - March 31, 2026                                │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │                       Smith     Johnson   Martinez   OVERHEAD    TOTAL      │
@@ -156,11 +158,13 @@ Navigation: Reports → Profit and Loss by Class (or search "profit loss class")
 │   Office Salaries          -         -         -    $18,000     $18,000    │
 │   Rent                     -         -         -      4,500       4,500    │
 │   Insurance                -         -         -      6,000       6,000    │
-│   Other Overhead           -         -         -      8,500       8,500    │
+│   Other Overhead           -         -         -      9,000       9,000     │
 │  ────────────────────────────────────────────────────────────────────────── │
-│  Total Operating Exp       -         -         -    $37,000     $37,000    │
-│                                                                              │
-│  NET PROFIT           $47,000   $23,000    $9,500  ($37,000)    $42,500    │
+│  Total Operating Exp       -         -         -    $37,500     $37,500     │
+│                                                                             │
+│  Other Income (interest)   -         -         -        500         500     │
+│                                                                             │
+│  NET PROFIT           $47,000   $23,000    $9,500  ($37,000)    $42,500     │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -237,7 +241,7 @@ Navigation: Reports → Balance Sheet
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    BALANCE SHEET                                             │
-│                    As of March 31, 2024                                      │
+│                    As of March 31, 2026                                      │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  ASSETS                                                                      │
@@ -268,6 +272,7 @@ Navigation: Reports → Balance Sheet
 │    Retainage Payable (to subs)     28,000                                   │
 │    Billings in Excess (Overbill)   55,000                                   │
 │    Credit Cards                     8,500                                   │
+│    Line of Credit                       -                                   │
 │    Payroll Liabilities              12,000                                  │
 │    Current Portion LT Debt          24,000                                  │
 │  ──────────────────────────────────────────                                 │
@@ -275,7 +280,6 @@ Navigation: Reports → Balance Sheet
 │                                                                              │
 │  Long-Term Liabilities                                                       │
 │    Equipment Loans                 $85,000                                  │
-│    Line of Credit                       -                                   │
 │  ──────────────────────────────────────────                                 │
 │  Total Long-Term Liabilities       $85,000                                  │
 │                                                                              │
@@ -300,11 +304,13 @@ Navigation: Reports → Balance Sheet
 WATCH THESE ACCOUNTS:
 
 ASSETS:
-• Retainage Receivable - Money customers owe you after releasing retention
-• Costs in Excess (Underbilling) - You've spent more than billed (WIP asset)
+• Retainage Receivable - Money customers are holding back until release.
+  If release still depends on more work or acceptance, GAAP puts it in the
+  net contract asset or liability, not in receivables
+• Costs in Excess (Underbilling) - You've earned more than billed (WIP asset)
 
 LIABILITIES:
-• Retainage Payable - Money you owe subs after releasing retention
+• Retainage Payable - Money you are holding back from subs until release
 • Billings in Excess (Overbilling) - You've billed more than earned (WIP liability)
 
 The difference between over and underbilling shows if you're:
@@ -323,7 +329,7 @@ for job-level detail.
 For company-wide summary:
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    PROFIT AND LOSS                                           │
-│                    January 1 - March 31, 2024                                │
+│                    January 1 - March 31, 2026                                │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  Revenue                                                                     │
@@ -378,7 +384,7 @@ profitable on paper but struggle with cash.
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    STATEMENT OF CASH FLOWS                                   │
-│                    January 1 - March 31, 2024                                │
+│                    January 1 - March 31, 2026                                │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  OPERATING ACTIVITIES                                                        │
@@ -424,7 +430,7 @@ Navigation: Reports → Accounts Receivable Aging Summary
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    A/R AGING SUMMARY                                         │
-│                    As of March 31, 2024                                      │
+│                    As of March 31, 2026                                      │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  Customer         │ Current │ 1-30  │ 31-60 │ 61-90 │ 91+   │ TOTAL        │
@@ -432,17 +438,20 @@ Navigation: Reports → Accounts Receivable Aging Summary
 │  Smith Family     │ $45,000 │     - │     - │     - │     - │ $45,000      │
 │  Johnson LLC      │  38,000 │ 8,500 │     - │     - │     - │  46,500      │
 │  Martinez Home    │  28,500 │     - │     - │     - │     - │  28,500      │
-│  ABC Corp         │ 125,000 │35,000 │12,000 │     - │     - │ 172,000      │
+│  ABC Corp         │  90,000 │35,000 │12,000 │     - │     - │ 137,000       │
 │  City of Dallas   │  15,000 │     - │ 8,000 │ 5,000 │     - │  28,000      │
 │  ─────────────────┼─────────┼───────┼───────┼───────┼───────┼──────────────│
-│  TOTAL            │$251,500 │$43,500│$20,000│ $5,000│     - │$320,000      │
-│                                                                              │
-│  % of Total:      │  78.6%  │ 13.6% │  6.3% │  1.6% │  0%   │   100%       │
+│  TOTAL            │$216,500 │$43,500│$20,000│ $5,000│     - │$285,000       │
+│                                                                             │
+│  % of Total:      │  76.0%  │ 15.3% │  7.0% │  1.8% │  0%   │   100%*       │
+│                                                                             │
+│  * Percentages may not add to 100 because of rounding.                      │
+│  Tie-out: total equals Accounts Receivable on the balance sheet.            │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 
 INTERPRETATION:
-• 78.6% current - healthy
+• 76.0% current - healthy
 • Watch 31-60 and 61-90 categories
 • Investigate anything 60+ days
 • Government (City of Dallas) often pays slower
@@ -453,14 +462,14 @@ INTERPRETATION:
 To see receivables by specific job:
 
 ```
-Method 1: A/R Aging by Class
-Navigation: Reports → A/R Aging Summary → Customize
-Display columns by: Class
-(Shows aging broken out by job/class)
+Method 1: A/R Aging Detail
+Navigation: Reports → Accounts Receivable Aging Detail → Filter by
+Customer/Project
+(If each job is a project, the project appears as its own customer line)
 
 Method 2: Customer Balance Detail
 Navigation: Reports → Customer Balance Detail
-Filter by customer
+Filter by customer or project
 Shows invoices making up the balance
 ```
 
@@ -481,17 +490,16 @@ Use for: Weekly collection calls
 ### Retainage Receivable Report
 
 ```
-QBO doesn't have built-in retainage reports.
+No QBO plan has built-in retainage reports (a beta exists in Intuit
+Enterprise Suite as of December 2026).
 
 Create custom report:
-1. Reports → Balance Sheet → Customize
-2. Filter to Retainage Receivable account only
-3. Show by Class to see retainage by job
+1. Reports → Transaction Detail by Account → Customize
+2. Dates: All Dates. Filter: Retainage Receivable account only
+3. Group by Customer/Project to see retainage by job
+4. Tie the total to Retainage Receivable on the balance sheet
 
-Or use Transaction Report:
-1. Reports → Transaction List by Account
-2. Filter: Retainage Receivable account
-3. Group by Customer/Job
+Do the same with the Retainage Payable account, grouped by Vendor.
 ```
 
 ---
@@ -505,7 +513,7 @@ Navigation: Reports → Accounts Payable Aging Summary
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    A/P AGING SUMMARY                                         │
-│                    As of March 31, 2024                                      │
+│                    As of March 31, 2026                                      │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  Vendor            │ Current │ 1-30  │ 31-60 │ 61-90 │ 91+   │ TOTAL       │
@@ -513,12 +521,14 @@ Navigation: Reports → Accounts Payable Aging Summary
 │  ABC Lumber        │ $25,000 │ 8,000 │     - │     - │     - │ $33,000     │
 │  XYZ Electric Sub  │  18,500 │     - │     - │     - │     - │  18,500     │
 │  Best Plumbing     │  12,000 │ 5,500 │     - │     - │     - │  17,500     │
-│  Concrete Supply   │  35,000 │15,000 │ 8,000 │     - │     - │  58,000     │
+│  Concrete Supply   │  49,500 │15,000 │ 8,000 │     - │     - │  72,500      │
 │  Tool Rental       │   3,500 │     - │     - │     - │     - │   3,500     │
 │  ──────────────────┼─────────┼───────┼───────┼───────┼───────┼─────────────│
-│  TOTAL             │ $94,000 │$28,500│ $8,000│     - │     - │$130,500     │
-│                                                                              │
-│  % of Total:       │  72.0%  │ 21.8% │  6.1% │   0%  │   0%  │   100%      │
+│  TOTAL             │$108,500 │$28,500│ $8,000│     - │     - │$145,000      │
+│                                                                             │
+│  % of Total:       │  74.8%  │ 19.7% │  5.5% │   0%  │   0%  │   100%       │
+│                                                                             │
+│  Tie-out: total equals Accounts Payable on the balance sheet.               │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 
@@ -549,6 +559,8 @@ Navigation: Reports → 1099 Transaction Summary (or Detail)
 
 Shows payments to 1099 vendors
 Use for: Year-end 1099 preparation
+Reporting threshold: $2,000 for 2026 payments, $2,100 for 2027
+(it was $600 through 2025). See IRS Publication 15.
 ```
 
 ### Open Purchase Orders
@@ -574,45 +586,58 @@ Use for:
 
 ### WIP Schedule (Manual/Spreadsheet)
 
-QBO doesn't generate WIP schedules automatically. You'll need to compile data:
+**QBO Advanced** has included a WIP over/under-billing report since August/September 2026 ([Intuit update](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/)). Its answer is only as good as your estimates and contract values, so check it the same way. **Plus and lower plans** do not generate WIP schedules. You'll need to compile data:
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    WIP SCHEDULE                                              │
-│                    As of March 31, 2024                                      │
+│                    As of March 31, 2026                                      │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  Job        │Contract│ Est    │Costs   │% Comp│Earned  │Billed  │Over/Under│
 │             │ Value  │ Cost   │to Date │      │Revenue │to Date │          │
 │  ───────────┼────────┼────────┼────────┼──────┼────────┼────────┼──────────│
-│  Smith Res  │$450,000│$350,000│$133,000│ 38.0%│$171,000│$180,000│ ($9,000) │
-│  Johnson    │$280,000│$225,000│ $80,500│ 35.8%│$100,240│ $95,000│   $5,240 │
-│  Martinez   │$325,000│$260,000│ $35,500│ 13.7%│ $44,525│ $45,000│    ($475)│
-│  ───────────┼────────┼────────┼────────┼──────┼────────┼────────┼──────────│
-│  TOTAL      │$1,055K │$835,000│$249,000│      │$315,765│$320,000│ ($4,235) │
+│  Smith Res  │$450,000│$332,500│$133,000│ 40.0%│$180,000│$225,000│($45,000)  │
+│  Johnson    │$288,000│$224,000│ $80,500│ 35.9%│$103,500│ $71,500│  $32,000  │
+│  Martinez   │$324,000│$255,600│ $35,500│ 13.9%│ $45,000│ $55,000│($10,000)  │
+│  ───────────┼────────┼────────┼────────┼──────┼────────┼────────┼────────── │
+│  TOTAL      │$1,062K │$812,100│$249,000│      │$328,500│$351,500│($23,000)  │
 │                                                                              │
 │  Legend:                                                                     │
 │  • Over = Overbilled (negative) = Billed more than earned = Liability       │
 │  • Under = Underbilled (positive) = Earned more than billed = Asset        │
 │                                                                              │
-│  Net Position: ($4,235) Overbilled                                          │
-│  This means company has billed $4,235 more than earned                      │
+│  Net Position: ($23,000) Overbilled                                         │
+│  This means company has billed $23,000 more than earned                     │
+│                                                                             │
+│  TIE-OUT (all three jobs started this year):                                │
+│  • Costs to date $249,000 = Total COGS on the P&L                           │
+│  • Earned revenue $328,500 = Total Revenue on the P&L                       │
+│  • Underbilled jobs $32,000 = Costs in Excess on the balance sheet          │
+│  • Overbilled jobs $45,000 + $10,000 = $55,000 = Billings in Excess         │
+│  Do not net jobs against each other on the balance sheet.                   │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 
 STEPS TO CREATE:
-1. Pull P&L by Class for contract value, costs to date
-2. Pull customer balance/billing history for billed to date
-3. Calculate % complete: Costs to Date / Estimated Total Cost
-4. Calculate Earned Revenue: Contract Value × % Complete
-5. Calculate Over/Under: Billed - Earned
+1. Get contract value (with approved change orders) and estimated total cost
+   from signed contracts and PM estimates. QBO's P&L does not have them
+2. Pull costs to date by job: All Dates, accrual basis
+3. Pull gross billed to date from invoices, including retention withheld
+4. Calculate % complete: Costs to Date / Estimated Total Cost
+5. Calculate Earned Revenue: Contract Value × % Complete (do not round the
+   percentage first)
+6. Calculate Over/Under: Earned - Billed (negative = overbilled)
+7. If a job shows an expected loss, accrue the rest of the loss now:
+   total expected loss × (1 - % complete)
 ```
 
 ### Profit and Loss by Class for WIP Data
 
 ```
-Use P&L by Class to get:
-• Revenue billed by job (may need to adjust for timing)
+Use P&L by Class (or Project) to get:
+• Revenue billed by job, before WIP entries. For jobs that began in a prior
+  year, use All Dates, not This Year
 • Costs incurred by job
 
 Compare to:
@@ -639,7 +664,7 @@ For manual forecast:
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    CASH FLOW FORECAST                                        │
-│                    April 2024                                                │
+│                    April 2026                                                │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  Beginning Cash Balance (April 1)                          $175,000         │
@@ -647,17 +672,17 @@ For manual forecast:
 │  EXPECTED CASH INFLOWS:                                                      │
 │  ─────────────────────                                                       │
 │  Customer Collections (from AR aging):                                       │
-│    Current (assume 80% collected)                          $201,200         │
+│    Current (assume 80% collected)                          $173,200         │
 │    1-30 days (assume 60% collected)                          26,100         │
 │    31-60 days (assume 40% collected)                          8,000         │
 │  Progress billings expected:                                  85,000         │
 │  Other deposits:                                               5,000         │
 │  ─────────────────────────────────────────────────                          │
-│  Total Expected Inflows:                                   $325,300         │
+│  Total Expected Inflows:                                   $297,300         │
 │                                                                              │
 │  EXPECTED CASH OUTFLOWS:                                                     │
 │  ──────────────────────                                                      │
-│  Accounts Payable (current due)                            $122,500         │
+│  Accounts Payable (all open bills, incl. past due)         $145,000         │
 │  Payroll (bi-weekly × 2)                                     45,000         │
 │  Payroll taxes                                               12,000         │
 │  Rent                                                         4,500         │
@@ -665,11 +690,11 @@ For manual forecast:
 │  Equipment payments                                           6,000         │
 │  Other operating                                              8,000         │
 │  ─────────────────────────────────────────────────                          │
-│  Total Expected Outflows:                                  $200,000         │
-│                                                                              │
-│  NET CASH FLOW:                                            $125,300         │
-│                                                                              │
-│  Ending Cash Balance (April 30)                            $300,300         │
+│  Total Expected Outflows:                                  $222,500         │
+│                                                                             │
+│  NET CASH FLOW:                                             $74,800         │
+│                                                                             │
+│  Ending Cash Balance (April 30)                            $249,800         │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -677,10 +702,10 @@ For manual forecast:
 ### Bank Register/Reconciliation
 
 ```
-Navigation: Banking → Go to Register (or bank account from COA)
+Navigation: All apps → Accounting → Chart of Accounts → View register
 
 For reconciliation:
-Navigation: ⚙️ → Reconcile → Select account
+Navigation: ⚙️ → Reconcile (or All apps → Accounting → Reconcile)
 
 Monthly reconciliation ensures:
 • All transactions recorded
@@ -694,40 +719,42 @@ Monthly reconciliation ensures:
 
 ### Trial Balance
 
+Account numbers follow [Chart of Accounts Template 1](../templates/09-chart-of-accounts.md); retainage and retention mean the same thing.
+
 ```
 Navigation: Reports → Trial Balance
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    TRIAL BALANCE                                             │
-│                    As of March 31, 2024                                      │
+│                    As of March 31, 2026                                      │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  Account                              │    Debit    │   Credit   │          │
 │  ─────────────────────────────────────┼─────────────┼────────────┤          │
-│  10100 Checking - Operating           │  $125,000   │            │          │
+│  10000 Checking - Operating           │  $125,000   │            │          │
 │  10200 Savings - Reserve              │    50,000   │            │          │
 │  11000 Accounts Receivable            │   285,000   │            │          │
-│  11500 Retainage Receivable           │    45,000   │            │          │
-│  12000 Costs in Excess                │    32,000   │            │          │
-│  15100 Construction Equipment         │   185,000   │            │          │
-│  15150 Accum Depr - Equipment         │             │   $65,000  │          │
-│  15200 Vehicles                       │    95,000   │            │          │
-│  15250 Accum Depr - Vehicles          │             │    35,000  │          │
+│  11200 Retainage Receivable           │    45,000   │            │          │
+│  12500 Costs in Excess                │    32,000   │            │          │
+│  15300 Vehicles                       │    95,000   │            │          │
+│  15350 Accum Depr - Vehicles          │             │    35,000  │          │
+│  15400 Construction Equipment         │   185,000   │            │          │
+│  15450 Accum Depr - Equipment         │             │   $65,000  │          │
 │  20000 Accounts Payable               │             │   145,000  │          │
-│  23000 Retainage Payable              │             │    28,000  │          │
-│  24000 Billings in Excess             │             │    55,000  │          │
-│  25000 Credit Cards                   │             │     8,500  │          │
-│  26000 Payroll Liabilities            │             │    12,000  │          │
-│  27000 Current LT Debt                │             │    24,000  │          │
-│  27500 Equipment Loans                │             │    85,000  │          │
+│  20200 Retainage Payable              │             │    28,000  │          │
+│  21000 Credit Cards                   │             │     8,500  │          │
+│  23000 Payroll Liabilities            │             │    12,000  │          │
+│  24500 Billings in Excess             │             │    55,000  │          │
+│  25000 Current LT Debt                │             │    24,000  │          │
+│  27400 Equipment Loans                │             │    85,000  │          │
 │  30000 Owner's Equity                 │             │   250,000  │          │
 │  32000 Retained Earnings              │             │    67,000  │          │
 │  40000 Contract Revenue               │             │   328,500  │          │
-│  50100 Materials                      │    94,500   │            │          │
-│  50200 Subcontractors                 │    66,000   │            │          │
-│  50400 Direct Labor                   │    74,400   │            │          │
-│  50600 Equipment Costs                │    10,100   │            │          │
-│  50900 Other Direct                   │     4,000   │            │          │
+│  50000 Direct Labor                   │    74,400   │            │          │
+│  51000 Materials                      │    94,500   │            │          │
+│  52000 Subcontractors                 │    66,000   │            │          │
+│  54000 Equipment Costs                │    10,100   │            │          │
+│  55000 Other Direct                   │     4,000   │            │          │
 │  60xxx Operating Expenses             │    37,500   │            │          │
 │  70xxx Other Income                   │             │       500  │          │
 │  ─────────────────────────────────────┼─────────────┼────────────┤          │
@@ -803,6 +830,8 @@ CUSTOMIZATION OPTIONS:
 
 ### Key Performance Indicators (KPIs)
 
+Targets below are general rules of thumb, not published standards. Margins vary widely by trade and by how you classify costs.
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    CONSTRUCTION KPIs                                         │
@@ -831,7 +860,7 @@ CUSTOMIZATION OPTIONS:
 │                                                                              │
 │  EFFICIENCY:                                                                 │
 │  ───────────                                                                 │
-│  AR Days = (AR / Annual Revenue) × 365                                      │
+│  AR Days = (AR / Annual Revenue) × 365 (part year: annualize revenue)       │
 │  Target: Under 45 days                                                       │
 │                                                                              │
 │  AP Days = (AP / Annual COGS) × 365                                         │
@@ -839,7 +868,7 @@ CUSTOMIZATION OPTIONS:
 │                                                                              │
 │  BACKLOG:                                                                    │
 │  ────────                                                                    │
-│  Backlog = Contract Value - Billed to Date (for active jobs)                │
+│  Backlog = Contract Value - Earned Revenue to Date (active jobs)            │
 │  Backlog Months = Backlog / Average Monthly Revenue                         │
 │  Target: 6-12 months of backlog                                              │
 │                                                                              │
@@ -858,23 +887,25 @@ Create a monthly KPI dashboard by exporting report data:
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    MONTHLY KPI DASHBOARD                                     │
-│                    March 2024                                                │
+│                    March 2026                                                │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  Metric                  │ Mar 24  │ Feb 24  │ YTD     │ Target  │ Status  │
+│  Metric                  │ Mar 26  │ Feb 26  │ YTD     │ Target  │ Status  │
 │  ────────────────────────┼─────────┼─────────┼─────────┼─────────┼─────────│
 │  Revenue                 │ $115K   │ $108K   │ $329K   │ $100K   │ ✅      │
 │  Gross Margin %          │ 24.2%   │ 23.8%   │ 24.2%   │ 25%     │ ⚠️      │
 │  Net Margin %            │ 13.0%   │ 11.5%   │ 12.9%   │ 8%      │ ✅      │
 │  Current Ratio           │ 1.97    │ 1.85    │ N/A     │ 1.25    │ ✅      │
-│  AR Days                 │ 42      │ 45      │ N/A     │ 45      │ ✅      │
-│  Backlog                 │ $735K   │ $680K   │ N/A     │ $600K   │ ✅      │
-│  Net Over/Under Billing  │ ($4.2K) │ ($8.5K) │ N/A     │ $0-50K  │ ✅      │
+│  AR Days                 │ 79      │ 81      │ N/A     │ 45      │ ❌        │
+│  Backlog                 │ $734K   │ $680K   │ N/A     │ $600K   │ ✅        │
+│  Net Over/(Under)billing │ $23.0K  │ $8.5K   │ N/A     │ $0-50K  │ ✅        │
 │                                                                              │
 │  Legend: ✅ On target  ⚠️ Watch  ❌ Below target                            │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+How the March figures tie to the reports above: AR days = $285,000 ÷ ($328,500 × 4) × 365 = 79. Backlog = $1,062,000 - $328,500 = $733,500. Current ratio = $537,000 ÷ $272,500 = 1.97. Here overbilling is shown as a positive number; the WIP schedule above shows it as a negative.
 
 ---
 
@@ -997,7 +1028,7 @@ FOR BONDING/BANKING:
 With reporting mastered:
 - [WIP Schedules](../tutorials/04-wip-schedules.md) - Detailed WIP analysis
 - [Month-End Close](../checklists/11-month-end-close.md) - Monthly reporting process
-- [KPI Development](./02-custom-reports-kpis.md) - Building your dashboard
+- [KPI Dashboard Template](../../templates/kpi-dashboard-template.md) - Building your dashboard
 
 ---
 

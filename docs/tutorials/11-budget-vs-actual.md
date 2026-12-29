@@ -4,7 +4,9 @@
 
 Budget vs. Actual analysis is the core of construction project management. It answers the critical question: **"Are we making or losing money on this job?"**
 
-This guide covers how to set up budgets, track actual costs, analyze variances, and take corrective action—all within QuickBooks Online.
+This guide covers how to set up budgets, track actual costs, analyze variances, and take corrective action using QuickBooks Online and, where needed, Excel.
+
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
 
 ---
 
@@ -118,17 +120,17 @@ BUDGET TIMING
 
 ### QBO Budget Options
 
-**Option 1: QBO Native Budgets (Limited)**
-- Company-level budgets only
-- Not project-specific
+**Option 1: QBO Native Budgets (Plus and Advanced)**
+- Company-level, or *subdivided* by customer, class, or location ([Intuit budget help](https://quickbooks.intuit.com/learn-support/en-us/help-articles/how-to-create-edit-and-manage-budgets/00/239788))
+- Set by account and period, so weak for cost codes and jobs that cross years
 - Good for overhead budgeting
 
-**Option 2: Projects Budget Feature (QBO Advanced)**
-- Limited project budgeting
-- Basic comparison capability
-- Better than nothing
+**Option 2: Project Budgets (QBO Advanced)**
+- Since August/September 2026, Advanced includes phase budgets, change orders, budget vs. actual, and a WIP report ([Intuit, August 2026](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/))
+- Try it on one job before relying on it; the features are new
+- You still have to update the cost to complete yourself
 
-**Option 3: External Budget + QBO Actuals (Recommended)**
+**Option 3: External Budget + QBO Actuals (Recommended on Plus)**
 - Detailed budget in Excel
 - Track actuals in QBO
 - Compare in Excel or reporting tool
@@ -154,7 +156,7 @@ BUDGET TIMING
 
 ### Setting Up Job Budgets in Excel
 
-Since QBO's project budgeting is limited, most contractors track job budgets externally.
+On Plus, project budgeting is limited, so many contractors track job budgets externally. The example below shows a **finished** job.
 
 **Job Budget Template:**
 
@@ -163,8 +165,8 @@ JOB BUDGET WORKSHEET
 ─────────────────────────────────────────────────────────────────────────────────
 Project: Smith Residence Renovation
 Contract Value: $500,000
-Start Date: March 1, 2024
-Est. Completion: August 31, 2024
+Start Date: June 1, 2024
+Completion: March 31, 2025
 
 COST CATEGORY                  BUDGET      ACTUAL      VARIANCE    % VAR
 ─────────────────────────────────────────────────────────────────────────────────
@@ -257,7 +259,7 @@ For budget vs. actual to work, every cost must be coded to the correct job and c
 3. Group by Account
 4. Shows every transaction for analysis
 
-**Method 3: Project Profitability Report (QBO Advanced)**
+**Method 3: Project Profitability Report (Plus and Advanced)**
 
 1. Go to **Reports** → "Project Profitability"
 2. Select project
@@ -269,16 +271,18 @@ For budget vs. actual to work, every cost must be coded to the correct job and c
 
 | Budget Category | QBO Account(s) |
 |-----------------|----------------|
-| Labor - Supervision | 50100 Direct Labor - Supervision |
-| Labor - Carpentry | 50110 Direct Labor - Carpenter |
-| Labor - General | 50120 Direct Labor - Laborer |
-| Materials - Lumber | 51100 Materials - Lumber |
-| Materials - Concrete | 51200 Materials - Concrete |
-| Subcontractors - Electrical | 52100 Subcontractors - Electrical |
-| Subcontractors - Plumbing | 52200 Subcontractors - Plumbing |
-| Equipment - Rental | 53100 Equipment Rental |
-| Equipment - Owned | 53200 Equipment Charges |
-| Other - Permits | 54100 Permits and Fees |
+| Labor - Supervision | 50100 Labor - Wages (use a "Supervision" service item for detail) |
+| Labor - Carpentry | 50110 Labor - Regular |
+| Labor - Overtime | 50120 Labor - Overtime |
+| Materials - Lumber | 51100 Lumber & Framing |
+| Materials - Concrete | 51200 Concrete & Masonry |
+| Subcontractors - Electrical | 52600 Sub - Electrical |
+| Subcontractors - Plumbing | 52700 Sub - Plumbing |
+| Equipment - Rental | 54200 Equipment - Rental |
+| Equipment - Owned | 54100 Equipment - Owned Charges |
+| Other - Permits | 55100 Permits & Fees |
+
+These numbers follow the General Contractor [Chart of Accounts Template](../templates/09-chart-of-accounts.md).
 
 ---
 
@@ -377,7 +381,7 @@ For each significant variance, ask:
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
 │  │  Original Budget:           $400,000                                     │   │
 │  │  Current Forecast:          $412,769  (based on % complete)              │   │
-│  │  Projected Over/(Under):    ($12,769)                                    │   │
+│  │  Projected Under/(Over):    ($12,769)                                    │   │
 │  │                                                                          │   │
 │  │  Original Gross Profit:     $100,000 (20.0%)                             │   │
 │  │  Projected Gross Profit:     $87,231 (17.4%)                             │   │
@@ -436,12 +440,12 @@ SV = $260,000 - $260,000 = $0
 Interpretation: On schedule
 
 Estimate at Completion (EAC) = BAC / CPI
-EAC = $400,000 / 0.969 = $412,800
+EAC = $400,000 / 0.96906 = $412,769 (use the unrounded CPI)
 Interpretation: Projected final cost
 
 Variance at Completion (VAC) = BAC - EAC
-VAC = $400,000 - $412,800 = ($12,800)
-Interpretation: Projected to be $12,800 over budget
+VAC = $400,000 - $412,769 = ($12,769)
+Interpretation: Projected to be $12,769 over budget
 
 ```
 
@@ -570,6 +574,8 @@ Legend: █ = Actual spend as % of budget
 | **10-20%** | Immediate management attention |
 | **> 20%** | Crisis mode, major intervention |
 
+These bands are an example of a house policy, not a standard. Watch dollars too: 4% of a $5 million trade package matters more than 25% of a $2,000 line.
+
 ### Corrective Action Options
 
 **For Labor Overruns:**
@@ -657,7 +663,8 @@ BUDGET → WIP CONNECTION
 
 Budget provides:
   • Total Estimated Cost (for % complete calculation)
-  • Cost to Complete estimate
+  • Starting point for the Cost to Complete estimate
+    (the PM re-estimates it monthly; never use budget minus actual)
 
 QBO Actuals provide:
   • Costs to Date
@@ -708,8 +715,7 @@ WIP calculation:
 - Knowify (construction-specific)
 - Buildertrend
 - Procore
-- Construction Partner
-- Sage 100 Contractor
+- Sage 100 Contractor (a separate accounting system that would replace QBO, not an add-on)
 
 ---
 
@@ -734,4 +740,4 @@ WIP calculation:
 
 ---
 
-*[← Previous: Cash Flow Forecasting](./10-cash-flow-forecasting.md) | [Next: Troubleshooting →](../reference/13-troubleshooting-faq.md)*
+*[← Previous: Cash Flow Forecasting](./10-cash-flow-forecasting.md) | [Next: Worked Example →](./12-worked-example.md)*

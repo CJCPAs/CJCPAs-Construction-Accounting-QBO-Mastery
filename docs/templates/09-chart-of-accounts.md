@@ -4,6 +4,10 @@
 
 A well-designed Chart of Accounts (COA) is the foundation of construction accounting. This chapter provides ready-to-use templates that can be imported or manually created in QuickBooks Online.
 
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
+
+> **Account limits:** QBO Plus allows 250 accounts; Advanced is unlimited ([Intuit usage limits](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US)). Template 1 uses close to 200, so do not add an account for each job. Use Projects for jobs.
+
 ---
 
 ## Why a Construction-Specific COA Matters
@@ -35,14 +39,15 @@ A properly structured construction COA enables:
 ACCOUNT NUMBERING SYSTEM:
 
 1XXXX - ASSETS
-  10XXX - Current Assets
+  10XXX - Cash
+  11XXX - Receivables
   12XXX - Other Current Assets
   15XXX - Fixed Assets
   
 2XXXX - LIABILITIES
   20XXX - Current Liabilities
   24XXX - Other Current Liabilities
-  27XXX - Long-Term Liabilities
+  26XXX-28XXX - Long-Term Liabilities
 
 3XXXX - EQUITY
   30XXX - Owner's Equity
@@ -55,9 +60,9 @@ ACCOUNT NUMBERING SYSTEM:
 5XXXX - COST OF GOODS SOLD (Direct Costs)
   50XXX - Direct Labor
   51XXX - Materials
-  52XXX - Subcontractors
-  53XXX - Equipment (Direct)
-  54XXX - Other Direct Costs
+  52XXX-53XXX - Subcontractors
+  54XXX - Equipment (Direct)
+  55XXX - Other Direct Costs
 
 6XXXX - OPERATING EXPENSES (Overhead)
   60XXX - Salaries & Wages (Non-Direct)
@@ -95,8 +100,8 @@ CURRENT ASSETS
 10500  Petty Cash
 11000  Accounts Receivable
 11100  ↳ Trade Receivables
-11200  ↳ Retention Receivable
-11500  Allowance for Doubtful Accounts (contra)
+11200  Retention Receivable (Other Current Assets type, NOT A/R type)
+11500  Allowance for Credit Losses (contra)
 12000  Inventory - Materials
 12100  Work in Progress (if applicable)
 12500  Costs in Excess of Billings
@@ -122,9 +127,10 @@ FIXED ASSETS
 15650  Accumulated Depreciation - F&F (contra)
 
 OTHER ASSETS
+17000  Right-of-Use Assets - Leases (GAAP statements, ASC 842)
 18000  Security Deposits
 18500  Goodwill
-18600  Organization Costs
+18600  Organization Costs (tax/income-tax basis only; GAAP expenses these)
 
 ═══════════════════════════════════════════════════════════════════════════════
 LIABILITIES
@@ -133,7 +139,7 @@ LIABILITIES
 CURRENT LIABILITIES
 20000  Accounts Payable
 20100  ↳ Trade Payables
-20200  ↳ Retention Payable
+20200  Retention Payable (Other Current Liabilities type, NOT A/P type)
 21000  Credit Cards Payable
 22000  Accrued Liabilities
 22100  ↳ Accrued Wages
@@ -146,12 +152,17 @@ CURRENT LIABILITIES
 23300  ↳ FICA Payable
 23400  ↳ 401(k) Payable
 24000  Sales Tax Payable
+24100  Use Tax Payable
 24500  Billings in Excess of Costs
+24600  Provision for Losses on Contracts
 25000  Current Portion - Long Term Debt
+25500  Current Portion - Lease Liabilities (GAAP, ASC 842)
 
 LONG-TERM LIABILITIES
+26000  Lease Liabilities - Long-Term (GAAP, ASC 842)
 27000  Notes Payable
-27100  ↳ Note - Bank Line of Credit
+27100  Note - Bank Line of Credit (its own Other Current Liability account, not a sub of 27000,
+       unless the agreement matures more than one year out)
 27200  ↳ Note - Term Loan
 27300  ↳ Note - Vehicle Loans
 27400  ↳ Note - Equipment Loans
@@ -177,6 +188,7 @@ INCOME
 40400  ↳ Equipment Revenue
 40500  ↳ Other Contract Revenue
 40600  Change Order Revenue
+40900  WIP Revenue Adjustment
 41000  Service Revenue (non-contract)
 42000  T&M Revenue
 45000  Other Income
@@ -241,6 +253,7 @@ COST OF GOODS SOLD (DIRECT COSTS)
 55700  ↳ Temporary Facilities
 55800  ↳ Safety Equipment
 55900  ↳ Miscellaneous Direct
+55950  ↳ Contract Loss Provision
 
 ═══════════════════════════════════════════════════════════════════════════════
 OPERATING EXPENSES (OVERHEAD)
@@ -270,6 +283,9 @@ OPERATING EXPENSES (OVERHEAD)
 62400  ↳ Equipment Maintenance - Shop
 62500  ↳ Depreciation - Vehicles
 62600  ↳ Depreciation - Equipment
+62700  ↳ Equipment Insurance
+62800  ↳ Small Tools & Supplies - Shop
+62900  ↳ Equipment Costs Applied to Jobs (contra; credit when charging 54100)
 
 63000  OFFICE & ADMINISTRATIVE
 63100  ↳ Office Supplies
@@ -300,11 +316,12 @@ OPERATING EXPENSES (OVERHEAD)
 66200  ↳ Website
 66300  ↳ Signage
 66400  ↳ Trade Shows
-66500  ↳ Entertainment - Bus Dev
+66500  ↳ Entertainment - Bus Dev (generally not tax-deductible; keep apart from meals)
+66550  ↳ Business Meals
 66600  ↳ Sponsorships/Donations
 
 67000  OTHER OPERATING EXPENSES
-67100  ↳ Bad Debt Expense
+67100  ↳ Credit Loss (Bad Debt) Expense
 67200  ↳ Penalties & Fines
 67500  ↳ Miscellaneous Expense
 
@@ -317,7 +334,28 @@ OTHER INCOME/EXPENSE
 71000  Gain/Loss on Asset Disposal
 75000  Other Income
 75500  Other Expense
+79000  Income Tax Expense (C corporations and entity-level state taxes)
 ```
+
+**Notes on Template 1:**
+- **Retention accounts must not be A/R or A/P type.** QBO will not save a transaction that uses more than one A/R or A/P account ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/accounts-receivable/warning-cannot-use-one-ar-ap-account-transaction/L7xqDWcmE_US_en_US)). See [Retention Tracking](../tutorials/06-retention-tracking.md).
+- **A sub-account must have the same type as its parent**, which is why retention stands alone here.
+- 53000-53300 are sub-accounts of 52000 Subcontractors.
+- **24600 Provision for Losses on Contracts** holds the remaining expected loss on a losing job; **55950** is the cost side. See [WIP Schedules](../tutorials/04-wip-schedules.md).
+- **40900 WIP Revenue Adjustment** takes only the month-end WIP entries, so invoiced revenue stays visible in the other 40XXX accounts. Together they equal earned revenue.
+
+**Optional accounts used in other chapters.** Add these only if the topic applies to you:
+
+| Account | Use | Chapter |
+|---------|-----|---------|
+| 12200 Stored Materials | Job materials paid for but not yet installed or controlled by the owner | [Material Management](../workflows/07-material-management.md) |
+| 12900 / 12910 Due From, 23800 / 23810 Due To | Related-company balances | [Multi-Entity Structures](../advanced/01-multi-entity-structures.md) |
+| 21100-21400 Individual company cards | Sub-accounts of 21000 | [Connecting Credit Cards](../basics/02-connecting-credit-cards.md) |
+| 23500-23530 Fringe benefits payable | Union and prevailing wage jobs | [Prevailing Wage](../workflows/05-prevailing-wage-certified-payroll.md) |
+| 40610-40630, 56000-56900 Change order detail | Separate change order revenue and cost, including 56900 pending | [Change Orders](../tutorials/08-change-orders.md) |
+| 42100-42400 T&M detail, 43000-43100 cost-plus, 44000 unit price, 57100-57900 cost-plus costs | Revenue and cost by contract type | [Contract Types](../tutorials/09-contract-types.md) |
+| 51950 Consumables, 67300 Theft & Casualty Loss | Material control | [Material Management](../workflows/07-material-management.md) |
+| 60800, 61800, 65500 Related-party rent and fees | Charges from affiliates | [Multi-Entity Structures](../advanced/01-multi-entity-structures.md) |
 
 ---
 
@@ -339,7 +377,7 @@ CURRENT ASSETS
 10500  Petty Cash
 11000  Accounts Receivable
 11100  ↳ Trade Receivables
-11200  ↳ Retention Receivable
+11200  Retention Receivable (Other Current Assets type, NOT A/R type)
 12000  Inventory - Materials & Supplies
 12500  Costs in Excess of Billings
 12700  Prepaid Expenses
@@ -358,7 +396,7 @@ LIABILITIES
 
 CURRENT LIABILITIES
 20000  Accounts Payable
-20200  Retention Payable
+20200  Retention Payable (Other Current Liabilities type, NOT A/P type)
 21000  Credit Cards Payable
 22000  Accrued Liabilities
 23000  Payroll Liabilities
@@ -496,7 +534,7 @@ ASSETS
 10100  Savings
 10500  Petty Cash
 11000  Accounts Receivable
-11200  Retention Receivable
+11200  Retention Receivable (Other Current Assets type, NOT A/R type)
 12500  Costs in Excess of Billings
 12700  Prepaid Expenses
 15300  Vehicles
@@ -509,7 +547,7 @@ LIABILITIES
 ═══════════════════════════════════════════════════════════════════════════════
 
 20000  Accounts Payable
-20200  Retention Payable
+20200  Retention Payable (Other Current Liabilities type, NOT A/P type)
 21000  Credit Cards
 23000  Payroll Liabilities
 24500  Billings in Excess of Costs
@@ -604,13 +642,13 @@ OTHER INCOME/EXPENSE
 ### Option 1: Manual Entry
 
 For smaller COAs or modifications:
-1. Go to **Settings ⚙️** → **Chart of Accounts**
+1. Go to **All apps** → **Accounting** → **Chart of Accounts** (or **Settings ⚙️** → **Chart of Accounts**)
 2. Click **New** for each account
 3. Enter Number, Name, Type, and Detail Type
 
 ### Option 2: Import from CSV/Excel
 
-For full COA implementation:
+For full COA implementation, start with the [Template 1 CSV file](../../templates/construction-coa-general-contractor.csv). It holds the posting accounts only; if you want group headings such as 51000 Direct Materials, add them first and then set the parent of each account in QBO.
 
 1. **Prepare Your File:**
    - Column A: Account Name
@@ -629,7 +667,8 @@ For full COA implementation:
 - **Cannot delete** QBO default accounts that have transactions
 - **Can make inactive** accounts you don't need
 - **Sub-accounts** must be created after parent accounts
-- **Account numbers** must be enabled in Settings first
+- **Account numbers** must be turned on first: **Settings ⚙️** → **Account and settings** → **Advanced** → **Chart of accounts**
+- **Test first**: import a few rows, check types and parents, then load the rest. Account types are hard to unwind once transactions are posted
 
 ---
 

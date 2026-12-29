@@ -6,6 +6,8 @@ Progress billing is how construction companies invoice for work performed during
 
 This chapter covers the complete progress billing workflow, from Schedule of Values to AIA forms to QBO implementation.
 
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
+
 ---
 
 ## Why Progress Billing Exists
@@ -69,12 +71,12 @@ Date: January 15, 2024
 │ 5    │ Exterior Framing & Sheathing           │ $145,000         │
 │ 6    │ Roofing                                │ $85,000          │
 │ 7    │ Doors, Frames, Hardware                │ $65,000          │
-│ 8    │ Windows & Glazing                      │ $95,000          │
+│ 8    │ Windows & Glazing                      │ $75,000          │
 │ 9    │ Interior Framing & Drywall             │ $125,000         │
-│ 10   │ Flooring                               │ $80,000          │
+│ 10   │ Flooring                               │ $65,000          │
 │ 11   │ Painting & Finishes                    │ $55,000          │
 │ 12   │ Mechanical (HVAC)                      │ $130,000         │
-│ 13   │ Electrical                             │ $115,000         │
+│ 13   │ Electrical                             │ $100,000         │
 │ 14   │ Plumbing                               │ $65,000          │
 │ 15   │ Fire Protection                        │ $35,000          │
 │ 16   │ Specialties & Accessories              │ $15,000          │
@@ -172,25 +174,24 @@ The American Institute of Architects (AIA) documents are the construction indust
 **G703 Column Structure:**
 
 ```
-┌────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│                                    CONTINUATION SHEET - AIA G703                                                        │
-├──────┬─────────────────────┬───────────┬──────────────────────────────────────────────┬───────┬───────────┬────────────┤
-│      │                     │           │         WORK COMPLETED                       │       │           │            │
-│ Item │ Description         │ Scheduled │───────────────────────────────────────────────│ TOTAL │ % (G÷C)  │ Balance    │
-│      │                     │ Value     │ From Prior │ This Period│ Materials │ TO DATE │       │          │ to Finish  │
-│  A   │         B           │    C      │     D      │     E      │    F      │   G     │   H   │          │  (C - G)   │
-├──────┼─────────────────────┼───────────┼────────────┼────────────┼───────────┼─────────┼───────┼──────────┼────────────┤
-│ 1    │ General Conditions  │ $150,000  │ $45,000    │ $15,000    │ $0        │ $60,000 │ 40%   │          │ $90,000    │
-│ 2    │ Site Work & Demo    │ $75,000   │ $75,000    │ $0         │ $0        │ $75,000 │ 100%  │          │ $0         │
-│ 3    │ Concrete & Found.   │ $120,000  │ $120,000   │ $0         │ $0        │ $120,000│ 100%  │          │ $0         │
-│ 4    │ Structural Steel    │ $180,000  │ $90,000    │ $90,000    │ $0        │ $180,000│ 100%  │          │ $0         │
-│ 5    │ Ext. Framing        │ $145,000  │ $72,500    │ $58,000    │ $0        │ $130,500│ 90%   │          │ $14,500    │
-│ 6    │ Roofing             │ $85,000   │ $0         │ $0         │ $0        │ $0      │ 0%    │          │ $85,000    │
-│ ...  │ ...                 │ ...       │ ...        │ ...        │ ...       │ ...     │ ...   │          │ ...        │
-├──────┴─────────────────────┼───────────┼────────────┼────────────┼───────────┼─────────┼───────┼──────────┼────────────┤
-│ TOTALS                     │$1,550,000 │ $420,000   │ $200,000   │ $0        │ $620,000│ 40%   │          │ $930,000   │
-└────────────────────────────┴───────────┴────────────┴────────────┴───────────┴─────────┴───────┴──────────┴────────────┘
+CONTINUATION SHEET (layout follows AIA G703)
+
+A    B                                C          D           E          F          G   G÷C           H          I
+Item Description              Scheduled      Prior        This  Materials      Total     %  Balance to  Retainage
+                                  Value    Applic.      Period     Stored    To Date       Finish(C-G)        10%
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+1    General Conditions        $150,000    $45,000     $15,000         $0    $60,000   40%     $90,000     $6,000
+2    Site Work & Demo           $75,000    $75,000          $0         $0    $75,000  100%          $0     $7,500
+3    Concrete & Found.         $120,000   $120,000          $0         $0   $120,000  100%          $0    $12,000
+4    Structural Steel          $180,000    $90,000     $90,000         $0   $180,000  100%          $0    $18,000
+5    Ext. Framing              $145,000    $72,500     $58,000         $0   $130,500   90%     $14,500    $13,050
+6    Roofing                    $85,000         $0          $0         $0         $0    0%     $85,000         $0
+...  All other lines + COs     $795,000    $17,500     $37,000         $0    $54,500    7%    $740,500     $5,450
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+     TOTALS                  $1,550,000   $420,000    $200,000         $0   $620,000   40%    $930,000    $62,000
 ```
+
+Column G total ($620,000) feeds G702 line 4, and column I total ($62,000) feeds line 5. AIA forms are copyrighted; use licensed forms when the contract calls for them.
 
 ---
 
@@ -202,7 +203,7 @@ For smaller projects or when GC doesn't require AIA forms:
 
 **HOW to Create a Progress Bill:**
 
-1. Go to **+ New** → **Invoice**
+1. Go to **+ Create** → **Invoice**
 2. Select **Customer/Project**
 3. In the description field, enter billing period: "Progress Billing #3 - Work through March 31, 2024"
 4. Add line items matching your SOV:
@@ -211,7 +212,7 @@ For smaller projects or when GC doesn't require AIA forms:
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │ INVOICE                                                                      │
 │ Customer: ABC Development - Corporate Office Project                        │
-│ Invoice Date: April 1, 2024                                                 │
+│ Invoice Date: March 31, 2024                                                │
 │ Due Date: April 30, 2024                                                    │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │ Progress Billing #3 - Work Completed Through March 31, 2024                 │
@@ -222,14 +223,16 @@ For smaller projects or when GC doesn't require AIA forms:
 │ Structural Steel - Complete  │ 1   │ $90,000.00  │ $90,000.00               │
 │ Exterior Framing (90%)       │ 1   │ $58,000.00  │ $58,000.00               │
 │ Interior Framing (20%)       │ 1   │ $25,000.00  │ $25,000.00               │
-│ Mechanical Rough-In (30%)    │ 1   │ $39,000.00  │ $39,000.00               │
+│ Electrical Rough-In (12%)    │ 1   │ $12,000.00  │ $12,000.00               │
 │ ─────────────────────────────┼─────┼─────────────┼──────────────────────────│
-│ SUBTOTAL                     │     │             │ $227,000.00              │
-│ Less: 10% Retention          │     │             │ ($22,700.00)             │
+│ SUBTOTAL                     │     │             │ $200,000.00              │
+│ Less: 10% Retention          │     │             │ ($20,000.00)             │
 │ ─────────────────────────────┼─────┼─────────────┼──────────────────────────│
-│ AMOUNT DUE                   │     │             │ $204,300.00              │
+│ AMOUNT DUE                   │     │             │ $180,000.00              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+This ties to the G702 above: $200,000 completed this period, less 10%, equals the $180,000 on line 8. Date the invoice in the period the work was done (March 31, not April 1) so revenue lands in the right month.
 
 ### Option 2: Progress Billing with Estimates (Recommended)
 
@@ -237,17 +240,20 @@ Using QBO Estimates creates a trackable relationship between contract value and 
 
 **HOW to Set Up Estimate-Based Billing:**
 
+Progress invoicing works on all paid plans but must be turned on first: **Settings ⚙️** → **Account and settings** → **Sales** → **Progress Invoicing** ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/invoicing/set-send-progress-invoices-quickbooks-online/L0Ymm6WjR_US_en_US)). Projects needs Plus or Advanced.
+
 **Step 1: Create the Estimate (Contract)**
-1. Go to **+ New** → **Estimate**
+1. Go to **+ Create** → **Estimate**
 2. Select Customer/Project
 3. Add all SOV line items with their scheduled values
 4. Save as your "Contract Estimate"
+5. If you use Projects, add the estimate to the project **before** making the first progress invoice
 
 **Step 2: Create Progress Invoice from Estimate**
-1. Go to **Sales** → **All Sales** → Find your estimate
+1. Go to **All apps** → **Sales** → **Estimates** → find your estimate
 2. Click **Create invoice**
 3. Choose "A percentage of each line"
-4. Enter the percentage complete for each line item this period
+4. Enter the percentage to bill **this period** for each line (the change since last time, not the cumulative percentage)
 5. Adjust line items as needed
 6. Add retention as negative line item
 7. Save
@@ -257,20 +263,22 @@ Using QBO Estimates creates a trackable relationship between contract value and 
 - You can see remaining contract value
 - Creates audit trail from contract to billing
 
-### Option 3: Using QBO Projects + Milestones
+### Option 3: Project Phases and AIA-Style Billing (QBO Advanced)
 
-For QBO Advanced users with Projects enabled:
+QBO Advanced can group estimate and invoice lines into [project phases](https://quickbooks.intuit.com/learn-support/en-us/help-article/job-estimates/group-line-items-project-phases-estimates-invoices/L6WVkBBbz_US_en_US). Since August/September 2026 it also includes AIA-*style* progress billing and change orders ([Intuit, August 2026](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/)).
 
 **HOW:**
-1. Create Project for the job
-2. Add milestones matching SOV items
-3. Mark milestones complete as work progresses
-4. Generate invoices from milestone completion
+1. Create the project and add the estimate to it
+2. Group the SOV lines into phases
+3. Create progress invoices against the phases as work is done
+4. Ask the owner or architect whether the output is acceptable. "AIA-style" is not the licensed AIA form
+
+As of late 2026, a full Schedule of Values, G702/G703 pay applications, and native retainage were in beta in Intuit Enterprise Suite, not in QBO.
 
 ### Setting Up Retention as a Line Item
 
 **WHY Retention Needs Special Handling:**
-Retention (typically 5-10%) is withheld from each payment until project completion. In QBO, there's no built-in retention tracking, so we use a negative line item.
+Retention (often 5-10%, but many states cap it) is withheld from each payment, usually until substantial or final completion. In QBO, there's no built-in retention tracking, so we use a negative line item.
 
 **HOW to Create Retention Product:**
 
@@ -278,14 +286,14 @@ Retention (typically 5-10%) is withheld from each payment until project completi
 2. Click **New** → **Service**
 3. Fill in:
    - **Name**: Retention Withheld - 10%
-   - **Income Account**: Select your Retention Receivable account (or create one)
+   - **Income Account**: Select your Retention Receivable account. It must be an **Other Current Assets** account, not an A/R account; see [Retention Tracking](./06-retention-tracking.md)
    - Leave rate blank (will enter per invoice)
 4. Save
 
 **When Invoicing:**
 Add as final line item with negative amount:
 ```
-Retention Withheld - 10% | -$22,700.00
+Retention Withheld - 10% | -$20,000.00
 ```
 
 ---
@@ -303,9 +311,9 @@ Billings to Date:             $620,000
 Over/Under Billing:           $0
 
 Reality:
-Earned Revenue (per WIP):     $620,000
-Billings to Date:             $620,000 (this month's billing)
-Over/Under Billing:           Will calculate after billings reconcile
+Earned Revenue (per WIP):     $645,000
+Billings to Date:             $620,000 (before retention)
+Over/Under Billing:           $25,000 under-billed
 ```
 
 **WHY Perfect Matching is Rare:**
@@ -325,8 +333,8 @@ WIP Shows:
   Suggested This Period Billing: $20,000 to catch up
 
 Decision:
-  - Bill $20,000 minimum to avoid under-billing growth
-  - Consider billing more if work supports it
+  - Bill the $20,000 if the SOV percentages and the contract support it
+  - Never bill for work not yet done just to improve cash
 ```
 
 ---
@@ -392,7 +400,9 @@ Most contracts require:
 1. **Segregated storage**: Materials clearly separated and identified
 2. **Insurance**: Adequate coverage for stored materials
 3. **Documentation**: Photos, delivery tickets, invoices
-4. **Bill of sale**: Proof of purchase
+4. **Bill of sale**: Transfers title to the owner on payment (supplier invoices prove the purchase)
+
+**Billing is not revenue:** being allowed to *bill* for stored materials does not mean the profit on them is *earned*. See the uninstalled-materials caution in [WIP Schedules](./04-wip-schedules.md).
 
 ### HOW to Bill Stored Materials in QBO
 
@@ -430,9 +440,10 @@ Net This Period                           $0.00
 
 **Method 1: Add to G703 as New Line Item**
 ```
-G703 Addition:
+G703 Addition (from a later application; these two COs make up
+the $50,000 on G702 line 2):
 Item 18: CO #1 - Additional Electrical | $25,000 | 100% | $25,000
-Item 19: CO #2 - Upgraded Finishes     | $15,000 | 50%  | $7,500
+Item 19: CO #2 - Upgraded Finishes     | $25,000 | 50%  | $12,500
 ```
 
 **Method 2: Separate Change Order Invoice**
@@ -448,7 +459,7 @@ Due: $22,500.00
 
 ### Pending vs. Approved Change Orders
 
-**CRITICAL**: Only bill for **approved** change orders.
+**CRITICAL**: Only bill for **approved** change orders, unless the contract lets you bill for directed work before the price is settled (many contracts do this through a construction change directive). Send notice of the change within the contract's deadline even while price is open; missing it can waive the claim.
 
 | Status | Can Bill? | How to Track |
 |--------|-----------|--------------|
@@ -508,10 +519,15 @@ Lien waivers protect both parties:
 
 | Type | When Used | What It Covers |
 |------|-----------|----------------|
-| Conditional - Progress | With progress bill | Current payment, IF payment received |
-| Unconditional - Progress | After payment received | Confirms prior payment received |
-| Conditional - Final | With final bill | All remaining amounts |
+| Conditional - Progress | With progress bill | Work through the stated date, ONLY IF payment is received |
+| Unconditional - Progress | After payment has cleared | Work through the stated date, effective when signed |
+| Conditional - Final | With final bill | All remaining lien rights, ONLY IF final payment is received |
 | Unconditional - Final | After final payment | Releases all lien rights |
+
+⚠️ **Before you sign:**
+- Never sign an *unconditional* waiver before the money has cleared. It can release your rights even if the check bounces
+- Check that the waiver excludes unpaid retention, pending change orders and claims
+- Several states prescribe the form. Texas, for example, makes a waiver unenforceable unless it substantially follows the [Property Code §53.284](https://texas.public.law/statutes/tex._prop._code_section_53.284) forms. Ask a construction attorney which form applies
 
 ### Lien Waiver Workflow
 

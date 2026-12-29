@@ -74,7 +74,7 @@ Original Contract Value:    $285,000
 Approved COs:                $14,700
 Current Contract Value:     $299,700 (5.2% increase)
 
-Days Added: 5
+Days Added: 0 approved, 5 pending (CO 003)
 ─────────────────────────────────────────────────────────────────────────────────
 
 Project: Jones Office
@@ -91,7 +91,7 @@ Original Contract Value:    $450,000
 Approved COs:                $20,400
 Current Contract Value:     $470,400 (4.5% increase)
 
-Days Added: 3
+Days Added: 3 approved
 ─────────────────────────────────────────────────────────────────────────────────
 ```
 
@@ -104,14 +104,15 @@ CHANGE ORDER ANALYSIS BY TYPE
 
 Type                    Count    Total Value    % of All COs
 ─────────────────────────────────────────────────────────────────
-Owner Request              4       $29,100          83.7%
-Site Condition             1        $8,500          24.4%
-Design Change              1       $18,000          51.7%
+Owner Request              4       $17,100          39.2%
+Site Condition             1        $8,500          19.5%
+Design Change              1       $18,000          41.3%
 Code Requirement           0            $0           0.0%
 ─────────────────────────────────────────────────────────────────
-TOTAL                      6       $55,600         100.0%
+TOTAL                      6       $43,600         100.0%
 
-Note: Percentages may exceed 100% when analyzing specific projects
+Note: Uses approved amounts, or the requested amount while pending. Credits
+reduce the total, so the $1,800 credit (CO 006) is netted in Owner Request.
 ```
 
 ---
@@ -179,6 +180,7 @@ Apply red highlight where Days Out > 14
 5. **Follow up on pending** - Don't let COs age without action
 6. **Review margins** - COs should be profitable too
 7. **Track time impacts** - Schedule extensions matter
+8. **Keep pending COs out of the contract value** - Count revenue from an unapproved change only when it is enforceable and it is probable that no significant reversal of revenue will follow (ASC 606). Costs already spent still count
 
 ---
 
