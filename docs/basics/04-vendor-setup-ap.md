@@ -560,7 +560,7 @@ Weekly AP Review:
 ```
 
 **Before you hold a payment, know the limits:**
-- Withheld payroll taxes are trust funds. Owners and check signers can be [personally liable](https://www.irs.gov/businesses/small-businesses-self-employed/trust-fund-recovery-penalty) for using them to pay other bills.
+- Withheld payroll taxes are trust funds. Owners and check signers can be [personally liable](https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes-and-the-trust-fund-recovery-penalty-tfrp) for using them to pay other bills.
 - State prompt payment and construction trust fund laws can require you to pay subs and suppliers within days of being paid, or to use a job's money for that job first. Check your state.
 - Exchange payment for a lien waiver that matches the amount and date. Use *conditional* waivers until the payment clears.
 

@@ -28,7 +28,7 @@ This chapter provides a system for tracking retention in QBO.
 |-----|------|
 | California private work, contracts from January 1, 2026 | Generally capped at 5%, at all tiers ([SB 61 summary](https://constructioncoverage.com/glossary/retainage)) |
 | Texas public works (non-TxDOT-highway) | 10% if the contract is under $5M, 5% at $5M or more ([Gov't Code §2252.032](https://codes.findlaw.com/tx/government-code/gov-t-sect-2252-032/)) |
-| TxDOT highway contracts | TxDOT withholds none from the prime; a sub's retainage is due within 10 days after its work is satisfactorily complete ([2024 Item 9](https://ftp.txdot.gov/pub/txdot-info/cmd/cserve/specs/2024/standard/s009.pdf)) |
+| TxDOT highway contracts | TxDOT withholds none from the prime; a sub's retainage is due within 10 days after its work is satisfactorily complete ([2024 Item 9](https://www.txdot.gov/content/dam/docs/specifications/2024/spec-book-0924.pdf)) |
 
 ### WHY Retention Exists
 

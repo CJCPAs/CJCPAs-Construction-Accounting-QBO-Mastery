@@ -614,7 +614,7 @@ This guide provides detailed checklists for:
 
 ---
 
-**Before delaying anyone:** withheld payroll taxes are trust funds, and owners and check signers can be [held personally liable](https://www.irs.gov/businesses/small-businesses-self-employed/trust-fund-recovery-penalty) for them. State prompt payment and construction trust fund laws may also limit how long you can hold a subcontractor's or supplier's money.
+**Before delaying anyone:** withheld payroll taxes are trust funds, and owners and check signers can be [held personally liable](https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes-and-the-trust-fund-recovery-penalty-tfrp) for them. State prompt payment and construction trust fund laws may also limit how long you can hold a subcontractor's or supplier's money.
 
 ---
 
