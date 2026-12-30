@@ -1,5 +1,7 @@
 # Common Mistakes in Construction Bookkeeping
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Certain mistakes come up again and again in construction company books. This chapter catalogs common errors, explains why they're problematic, and provides actionable fixes. Dollar amounts in the examples are illustrations.

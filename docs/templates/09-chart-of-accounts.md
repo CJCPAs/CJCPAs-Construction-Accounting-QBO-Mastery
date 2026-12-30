@@ -716,3 +716,7 @@ Ask yourself:
 ---
 
 *[← Previous: Change Orders](../tutorials/08-change-orders.md) | [Next: Common Mistakes →](../reference/10-common-mistakes.md)*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

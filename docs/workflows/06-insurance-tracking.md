@@ -1,5 +1,7 @@
 # Insurance Tracking & Compliance for Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Construction companies face complex insurance requirements. You need coverage for your operations, AND you must verify coverage from every subcontractor. This guide covers both sides of construction insurance management in QuickBooks Online.

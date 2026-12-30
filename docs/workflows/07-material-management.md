@@ -1,5 +1,7 @@
 # Material Management for Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Materials are often one of the largest construction costs. Proper material management—tracking purchases, deliveries, storage, and job allocation—is essential for job costing accuracy and profitability.

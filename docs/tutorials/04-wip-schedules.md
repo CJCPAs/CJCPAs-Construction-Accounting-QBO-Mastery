@@ -1,5 +1,7 @@
 # WIP Schedules & Percentage-of-Completion Accounting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Work-in-Progress (WIP) schedules are the heartbeat of construction financial management. They tell you how much revenue you've actually earned (regardless of billing), whether you're over or under-billed, and provide the data your bonding company needs.

@@ -1,5 +1,7 @@
 # Troubleshooting & FAQ for Construction Accounting in QBO
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This guide addresses the most common problems, questions, and "how do I fix this?" scenarios that construction bookkeepers and accountants encounter in QuickBooks Online.

@@ -1,5 +1,7 @@
 # Year-End Close Checklist for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Year-end close for construction companies is more complex than typical businesses. You're dealing with WIP adjustments, 1099s for dozens of subcontractors, equipment depreciation, and often an external CPA preparing tax returns.

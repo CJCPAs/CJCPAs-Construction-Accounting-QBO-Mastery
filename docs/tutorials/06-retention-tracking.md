@@ -1,5 +1,7 @@
 # Retention Tracking in QuickBooks Online
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Retention (also called retainage) is a percentage of each payment withheld by the customer until project completion. Tracking retention properly is critical because:

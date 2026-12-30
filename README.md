@@ -2,7 +2,7 @@
 
 > ⚠️ **IMPORTANT: Please Read Before Using This Resource**
 >
-> This guide is for **informational and educational purposes only** and does not constitute professional accounting, tax, legal, or financial advice. The information may not be complete or current, and accounting standards, tax laws, and regulations change frequently. **Always consult with a qualified CPA, tax professional, or attorney** before making decisions about your specific situation. See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
+> This guide is for **informational and educational purposes only** and does not constitute professional accounting, tax, legal, or financial advice. The information may not be complete or current, and accounting standards, tax laws, and regulations change frequently. **Always consult with a qualified CPA, tax professional, or attorney** before making decisions about your specific situation. It was written or edited with AI assistance and is provided "as is." See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
 
 ---
 
@@ -301,6 +301,26 @@ The information contained in this guide, including all tutorials, templates, exa
 **Limitation of Liability:** In no event shall the author(s), publisher(s), or contributors be liable for any direct, indirect, incidental, special, consequential, or punitive damages arising out of or related to your use of or reliance on this guide.
 
 **Your Responsibility:** You are solely responsible for determining whether the information in this guide is appropriate for your situation and for any actions you take based on this information.
+
+### Additional Terms
+
+These terms add to the ones above.
+
+**AI-Assisted Content:** Parts of this guide were written or edited with the help of artificial intelligence (AI). AI can produce statements that sound right and are wrong. Do not assume a licensed professional has checked every statement.
+
+**No Professional Relationship:** Reading, downloading, or using this guide, opening an issue, or suggesting a change does not create a CPA-client, attorney-client, or any other professional relationship with the authors, contributors, or any firm associated with them. Replies to issues are general information too. Professional services are provided only under a signed engagement letter. That letter governs those services, and nothing here changes it.
+
+**No Warranty:** This guide, including its templates, examples, formulas, and files, is provided **"AS IS" and "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND**, express or implied, including any implied warranty of merchantability, fitness for a particular purpose, accuracy, or non-infringement.
+
+**Limitation of Liability:** **TO THE FULLEST EXTENT PERMITTED BY LAW, THE AUTHORS, CONTRIBUTORS, PUBLISHERS, AND ANY FIRM OR ORGANIZATION ASSOCIATED WITH THEM ARE NOT LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOST PROFITS, LOST DATA, TAXES, PENALTIES, OR INTEREST, ARISING FROM THIS GUIDE OR ITS USE. THIS APPLIES WHATEVER THE LEGAL THEORY, INCLUDING NEGLIGENCE**, and even if they were told such damages were possible. Some places do not allow some of these limits, so part of this may not apply to you. If one part cannot be enforced, the rest still applies.
+
+**Examples:** Unless a source is cited, the companies, people, and amounts in examples are invented for teaching.
+
+**Not Affiliated:** This is an independent resource. It is not affiliated with, endorsed by, or sponsored by Intuit, the FASB, the AICPA, or any other organization or vendor mentioned in it. Product and organization names belong to their owners and are used only to identify them.
+
+**Do Not Post Confidential Information:** Issues and pull requests can be read by others. Do not include client data, personal information, or login details. Nothing you post here is confidential or privileged.
+
+**Outside Links:** Links are for convenience. We do not control or endorse those sites, and their content can change.
 
 **BY USING THIS GUIDE, YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND AGREE TO THIS DISCLAIMER.**
 

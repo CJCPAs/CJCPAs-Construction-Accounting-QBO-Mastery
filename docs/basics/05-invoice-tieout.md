@@ -1,5 +1,7 @@
 # Invoice Tie-Out & Pay App Reconciliation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This chapter provides detailed procedures for tying out your invoices to pay applications, reconciling AR balances, and ensuring your billing matches your work in progress. These skills are essential for accurate financial reporting and avoiding disputes.

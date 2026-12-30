@@ -1,5 +1,7 @@
 # Industry-Specific Construction Accounting Guides
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 While the core principles of construction accounting apply across all trades, each segment of the construction industry has unique requirements, common practices, and specific challenges in QuickBooks Online.

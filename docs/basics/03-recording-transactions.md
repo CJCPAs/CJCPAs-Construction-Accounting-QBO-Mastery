@@ -1,5 +1,7 @@
 # Recording Transactions in QuickBooks Online
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This chapter provides detailed, step-by-step instructions for recording every type of transaction you'll encounter in construction bookkeeping. We'll cover the complete workflow from receipt to reconciliation.

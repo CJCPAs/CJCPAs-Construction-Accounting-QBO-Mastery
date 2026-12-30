@@ -1,5 +1,7 @@
 # Contract Types Deep Dive: T&M, Cost-Plus, GMP & Unit Price
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Not all construction contracts are created equal. While the core tutorials focus on fixed-price (lump sum) contracts with percentage-of-completion accounting, contractors frequently work with other contract structures that require different accounting approaches.

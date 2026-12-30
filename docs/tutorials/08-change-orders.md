@@ -1,5 +1,7 @@
 # Change Order Management in QuickBooks Online
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Change orders are modifications to the original construction contract—changes in scope, design, materials, or conditions that affect the contract price. Proper change order tracking is critical because:

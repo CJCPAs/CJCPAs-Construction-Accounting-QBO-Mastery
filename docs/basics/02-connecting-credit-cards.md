@@ -1,5 +1,7 @@
 # Connecting Credit Cards in QuickBooks Online
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Credit cards are commonly used in construction for materials, supplies, fuel, and other job-related purchases. Properly connecting and managing credit cards in QBO ensures:

@@ -1,5 +1,7 @@
 # Worked Example: One Job from Contract to Closeout
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 The other chapters explain each piece separately. This one follows a single small job through every step (cost, billing, retention, change order, WIP entry, closeout) so you can see how the numbers connect. The company, customer and amounts are made up.

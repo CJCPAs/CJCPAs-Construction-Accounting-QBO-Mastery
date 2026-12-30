@@ -1,5 +1,7 @@
 # Getting Started with QBO for Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Before diving into job costing and WIP schedules, we need to configure QuickBooks Online with the proper settings for construction accounting. This chapter covers the essential setup that makes everything else possible.

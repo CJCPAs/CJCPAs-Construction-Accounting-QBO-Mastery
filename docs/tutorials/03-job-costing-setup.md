@@ -1,5 +1,7 @@
 # Job Costing Setup in QuickBooks Online
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Job costing is the foundation of construction accounting. It answers the most critical question: **"Am I making or losing money on this job?"**

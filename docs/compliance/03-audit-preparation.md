@@ -1,5 +1,7 @@
 # Audit Preparation Guide for Construction Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Construction companies face multiple types of reviews of their books: CPA financial statement engagements, surety (bonding company) underwriting reviews, bank reviews, insurance audits, and government compliance audits. People call all of these "audits," but only the CPA financial statement audit results in an audit opinion. Each requires different documentation and has different focus areas.

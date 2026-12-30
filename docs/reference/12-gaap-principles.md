@@ -1,5 +1,7 @@
 # GAAP Principles Reference for Construction Accounting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This chapter explains the Generally Accepted Accounting Principles (GAAP) that govern construction accounting. For each principle, we provide:

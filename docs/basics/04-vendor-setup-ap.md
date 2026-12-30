@@ -1,5 +1,7 @@
 # Vendor Setup & Accounts Payable Management
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Proper vendor setup is essential for construction accounting. This chapter provides detailed instructions for creating vendors optimized for job costing, managing accounts payable, and ensuring seamless assignment of costs to projects.

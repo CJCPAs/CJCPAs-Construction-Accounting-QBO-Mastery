@@ -259,3 +259,7 @@ Date of Analysis: ____________
 ---
 
 *Template designed for use with QBO Construction Accounting Guide*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

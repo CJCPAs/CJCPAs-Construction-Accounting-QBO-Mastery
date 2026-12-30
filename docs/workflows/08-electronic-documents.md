@@ -1,5 +1,7 @@
 # Electronic Document Workflows for Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 The construction industry has rapidly adopted electronic documents—digital signatures, e-lien waivers, electronic pay applications, and paperless approvals. This guide covers how to implement electronic workflows and integrate them with QuickBooks Online.

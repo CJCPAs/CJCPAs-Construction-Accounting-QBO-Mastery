@@ -1,5 +1,7 @@
 # AIA Forms Companion Guide: G702 & G703
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 The American Institute of Architects (AIA) forms are the industry standard for construction billing on commercial projects. Understanding these forms and how they integrate with QuickBooks Online is essential for any contractor working on commercial or institutional projects.

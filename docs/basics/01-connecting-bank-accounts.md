@@ -1,5 +1,7 @@
 # Connecting Bank Accounts in QuickBooks Online
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Connecting your bank accounts is one of the first and most critical setup steps in QBO. This chapter provides step-by-step instructions for linking your business bank accounts, understanding bank feeds, and properly categorizing transactions for construction accounting.
