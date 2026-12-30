@@ -83,7 +83,8 @@ OWNERSHIP COSTS (Annual)
    Annual Storage:                              $1,800
 
 ───────────────────────────────────────────────────────────────────────────────
-TOTAL ANNUAL OWNERSHIP COSTS:                  $12,246
+TOTAL ANNUAL OWNERSHIP COSTS:                  $11,646
+  (Uses $3,396 opportunity cost. With loan interest of $4,875: $13,125)
 ───────────────────────────────────────────────────────────────────────────────
 
 OPERATING COSTS (Per Hour)
@@ -112,29 +113,33 @@ RATE CALCULATION
 ═══════════════════════════════════════════════════════════════════════════════
 
 Ownership Costs:
-  $12,246/year ÷ 500 hrs/year =                $24.49/hr
+  $11,646/year ÷ 500 hrs/year =                $23.29/hr
 
 Operating Costs:                                $20.00/hr
                                               ──────────
-SUBTOTAL:                                       $44.49/hr
+COST RATE (use this for job costing and WIP):   $43.29/hr
 
-Add: Overhead Markup (15%):                      $6.67/hr
-Add: Profit Margin (10%):                        $4.45/hr
+OPTIONAL MARKUP (bidding and customer billing only):
+Add: Overhead Markup (15%):                      $6.49/hr
+Add: Profit Margin (10%):                        $4.33/hr
                                               ──────────
-CALCULATED INTERNAL RATE:                       $55.61/hr
+CALCULATED BILLING RATE:                        $54.11/hr
 
-ROUNDED INTERNAL RATE:                          $56.00/hr
+ROUNDED BILLING RATE:                           $54.00/hr
 
 ═══════════════════════════════════════════════════════════════════════════════
 
 COMPARISON TO MARKET:
   Local Rental Rate:                            $450/day (8 hrs) = $56.25/hr
-  Our Internal Rate:                            $56.00/hr
+  Our Billing Rate:                             $54.00/hr
 
-  ✓ Internal rate is competitive with rental market
+  ✓ Rate is competitive with rental market
+  (Our rate includes fuel. Most rental rates do not, so ask.)
 
 ═══════════════════════════════════════════════════════════════════════════════
 ```
+
+> **Do not put markup in job cost.** Charging your own jobs more than your equipment costs creates profit that no customer has paid. It overstates job cost, distorts cost-to-cost % complete, and must be removed from GAAP statements. Use the $43.29 cost rate for job cost. A related equipment company that leases to you is a different case; see [Multi-Entity Structures](../docs/advanced/01-multi-entity-structures.md).
 
 ---
 
@@ -145,7 +150,9 @@ COMPARISON TO MARKET:
 ```
 QUICK RATE FORMULA
 
-Internal Hourly Rate =
+Billing Rate = cost rate + markup. Cost Rate = the first two lines only.
+
+Billing Rate =
     (Annual Ownership Costs ÷ Annual Hours)
   + Hourly Operating Costs
   + Markup
@@ -165,20 +172,22 @@ Hourly Operating Costs =
   + Repairs
   + Consumables
 
-Markup = 15-25% for overhead and profit
+Markup = for example 15-25% for overhead and profit (billing only)
 ```
 
 ### Simplified Calculation Table
 
-| Equipment | Purchase Price | Annual Hours | Ownership $/hr | Operating $/hr | Markup | Internal Rate |
+| Equipment | Purchase Price | Annual Hours | Ownership $/hr | Operating $/hr | Markup | Billing Rate |
 |-----------|----------------|--------------|----------------|----------------|--------|---------------|
-| E-001 Backhoe | $95,000 | 500 | $24.49 | $20.00 | 25% | $56.00/hr |
+| E-001 Backhoe | $95,000 | 500 | $23.29 | $20.00 | 25% | $54.00/hr |
 | E-002 Skid Steer | $52,000 | 600 | $12.50 | $12.00 | 25% | $31.00/hr |
-| E-003 Dump Truck | $68,000 | 1,500 mi/mo | $0.35/mi | $0.45/mi | 25% | $1.00/mi |
+| E-003 Dump Truck | $68,000 | 18,000 mi | $0.35/mi | $0.45/mi | 25% | $1.00/mi |
 | E-004 Excavator | $185,000 | 400 | $58.00 | $28.00 | 25% | $108.00/hr |
 | E-005 Pickup Truck | $65,000 | 15,000 mi/yr | $0.25/mi | $0.30/mi | 25% | $0.69/mi |
 | E-006 Compressor | $12,000 | 400 | $6.00 | $4.00 | 25% | $13.00/hr |
 | E-007 Generator | $8,500 | 300 | $5.50 | $8.00 | 25% | $17.00/hr |
+
+Cost rate for job costing = Ownership + Operating (for example, $43.29 for E-001).
 
 ---
 
@@ -212,6 +221,7 @@ STEP 3: Calculate Ownership Cost
   Storage (annual):                             $_____________
   ─────────────────────────────────────────────────────────────
   5-Year Total Ownership Cost:                  $_____________
+    (purchase + financing + 5 × each annual cost)
   Less: Estimated Resale Value:                ($_____________)
   ─────────────────────────────────────────────────────────────
   Net 5-Year Cost:                              $_____________
@@ -246,15 +256,19 @@ BREAK-EVEN UTILIZATION
 
 Equipment: _________________________________
 
-Break-Even Days = Net Annual Ownership Cost ÷ Daily Rental Rate
+Break-Even Days = Annual FIXED Ownership Cost
+                  ÷ (Daily Rental Rate - Your Own Daily Running Cost)
+
+Leave out fuel from both sides if you pay it either way.
 
 Example:
-  Net Annual Ownership Cost:    $15,000
+  Annual Fixed Ownership Cost:  $15,000
   Daily Rental Rate:            $450
-  Break-Even Days:              33 days/year
+  Own repairs/wear per day:     $50
+  Break-Even Days:              $15,000 ÷ $400 = 37.5, or 38 days/year
 
-If you use the equipment MORE than 33 days/year → OWN
-If you use the equipment LESS than 33 days/year → RENT
+If you use the equipment MORE than 38 days/year → OWN
+If you use the equipment LESS than 38 days/year → RENT
 ```
 
 ---
@@ -266,7 +280,7 @@ If you use the equipment LESS than 33 days/year → RENT
 ```
 ═══════════════════════════════════════════════════════════════════════════════
                         [COMPANY NAME]
-                    INTERNAL EQUIPMENT RATES
+               EQUIPMENT BILLING RATES (INCLUDE MARKUP)
                     Effective: _______________
 ═══════════════════════════════════════════════════════════════════════════════
 
@@ -274,7 +288,7 @@ HEAVY EQUIPMENT
 ───────────────────────────────────────────────────────────────────────────────
 Equipment                    Hourly Rate    Daily Rate    Weekly Rate
 ───────────────────────────────────────────────────────────────────────────────
-Backhoe (E-001)             $56.00         $420.00       $1,850.00
+Backhoe (E-001)             $54.00         $405.00       $1,785.00
 Skid Steer (E-002)          $31.00         $235.00       $1,050.00
 Excavator (E-004)           $108.00        $815.00       $3,600.00
 
@@ -294,8 +308,9 @@ Generator (E-007)           $17.00         $125.00       $550.00
 
 ═══════════════════════════════════════════════════════════════════════════════
 NOTES:
-- Rates include operator for heavy equipment (add $45/hr if not)
-- Fuel charged separately at cost + 10%
+- Rates do NOT include an operator. Charge operator labor separately
+- Rates include fuel. If you bill fuel separately, take it out of the rate
+- For job cost and WIP, charge the cost rate, not these rates
 - Minimum charge: 4 hours or daily rate, whichever is less
 - Damage is responsibility of project (report immediately)
 ═══════════════════════════════════════════════════════════════════════════════
@@ -307,18 +322,20 @@ NOTES:
 
 ### Monthly Utilization Report
 
-| Equipment | Avail Hours | Hours Used | Utilization % | Revenue | Cost | Profit |
+| Equipment | Avail Hours | Hours Used | Utilization % | At Billing Rate | At Cost Rate | Markup |
 |-----------|-------------|------------|---------------|---------|------|--------|
-| E-001 Backhoe | 176 | 120 | 68% | $6,720 | $5,400 | $1,320 |
-| E-002 Skid Steer | 176 | 95 | 54% | $2,945 | $2,375 | $570 |
+| E-001 Backhoe | 176 | 120 | 68% | $6,480 | $5,195 | $1,285 |
+| E-002 Skid Steer | 176 | 95 | 54% | $2,945 | $2,328 | $617 |
 | E-003 Dump Truck | 4,000 mi | 2,800 mi | 70% | $2,800 | $2,240 | $560 |
 | E-004 Excavator | 176 | 45 | 26% | $4,860 | $3,870 | $990 |
 | E-005 Pickup | 2,500 mi | 1,800 mi | 72% | $1,242 | $990 | $252 |
 | E-006 Compressor | 176 | 80 | 45% | $1,040 | $800 | $240 |
 | E-007 Generator | 176 | 60 | 34% | $1,020 | $810 | $210 |
-| **TOTALS** | | | **53% avg** | **$20,627** | **$16,485** | **$4,142** |
+| **TOTALS** | | | **53% avg** | **$20,387** | **$16,233** | **$4,154** |
 
-**Target Utilization: 60%+ for owned equipment**
+The cost column uses budgeted rates. Ownership cost does not fall when a machine sits idle, so compare it to actual ownership and operating cost each quarter.
+
+**Target Utilization: 60%+ for owned equipment** (illustrative; set your own)
 
 ---
 
@@ -329,49 +346,56 @@ NOTES:
 ```
 CHART OF ACCOUNTS
 
+Numbers match construction-coa-general-contractor.csv.
+
 Fixed Assets:
-  15000 - Equipment
-    15010 - Heavy Equipment
-    15020 - Vehicles
-    15030 - Small Equipment
-  15500 - Accumulated Depreciation - Equipment
+  15300 - Vehicles
+  15350 - Accumulated Depreciation - Vehicles
+  15400 - Equipment - Heavy
+  15450 - Accumulated Depreciation - Heavy Equipment
+  15500 - Equipment - Small Tools
+  15550 - Accumulated Depreciation - Small Equipment
 
-Expenses (or COGS):
-  54000 - Equipment Costs
-    54010 - Equipment Depreciation
-    54020 - Equipment Fuel
-    54030 - Equipment Maintenance
-    54040 - Equipment Insurance
-    54050 - Equipment Rental (external rentals)
+Cost of Goods Sold (job cost):
+  54100 - Equipment - Owned Charges
+  54200 - Equipment - Rental (external rentals)
+  54300 - Equipment - Fuel (Job)
 
-Income (if billing jobs):
-  42000 - Equipment Income
+Equipment cost pool (overhead until charged to jobs):
+  62400 - Equipment Maintenance - Shop
+  62500 - Depreciation - Vehicles
+  62600 - Depreciation - Equipment
+  62900 - Equipment Costs Applied to Jobs (contra; credit balance)
+
+Income (only when you bill a CUSTOMER for equipment):
+  40400 - Equipment Revenue
 ```
 
 ### Recording Equipment Charges to Jobs
 
-**Option 1: Products/Services**
+**Internal charge to a job (journal entry):**
+
+```
+Debit:  54100 Equipment - Owned Charges (Project: [job])   $XXX
+Credit: 62900 Equipment Costs Applied to Jobs (no project)  $XXX
+```
+
+Example: 40 hours × $43.29 = $1,731.60. Total company expense does not change; the cost moves from overhead to the job.
+
+**Billing a customer for equipment (T&M jobs):**
 
 Create a Product/Service for each piece of equipment:
-- Name: "E-001 Backhoe Charge"
+- Name: "E-001 Backhoe"
 - Type: Service
-- Rate: $56.00/hour
-- Income Account: 42000 Equipment Income
-- Expense Account: 54000 Equipment Costs
-
-**Option 2: Journal Entry**
-
-```
-Debit:  WIP - Equipment (or Job Cost - Equipment)    $XXX
-Credit: Equipment Revenue (internal)                  $XXX
-```
+- Rate: $54.00/hour
+- Income Account: 40400 Equipment Revenue
 
 ### Tracking Equipment by Project
 
-1. Create each major equipment item as a Product/Service
-2. When charging to project, create invoice or time entry
-3. Assign to Customer/Project
-4. Run "Profit & Loss by Customer" to see equipment charges per job
+1. Keep a usage log: machine, project, date, hours
+2. Each month, post the journal entry above with the project on the debit line
+3. Do not create an invoice for an internal charge. It would bill the customer and record false revenue
+4. Run Project profitability or "Profit and Loss by Customer" to see equipment cost per job
 
 ---
 
@@ -411,14 +435,14 @@ APPROVED BY: _________________ DATE: _________
 = Depreciation + Interest + Insurance + Tax + Storage
 ```
 
-### Internal Hourly Rate
+### Billing Rate (drop the markup for the job cost rate)
 ```
 = (Annual_Ownership / Annual_Hours + Hourly_Operating) * (1 + Markup%)
 ```
 
 ### Break-Even Days
 ```
-= Annual_Ownership_Cost / Daily_Rental_Rate
+= Annual_Fixed_Ownership_Cost / (Daily_Rental_Rate - Own_Daily_Running_Cost)
 ```
 
 ### Utilization Percentage
@@ -441,3 +465,7 @@ APPROVED BY: _________________ DATE: _________
 ---
 
 *Template designed for use with QBO Construction Accounting Guide*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

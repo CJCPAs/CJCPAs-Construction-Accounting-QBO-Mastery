@@ -1,14 +1,20 @@
 # Retention Tracking in QuickBooks Online
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Retention (also called retainage) is a percentage of each payment withheld by the customer until project completion. Tracking retention properly is critical because:
-- It represents real money you've earned but not received
+- It represents money billed but not yet collectible
 - It affects your true accounts receivable balance  
 - It impacts bonding capacity calculations
 - It requires careful timing on both AR and AP sides
 
-This chapter provides a complete system for tracking retention in QBO.
+This chapter provides a system for tracking retention in QBO.
+
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
+
+> **As of December 2026**, no QBO plan tracks retention natively. Intuit has retainage tracking in beta in Intuit Enterprise Suite only. The method below is a manual workaround that has been used for years.
 
 ---
 
@@ -17,6 +23,14 @@ This chapter provides a complete system for tracking retention in QBO.
 ### What is Retention?
 
 > **Definition**: Retention is a contractually agreed-upon percentage (typically 5-10%) of each progress payment withheld by the payer until certain conditions are met (usually substantial completion and punch list resolution).
+
+**Check the law for each job.** Many states cap the percentage, set release deadlines, or limit what you may hold from subs. Examples:
+
+| Job | Rule |
+|-----|------|
+| California private work, contracts from January 1, 2026 | Generally capped at 5%, at all tiers ([SB 61 summary](https://constructioncoverage.com/glossary/retainage)) |
+| Texas public works (non-TxDOT-highway) | 10% if the contract is under $5M, 5% at $5M or more ([Gov't Code §2252.032](https://codes.findlaw.com/tx/government-code/gov-t-sect-2252-032/)) |
+| TxDOT highway contracts | TxDOT withholds none from the prime; a sub's retainage is due within 10 days after its work is satisfactorily complete ([2024 Item 9](https://www.txdot.gov/content/dam/docs/specifications/2024/spec-book-0924.pdf)) |
 
 ### WHY Retention Exists
 
@@ -54,20 +68,22 @@ SUBCONTRACTOR
 
 ## Setting Up Retention Accounts in QBO
 
+⚠️ **Do not set these up as A/R or A/P type accounts.** QBO will not save a transaction that uses more than one A/R or A/P account ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/accounts-receivable/warning-cannot-use-one-ar-ap-account-transaction/L7xqDWcmE_US_en_US)). An invoice already uses Accounts Receivable, and a bill already uses Accounts Payable, so a retention line pointing to a second A/R or A/P account fails.
+
 ### Create Retention Receivable Account
 
 **HOW:**
-1. Go to **Settings ⚙️** → **Chart of Accounts**
+1. Go to **All apps** → **Accounting** → **Chart of Accounts** (or **Settings ⚙️** → **Chart of Accounts**)
 2. Click **New**
 3. Fill in:
-   - **Account Type**: Accounts Receivable
-   - **Detail Type**: Accounts Receivable (A/R)
+   - **Account Type**: Other Current Assets
+   - **Detail Type**: Retainage (or Other Current Assets)
    - **Name**: Retention Receivable
-   - **Number**: 12000 (or follow your numbering)
+   - **Number**: 11200 (or follow your numbering)
 4. Save
 
-**WHY a Separate AR Account:**
-Standard Accounts Receivable shows invoiced amounts. Retention Receivable segregates the withheld portion, giving you:
+**WHY a Separate Account:**
+Standard Accounts Receivable then shows only what the customer owes now. Retention Receivable segregates the withheld portion, giving you:
 - Clear visibility of retention outstanding
 - Accurate aging of billable AR vs. retention
 - Proper reporting for bonding purposes
@@ -75,34 +91,33 @@ Standard Accounts Receivable shows invoiced amounts. Retention Receivable segreg
 ### Create Retention Payable Account
 
 **HOW:**
-1. Go to **Settings ⚙️** → **Chart of Accounts**
+1. Go to **All apps** → **Accounting** → **Chart of Accounts**
 2. Click **New**
 3. Fill in:
-   - **Account Type**: Accounts Payable
-   - **Detail Type**: Accounts Payable (A/P)
+   - **Account Type**: Other Current Liabilities
+   - **Detail Type**: Other Current Liabilities
    - **Name**: Retention Payable
-   - **Number**: 22000 (or follow your numbering)
+   - **Number**: 20200 (or follow your numbering)
 4. Save
 
-**WHY a Separate AP Account:**
-Same reasoning as AR—segregates retention owed to subs from regular AP.
+**WHY a Separate Account:**
+Same reasoning as the receivable side: it segregates retention owed to subs from regular AP.
 
 ### Alternative: Use Sub-Accounts
 
-Some prefer sub-accounts under main AR/AP:
+Retention cannot be a sub-account of Accounts Receivable or Accounts Payable, because a sub-account takes its parent's type. If you want detail, put sub-accounts under the retention account itself, but tagging each line with the project usually does the job without extra accounts:
 
 ```
-1200 Accounts Receivable
-  └── 1210 Trade Receivables
-  └── 1220 Retention Receivable
+11000 Accounts Receivable          (A/R type)
+11200 Retention Receivable         (Other Current Assets type)
 
-2100 Accounts Payable  
-  └── 2110 Trade Payables
-  └── 2120 Retention Payable
+20000 Accounts Payable             (A/P type)
+20200 Retention Payable            (Other Current Liabilities type)
 ```
 
-**Pros**: Keeps AR/AP together in standard accounts
-**Cons**: Some reports don't separate sub-accounts well
+**Trade-off**: The A/R and A/P aging reports will not include retention. Use the retention reports below.
+
+**Cash-basis caution**: On cash-basis reports, mapping retention to an asset can make QBO show the whole invoice as income before retention is collected. If you report or file on the cash basis, have your CPA review the setup.
 
 ---
 
@@ -130,7 +145,7 @@ Some prefer sub-accounts under main AR/AP:
    - **Name**: Subcontractor Retention
    - **Description**: Retention withheld from subcontractor
    - Check "I purchase this product/service from a vendor"
-   - **Expense Account**: Select your Retention Payable account
+   - **Expense Account**: Select your Retention Payable account. If it is not offered, skip the item and enter the account directly in the bill's **Category details** section
    - Leave rate blank
 4. Save
 
@@ -157,7 +172,7 @@ This method shows the full invoice amount and then deducts retention.
 ┌─────────────────────────────────────────────────────────────────────┐
 │ INVOICE #1003                                                       │
 │ Customer: ABC Development - Office Project                          │
-│ Date: March 1, 2024                                                 │
+│ Date: February 29, 2024                                             │
 ├─────────────────────────────────────────────────────────────────────┤
 │ Progress Billing #3 - February 2024                                 │
 ├─────────────────────────────────────────────────────────────────────┤
@@ -183,8 +198,8 @@ This method shows the full invoice amount and then deducts retention.
 **WHY This Method Works:**
 - Customer sees full value of work completed
 - Invoice amount matches what they'll actually pay
-- Retention automatically tracked in separate AR account
-- Revenue fully recognized (GAAP compliant)
+- Retention automatically tracked in a separate asset account
+- Billings are recorded at the full $100,000. Billings are not GAAP revenue by themselves; the monthly [WIP adjustment](./04-wip-schedules.md) corrects to earned revenue
 
 ### Method 2: Separate Retention Invoice
 
@@ -194,7 +209,7 @@ Some prefer completely separate tracking:
 2. Invoice #1003B: Retention invoice for $10,000 (due at completion)
 
 **Pros**: Very clear separation
-**Cons**: More invoices to manage, can confuse customers
+**Cons**: More invoices to manage, can confuse customers, and invoice 1003B sits in regular A/R and distorts your aging. Use one method, never both
 
 ---
 
@@ -204,7 +219,7 @@ Some prefer completely separate tracking:
 
 **HOW to Record Bill with Retention:**
 
-1. Go to **+ New** → **Bill**
+1. Go to **+ Create** → **Bill**
 2. Fill in vendor, date, etc.
 3. In **Item details** section:
    - **Product/Service**: Sub - [Trade] (e.g., Sub - Electrical)
@@ -252,7 +267,7 @@ At project completion, you need to know:
 **HOW to Create:**
 
 1. Go to **Reports** → **Balance Sheet Detail**
-2. Filter: Account = Retention Receivable
+2. Filter: Account = Retention Receivable; set the dates to **All Dates**
 3. Group by: Customer
 4. This shows retention outstanding by customer/project
 
@@ -265,10 +280,10 @@ At project completion, you need to know:
 
 **HOW to Create:**
 
-1. Go to **Reports** → **A/P Aging Detail**
-2. Filter: Account = Retention Payable
-3. Group by: Vendor
-4. This shows retention owed to each sub
+1. Go to **Reports** → **Transaction Detail by Account**
+2. Filter: Account = Retention Payable; set the dates to **All Dates**
+3. Group by: Vendor (and filter by project if needed)
+4. The balance for each vendor is the retention you owe. The A/P Aging report will **not** show it, because the account is not A/P type
 
 **WHY Transaction-Level Detail Matters:**
 At completion, you'll release retention by vendor/project. Having clear records prevents:
@@ -296,7 +311,7 @@ Run retention receivable report for the project to confirm balance.
 
 **Step 2: Create Retention Release Invoice**
 
-1. Go to **+ New** → **Invoice**
+1. Go to **+ Create** → **Invoice**
 2. Select Customer/Project
 3. Add line item:
    - **Product/Service**: Retention Release (create if needed)
@@ -323,7 +338,7 @@ Accounts Receivable           $25,000
 To reclassify retention to standard A/R upon project completion
 ```
 
-Then invoice normally from A/R.
+Enter the customer/project on both lines. This entry **replaces** the release invoice. Do not also create an invoice in QBO, or you will record the $25,000 twice. Send the customer a statement or the final pay application instead.
 
 ---
 
@@ -332,10 +347,12 @@ Then invoice normally from A/R.
 ### When to Release Sub Retention
 
 You typically release sub retention when:
-- You receive your retention from owner
+- You receive your retention from owner, **if** your subcontract says so and state law allows it
 - Sub completes all punch list items
 - Sub provides final lien waiver
 - Warranty period begins (varies by contract)
+
+⚠️ Prompt-payment laws may require release on a fixed clock whether or not the owner has paid you. On federal-aid (USDOT) work, retainage must reach the sub within 30 days after its work is satisfactorily completed ([49 CFR 26.29](https://www.ecfr.gov/current/title-49/subtitle-A/part-26/subpart-B/section-26.29)); some states are shorter.
 
 ### HOW to Release Sub Retention
 
@@ -344,7 +361,7 @@ Run retention payable report for the project by vendor.
 
 **Step 2: Create Retention Release Bill**
 
-1. Go to **+ New** → **Bill**
+1. Go to **+ Create** → **Bill**
 2. Select Vendor (subcontractor)
 3. Add line item:
    - **Product/Service**: Create "Retention Release - Sub"
@@ -412,7 +429,9 @@ Your sub retention: 10% = $100,000 you hold back
 Net cash impact:        = $0 (pass-through)
 ```
 
-**Contract Negotiation Tip**: Match your sub retention terms to your customer retention terms.
+The "ideal" case assumes the whole job is subcontracted. Retention on your own labor and materials is always yours to finance.
+
+**Contract Negotiation Tip**: Match your sub retention terms to your customer retention terms, within any state cap. Some laws bar holding more from a sub than the owner holds from you.
 
 ---
 
@@ -454,6 +473,8 @@ Action Items:
 ⚠️ Smith Residence: $12,000 over 90 days - Follow up on completion status
 ```
 
+Retention is not *late* until it is due under the contract. Age it from the billing date to spot trends, and add a column for the expected release date so you chase only what is collectible.
+
 ### Retention Over 90 Days: Warning Signs
 
 | Scenario | Likely Cause | Action |
@@ -469,33 +490,45 @@ Action Items:
 
 ### Proper GAAP Presentation
 
+Where retention goes on GAAP statements depends on what you are still waiting for ([FASB staff paper, April 2025](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf)):
+
+| Retention that is... | Presented as |
+|----------------------|--------------|
+| Still conditional on finishing, passing inspection, or acceptance | Part of that contract's **net contract asset or contract liability**, even though you billed it |
+| Unconditional, with only time left to pass | **Receivable** |
+
 ```
 BALANCE SHEET
 As of March 31, 2024
 
 ASSETS
 Current Assets:
-  Cash                                    $xxx,xxx
-  Accounts Receivable                     $185,000
-  Retention Receivable                     $52,500
-  Costs in Excess of Billings              $xx,xxx
-  ───────────────────────────────────────────────────
-  Total Current Assets                    $xxx,xxx
+  Cash                                                  $xxx,xxx
+  Accounts Receivable                                   $185,000
+  Retention Receivable (unconditional portion)           $xx,xxx
+  Contract Assets (costs and estimated earnings in
+    excess of billings, including conditional
+    retention of $xx,xxx)                                $xx,xxx
+  ─────────────────────────────────────────────────────────────
+  Total Current Assets                                  $xxx,xxx
 
-LIABILITIES  
+LIABILITIES
 Current Liabilities:
-  Accounts Payable                        $xxx,xxx
-  Retention Payable                        $28,000
-  Billings in Excess of Costs              $xx,xxx
-  ───────────────────────────────────────────────────
-  Total Current Liabilities               $xxx,xxx
+  Accounts Payable                                      $xxx,xxx
+  Retention Payable                                      $28,000
+  Contract Liabilities (billings in excess, net of
+    conditional retention of $xx,xxx)                    $xx,xxx
+  ─────────────────────────────────────────────────────────────
+  Total Current Liabilities                             $xxx,xxx
 ```
+
+In the books, keep the whole $52,500 in the Retention Receivable account so it ties to your aging. Your CPA makes the conditional/unconditional split when preparing GAAP statements. Retention not due within a year (or your operating cycle, if longer) may be noncurrent.
 
 ### WHY Separate Lines Matter for Bonding
 
 Bonding companies analyze your working capital:
-- **Retention Receivable**: Generally excluded from "quick" working capital calculations (can't be collected immediately)
-- **Retention Payable**: Also excluded from immediate liability calculations
+- **Retention Receivable**: Many sureties count current retention but discount or exclude old or disputed amounts. Ask your bond agent how yours treats it
+- **Retention Payable**: Usually stays in current liabilities
 
 Net effect: Bonding companies want to see both numbers to assess:
 1. How much capital is tied up in retention
@@ -526,15 +559,15 @@ Net effect: Bonding companies want to see both numbers to assess:
 
 ### Mistake 4: Releasing Sub Retention Before Receiving Yours
 
-**Problem**: Pay sub retention before customer pays you
-**Impact**: Cash flow problems, no leverage for sub performance
-**Solution**: Policy: Release sub retention only after receiving customer retention
+**Problem**: Pay sub retention before it is due and before the customer pays you
+**Impact**: Cash flow problems, less leverage for punch list work
+**Solution**: Tie release to your subcontract terms, but let the law override: some states and federal-aid contracts require release on a deadline even if you have not been paid, and some do not enforce pay-if-paid clauses
 
 ### Mistake 5: Not Getting Lien Waivers for Retention
 
 **Problem**: Release retention without final lien waiver
 **Impact**: Lien exposure, payment disputes
-**Solution**: Require unconditional final waiver before releasing retention
+**Solution**: Collect a **conditional** final waiver before you pay and the **unconditional** final waiver after the payment clears. A sub should not be asked for an unconditional waiver before being paid
 
 ---
 

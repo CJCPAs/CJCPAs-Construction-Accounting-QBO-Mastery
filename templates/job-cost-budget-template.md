@@ -88,7 +88,7 @@ GROSS MARGIN                                               _____%
 | | **TOTAL MATERIALS** | | | | **$** | **100%** |
 
 **Material Notes:**
-- Waste factor: ___% built into unit quantities
+- Waste factor: ___% (put it in unit quantities OR on line M-14, not both)
 - Pricing as of: _____________
 - Price escalation assumed: ___%
 
@@ -158,6 +158,10 @@ GROSS MARGIN                                               _____%
 | O-12 | Contingency | % of directs | $ | % |
 | | **TOTAL OTHER DIRECT** | | **$** | **100%** |
 
+**Contingency Notes:**
+- Contingency can appear on lines M-15, E-07, O-12, and in the subcontractor table. Check that the same risk is not counted twice.
+- For the WIP schedule, include only contingency you still expect to spend. Unused contingency in the estimate understates % complete.
+
 ---
 
 ## Cost Budget by Phase (Optional)
@@ -209,19 +213,23 @@ Rev | Date | Description | Approved By
 
 | Budget Code | QBO Account # | QBO Account Name |
 |-------------|---------------|------------------|
-| L-01 to L-07 | 51000 | Direct Labor |
-| M-01 to M-15 | 52000 | Materials |
-| S-01 to S-15 | 53000 | Subcontractors |
-| E-01 to E-07 | 54000 | Equipment |
-| O-01 to O-12 | 55000 | Other Direct Costs |
+| L-01 to L-05 | 50110-50130 | Direct Labor |
+| L-06 | 50120 | Direct Labor - Overtime |
+| L-07 | 50200-50500 | Payroll Taxes, Workers Comp, Benefits, Fringes |
+| M-01 to M-15 | 51100-51900 | Materials |
+| S-01 to S-15 | 52100-53300 | Subcontractors |
+| E-01 to E-07 | 54100-54400 | Equipment |
+| O-01 to O-12 | 55100-55900 | Other Direct Costs |
+
+Numbers match the [COA CSV template](./construction-coa-general-contractor.csv).
 
 ### Setting Up in QBO
 
 1. Create project/customer in QBO
 2. Use Products/Services matching budget codes
 3. Assign all costs to project
-4. Run P&L by Customer for actuals
-5. Compare to this budget monthly
+4. Run Project profitability or P&L by Customer for actuals
+5. Compare to this budget monthly (QBO Advanced added phase budgets with budget vs. actual in 2026; on Plus, compare in a spreadsheet)
 
 ---
 
@@ -251,3 +259,7 @@ Date of Analysis: ____________
 ---
 
 *Template designed for use with QBO Construction Accounting Guide*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

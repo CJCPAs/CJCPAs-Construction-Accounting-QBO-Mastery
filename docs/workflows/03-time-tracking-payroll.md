@@ -6,6 +6,8 @@ Time tracking is the bridge between field work and accurate job costing. This gu
 
 > ⚠️ **Disclaimer**: This guide is for informational purposes only. Payroll and labor laws vary by state and locality. Consult with a qualified payroll specialist and employment attorney. See full [disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).
 
+> **Jobs vs. classes:** QBO Plus allows only [40 classes and locations combined](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US) (Advanced is unlimited). On Plus, track each job as a **Project** and keep classes for segments (residential, commercial, overhead). Menu names vary by account and change often; use the QBO search bar if yours differ.
+
 ---
 
 ## Table of Contents
@@ -31,7 +33,7 @@ Time tracking is the bridge between field work and accurate job costing. This gu
 │                    LABOR COST CHALLENGE                                      │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  Labor is typically 30-50% of construction costs.                           │
+│  Labor is often one of the largest costs on a construction job.             │
 │  Without accurate time tracking:                                             │
 │                                                                              │
 │  ❌ Can't calculate true job profitability                                  │
@@ -101,7 +103,7 @@ Time tracking is the bridge between field work and accurate job costing. This gu
 **Step 1: Enable in Settings**
 
 ```
-Navigation: ⚙️ Gear → Account and Settings → Advanced → Time tracking
+Navigation: ⚙️ Gear → Account and settings → Time (older layouts: Advanced → Time tracking)
 
 Configure:
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -123,20 +125,20 @@ Configure:
 **Step 2: Set Up Employees**
 
 ```
-Navigation: Payroll → Employees (or Workers → Employees if no payroll)
+Navigation: All apps → Payroll → Employees (menus vary; use search)
 
 For each employee, verify:
 □ Name correct
 □ Pay type: Hourly or Salary
 □ Hourly rate set (if hourly)
 □ Overtime settings correct
-□ Job costing enabled
+□ Time tracking enabled, with project assigned on each entry
 ```
 
 **Step 3: Create Service Items for Labor**
 
 ```
-Navigation: ⚙️ Gear → Products and Services → New
+Navigation: ⚙️ Gear → Products and services → New
 
 Create service items for labor categories:
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -166,7 +168,7 @@ Create service items for labor categories:
 **Method 1: Single Time Activity**
 
 ```
-Navigation: + New → Single Time Activity
+Navigation: + Create → Single time activity (may appear as "Time entry")
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │  SINGLE TIME ACTIVITY                                         [Save] [X]    │
@@ -196,8 +198,8 @@ Navigation: + New → Single Time Activity
 │                                                                              │
 │  Description: Framed second floor exterior walls                            │
 │                                                                              │
-│  Class: [2024-001 Smith Residence ▼]                                        │
-│  └── For job costing (in addition to Customer)                              │
+│  Class: [Residential ▼]                                                     │
+│  └── Optional segment. The Project field above drives job cost.             │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -205,7 +207,7 @@ Navigation: + New → Single Time Activity
 **Method 2: Weekly Timesheet**
 
 ```
-Navigation: + New → Weekly Timesheet
+Navigation: + Create → Weekly timesheet (may appear as "Time entry")
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │  WEEKLY TIMESHEET - Mike Johnson                              [Save] [X]    │
@@ -218,12 +220,12 @@ Navigation: + New → Weekly Timesheet
 │  ├──────────────────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┼──────┤     │
 │  │ Customer: Smith  │     │     │     │     │     │     │     │      │     │
 │  │ Service: Carpent │  8  │  8  │  8  │  8  │  4  │     │     │  36  │     │
-│  │ Class: 2024-001  │     │     │     │     │     │     │     │      │     │
+│  │ Proj.: 2024-001  │     │     │     │     │     │     │     │      │     │
 │  │ Billable: □      │     │     │     │     │     │     │     │      │     │
 │  ├──────────────────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┼──────┤     │
 │  │ Customer: Johnson│     │     │     │     │     │     │     │      │     │
 │  │ Service: Carpent │     │     │     │     │  4  │     │     │   4  │     │
-│  │ Class: 2024-002  │     │     │     │     │     │     │     │      │     │
+│  │ Proj.: 2024-002  │     │     │     │     │     │     │     │      │     │
 │  │ Billable: □      │     │     │     │     │     │     │     │      │     │
 │  ├──────────────────┴─────┴─────┴─────┴─────┴─────┴─────┴─────┼──────┤     │
 │  │                                           WEEKLY TOTAL:   │  40  │     │
@@ -250,17 +252,17 @@ Navigation: + New → Weekly Timesheet
 │  Pros: Works without technology, familiar                                   │
 │  Cons: Data entry burden, potential for errors, delayed                     │
 │                                                                              │
-│  OPTION 2: QBO WORKFORCE APP                                                 │
+│  OPTION 2: QUICKBOOKS WORKFORCE APP                                         │
 │  ────────────────────────────                                                │
 │  • Employees use QuickBooks Workforce mobile app                            │
 │  • Clock in/out from phone                                                   │
 │  • Select customer/job from list                                            │
-│  • GPS tracking available                                                    │
+│  • GPS tracking available with QuickBooks Time                              │
 │                                                                              │
 │  Pros: Direct entry, real-time data, GPS verification                       │
 │  Cons: Requires smartphone, cell service, training                          │
 │                                                                              │
-│  OPTION 3: THIRD-PARTY APP (QuickBooks Time/TSheets)                        │
+│  OPTION 3: QUICKBOOKS TIME (formerly TSheets) OR A THIRD-PARTY APP          │
 │  ──────────────────────────────────────────────────                          │
 │  • Specialized time tracking app                                             │
 │  • Advanced features: geofencing, photo clock-in                            │
@@ -271,7 +273,7 @@ Navigation: + New → Weekly Timesheet
 │                                                                              │
 │  OPTION 4: INTEGRATED PROJECT SOFTWARE                                       │
 │  ──────────────────────────────────────                                      │
-│  • Procore, Buildertrend, CoConstruct                                       │
+│  • Procore, Buildertrend, JobTread                                          │
 │  • Time tracking built into project management                              │
 │  • Export/sync to QBO                                                        │
 │                                                                              │
@@ -294,23 +296,23 @@ Navigation: + New → Weekly Timesheet
 │                                                                              │
 │  COST OF GOODS SOLD (Job Costs):                                            │
 │  ─────────────────────────────────                                           │
-│  50400 - Direct Labor                                                        │
-│  ├── 50410 - Field Labor - Wages                                            │
-│  ├── 50420 - Field Labor - Payroll Taxes                                    │
-│  ├── 50430 - Field Labor - Workers Comp                                     │
-│  └── 50440 - Field Labor - Benefits                                         │
+│  50000 - Direct Labor                                                        │
+│  ├── 50110 - Direct Labor - Regular (overtime: 50120)                       │
+│  ├── 50200 - Payroll Taxes - Direct                                         │
+│  ├── 50300 - Workers Comp - Direct                                          │
+│  └── 50400 - Benefits - Direct                                              │
 │                                                                              │
 │  OPERATING EXPENSES (Overhead):                                              │
 │  ─────────────────────────────────                                           │
-│  62000 - Payroll Expenses                                                    │
-│  ├── 62100 - Office Salaries                                                │
-│  ├── 62200 - Office Payroll Taxes                                           │
-│  └── 62300 - Office Benefits                                                │
+│  60000 - Payroll and office salaries                                        │
+│  ├── 60200 - Salaries - Office Staff                                        │
+│  ├── 60500 - Payroll Taxes - Overhead                                       │
+│  └── 60600 - Benefits - Overhead                                            │
 │                                                                              │
 │  WHY SEPARATE?                                                               │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  • 50400 accounts are job costs (in COGS, affect gross profit)              │
-│  • 62000 accounts are overhead (in OpEx, affect net profit)                 │
+│  • 50xxx accounts are job costs (in COGS, affect gross profit)              │
+│  • 60xxx accounts are overhead (in OpEx, affect net profit)                 │
 │  • Field labor should hit job costs                                          │
 │  • Office staff should hit overhead                                          │
 │                                                                              │
@@ -326,23 +328,23 @@ Navigation: + New → Weekly Timesheet
 │                                                                              │
 │  FIELD EMPLOYEES (Job-coded):                                                │
 │  ─────────────────────────────                                               │
-│  Payroll Component        →  Account              →  Class                  │
+│  Payroll Component        →  Account              →  Project                │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  Regular Hours            →  50410 Field Wages    →  [From timesheet]       │
-│  Overtime Hours           →  50410 Field Wages    →  [From timesheet]       │
-│  Employer FICA            →  50420 Field PR Tax   →  [From timesheet]       │
-│  Employer Medicare        →  50420 Field PR Tax   →  [From timesheet]       │
-│  State Unemployment       →  50420 Field PR Tax   →  [Allocated or direct]  │
-│  Federal Unemployment     →  50420 Field PR Tax   →  [Allocated or direct]  │
-│  Workers Comp             →  50430 Field WC       →  [From timesheet]       │
-│  Health Insurance         →  50440 Field Benefits →  [Allocated]            │
+│  Regular Hours            →  50110 Field Wages    →  [From timesheet]       │
+│  Overtime Hours           →  50120 Field Wages    →  [From timesheet]       │
+│  Employer FICA            →  50200 Field PR Tax   →  [From timesheet]       │
+│  Employer Medicare        →  50200 Field PR Tax   →  [From timesheet]       │
+│  State Unemployment       →  50200 Field PR Tax   →  [Allocated or direct]  │
+│  Federal Unemployment     →  50200 Field PR Tax   →  [Allocated or direct]  │
+│  Workers Comp             →  50300 Field WC       →  [From timesheet]       │
+│  Health Insurance         →  50400 Field Benefits →  [Allocated]            │
 │                                                                              │
 │  OFFICE EMPLOYEES (Not job-coded):                                           │
 │  ──────────────────────────────────                                          │
 │  Payroll Component        →  Account              →  Class                  │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  Salary/Wages             →  62100 Office Wages   →  OVERHEAD               │
-│  Employer FICA            →  62200 Office PR Tax  →  OVERHEAD               │
+│  Salary/Wages             →  60200 Office Wages   →  OVERHEAD               │
+│  Employer FICA            →  60500 Office PR Tax  →  OVERHEAD               │
 │  etc.                     →  ...                  →  OVERHEAD               │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -370,7 +372,7 @@ If using QuickBooks Payroll with time tracking:
 │                                                                              │
 │  Day 6 (Sat or Mon): Time review and approval                               │
 │  ──────────────────────────────────────────                                  │
-│  Navigation: Payroll → Time → Review time                                   │
+│  Navigation: Payroll → Time → Review time (menus vary)                      │
 │                                                                              │
 │  Verify:                                                                     │
 │  □ Total hours reasonable                                                   │
@@ -404,32 +406,32 @@ If using QuickBooks Payroll with time tracking:
 **Enable Job Costing:**
 
 ```
-Navigation: Payroll → Payroll Settings → Job Costing
+Navigation: ⚙️ Gear → Payroll settings → Accounting (also labeled Export)
 
-Toggle: Track billable labor costs ON ✅
-
-Configure:
+What to set or check:
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │  JOB COSTING OPTIONS                                                         │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│                                                                              │
-│  Track hours by customer: ON ✅                                             │
-│  └── Required for job costing                                               │
-│                                                                              │
-│  Track hours by service: ON ✅                                              │
-│  └── For labor type breakdown                                               │
-│                                                                              │
-│  Track hours by class: ON ✅                                                │
-│  └── For class-based job costing                                            │
-│                                                                              │
-│  Labor cost rate includes:                                                   │
-│  ☑️ Wages                                                                   │
-│  ☑️ Payroll taxes                                                           │
-│  ☑️ Employer contributions                                                  │
-│  └── For "true" labor cost per job                                          │
-│                                                                              │
+│                                                                             │
+│  Wage and tax accounts for field crew                                       │
+│  └── Point to Cost of Goods Sold (50xxx), not overhead                      │
+│                                                                             │
+│  Class tracking: ON if you use classes for segments                         │
+│  └── Applies to future payrolls only, not past ones                         │
+│                                                                             │
+│  Project on every timesheet line                                            │
+│  └── Hours on timesheets split each paycheck across jobs                    │
+│                                                                             │
+│  Labor cost posts to the project only AFTER payroll is run                  │
+│  └── Before that, a project may show an hourly cost estimate                │
+│                                                                             │
+│  PLAN CHECK: Intuit lists payroll cost by project for Premium and           │
+│  Elite payroll. Confirm your tier before relying on this report.            │
+│                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Sources: [Track payroll expenses by class and project](https://quickbooks.intuit.com/learn-support/en-us/help-article/job-costing/track-payroll-expenses-classes-projects-quickbooks/L7Z7rgbiy_US_en_US), [Set up and use projects](https://quickbooks.intuit.com/learn-support/en-us/help-article/job-costing/set-use-projects/L60zOagsN_US_en_US).
 
 ### Burdened Labor Cost
 
@@ -446,10 +448,10 @@ Configure:
 │                                                                              │
 │  BURDEN: Additional employer costs                                           │
 │  • FICA (Social Security + Medicare): 7.65%                                 │
-│  • Federal Unemployment (FUTA): 0.6%                                        │
-│  • State Unemployment (SUTA): varies (e.g., 2.7%)                           │
+│  • Federal Unemployment (FUTA): 0.6%, first $7,000 of wages only            │
+│  • State Unemployment (SUTA): varies (e.g., 2.7%), up to state base         │
 │  • Workers' Comp: varies (e.g., 5% for carpentry)                           │
-│  • Health Insurance: varies (e.g., $500/month = $2.88/hr)                   │
+│  • Health Insurance: varies (e.g., $500/month = $2.89/hr)                   │
 │  • Other benefits: varies                                                    │
 │                                                                              │
 │  EXAMPLE CALCULATION:                                                        │
@@ -458,15 +460,22 @@ Configure:
 │  Mike Johnson - Carpenter                                                    │
 │  Base Wage:                                    $25.00/hr                    │
 │  FICA (7.65%):                                 $1.91                        │
-│  FUTA (0.6%):                                  $0.15                        │
-│  SUTA (2.7%):                                  $0.68                        │
+│  FUTA (0.6%) until $7,000 of wages:            $0.15                        │
+│  SUTA (2.7%) until the state wage base:        $0.68                        │
 │  Workers Comp (5%):                            $1.25                        │
 │  Health Insurance ($500/173 hrs):              $2.89                        │
 │  ────────────────────────────────────────────────────────                   │
-│  BURDENED LABOR RATE:                          $31.88/hr                    │
-│                                                                              │
-│  This is the TRUE cost of Mike on a job.                                    │
-│  Use burdened rate for job cost estimates and analysis.                     │
+│  BURDENED LABOR RATE (early in year):          $31.88/hr                    │
+│  After the FUTA and SUTA wage bases are met:   $31.05/hr                    │
+│                                                                             │
+│  FUTA tops out at $42 per employee per year ($7,000 x 0.6%). At $25/hr      │
+│  that is only the first 280 hours. Many contractors use one blended         │
+│  annual rate, then true it up to actual cost.                               │
+│                                                                             │
+│  California for 2026: credit-reduction state, net FUTA 2.1%                 │
+│  ($147 per employee). Overtime premium and other states' rules differ.      │
+│                                                                             │
+│  Use the burdened rate for job cost estimates and analysis.                 │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -488,7 +497,7 @@ Configure:
 │     │ Date: 03/15/2024                                                │     │
 │     │ Hours: 8                                                         │     │
 │     │ Customer: Smith Family Trust                                    │     │
-│     │ Class: 2024-001 Smith Residence                                 │     │
+│     │ Project: 2024-001 Smith Residence                               │     │
 │     │ Service: Labor - Carpentry                                      │     │
 │     └─────────────────────────────────────────────────────────────────┘     │
 │                              │                                               │
@@ -500,7 +509,7 @@ Configure:
 │     │                                                                  │     │
 │     │ Employer costs:                                                  │     │
 │     │ FICA: $15.30                                                    │     │
-│     │ FUTA/SUTA: $6.60                                                │     │
+│     │ FUTA/SUTA: $6.60 (only until wage bases are met)                │     │
 │     │ Workers Comp: $10.00                                            │     │
 │     │ Total burden: $31.90                                            │     │
 │     └─────────────────────────────────────────────────────────────────┘     │
@@ -508,17 +517,17 @@ Configure:
 │                              ▼                                               │
 │  3. JOB COST RESULT                                                          │
 │     ┌─────────────────────────────────────────────────────────────────┐     │
-│     │ 50410 Field Labor - Wages                                       │     │
+│     │ 50110 Field Labor - Wages                                       │     │
 │     │   DEBIT: $200.00                                                │     │
-│     │   Class: 2024-001 Smith Residence                               │     │
+│     │   Project: 2024-001 Smith Residence                             │     │
 │     │                                                                  │     │
-│     │ 50420 Field Labor - PR Tax                                      │     │
+│     │ 50200 Field Labor - PR Tax                                      │     │
 │     │   DEBIT: $21.90                                                 │     │
-│     │   Class: 2024-001 Smith Residence                               │     │
+│     │   Project: 2024-001 Smith Residence                             │     │
 │     │                                                                  │     │
-│     │ 50430 Field Labor - WC                                          │     │
+│     │ 50300 Field Labor - WC                                          │     │
 │     │   DEBIT: $10.00                                                 │     │
-│     │   Class: 2024-001 Smith Residence                               │     │
+│     │   Project: 2024-001 Smith Residence                             │     │
 │     └─────────────────────────────────────────────────────────────────┘     │
 │                                                                              │
 │  RESULT: $231.90 labor cost charged to Smith Residence                      │
@@ -528,18 +537,18 @@ Configure:
 
 ### Viewing Labor Costs by Job
 
-**Report: Profit and Loss by Class**
+**Report: Project profitability, or Profit and Loss by Customer**
 
 ```
-Navigation: Reports → Profit and Loss by Class
+Navigation: Projects → open the project, or Reports → Profit and Loss by Customer
 
 Customize:
 • Date range: Current month/quarter/year
-• Display: Active classes only
+• Use Profit and Loss by Class instead only if each job is a class
 
 Sample Output:
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                     PROFIT AND LOSS BY CLASS                                 │
+│                     PROFIT AND LOSS BY JOB                                   │
 │                     January 1 - March 31, 2024                               │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
@@ -590,7 +599,7 @@ Shows hours worked by job with rates
 │                                                                              │
 │  QUESTION: Which job gets charged overtime?                                  │
 │                                                                              │
-│  METHOD 1: CHRONOLOGICAL (Most Common)                                       │
+│  METHOD 1: CHRONOLOGICAL                                                    │
 │  ─────────────────────────────────────                                       │
 │  Overtime charged to jobs worked after 40 hours:                            │
 │  • Smith: 32 hours regular                                                   │
@@ -611,9 +620,17 @@ Shows hours worked by job with rates
 │  Charge all OT to job that caused it                                        │
 │  (e.g., if Saturday was rush request from Martinez)                         │
 │                                                                              │
-│  RECOMMENDATION: Use Method 1 (Chronological) for simplicity                │
-│  QBO default behavior follows chronological method                          │
+│  RECOMMENDATION: Pick one method, write it down, apply it every week.       │
+│  Method 1 is the simplest. Methods 2 and 3 avoid penalizing whichever       │
+│  job happened to fall at the end of the week.                               │
+│  Check how QBO split the hours before you submit payroll.                   │
+│                                                                             │
+│  LEGAL NOTE: These methods allocate COST between jobs. They do not          │
+│  change what the worker is owed: over 40 hours in a workweek at 1.5x        │
+│  under the FLSA, plus daily overtime in some states.                        │
 │                                                                              │
+│  2026 W-2s: report FLSA overtime PREMIUM pay (the extra half) in            │
+│  box 12, code TT. Keep it separable in your payroll records.                │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -630,21 +647,23 @@ Shows hours worked by job with rates
 │  state (Prevailing Wage) public works projects.                             │
 │                                                                              │
 │  REQUIREMENTS:                                                               │
-│  • Submit WH-347 form (or state equivalent) weekly                          │
+│  • Submit weekly payroll data (WH-347 or equivalent) each week              │
 │  • Report all workers and actual hours on project                           │
 │  • Pay prevailing wage rates (set by DOL or state)                          │
-│  • Sign under penalty of perjury                                            │
+│  • Sign the Statement of Compliance (false statements are a crime)          │
 │                                                                              │
 │  QBO AND CERTIFIED PAYROLL:                                                  │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  QBO does NOT generate certified payroll reports natively.                  │
-│                                                                              │
-│  Options:                                                                    │
+│  QBO on its own does not produce certified payroll. As of June 2026,        │
+│  QuickBooks Workforce Elite can draft a WH-347. Review every line; the      │
+│  signer is responsible for it.                                              │
+│                                                                             │
+│  Other options:                                                             │
 │  1. Export time data from QBO, manually prepare WH-347                      │
 │  2. Use third-party certified payroll software:                             │
-│     • eBuildex                                                               │
-│     • LCP Tracker                                                            │
-│     • Elation Systems                                                        │
+│     • LCPtracker                                                            │
+│     • Points North                                                          │
+│     • Elation Systems                                                       │
 │  3. Use payroll service with certified payroll add-on                       │
 │                                                                              │
 │  TIME TRACKING REQUIREMENTS:                                                  │
@@ -655,6 +674,8 @@ Shows hours worked by job with rates
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Source for overtime reporting: [IRS FS-2026-13](https://www.irs.gov/pub/taxpros/fs-2026-13.pdf). Source for the WH-347 draft: [Intuit June 2026 update](https://www.firmofthefuture.com/product-update/june-2026-mpu/).
 
 ### Multi-Job Days
 
@@ -683,7 +704,8 @@ Shows hours worked by job with rates
 │  Row 2: Johnson - 4 hrs on Monday                                            │
 │                                                                              │
 │  CONSIDERATIONS:                                                             │
-│  • Include travel time between jobs (charge to second job or overhead)      │
+│  • Travel between jobs during the workday is normally paid time;            │
+│    charge it to the second job or overhead                                  │
 │  • Note any job-specific breaks or delays                                   │
 │  • Ensure total hours reconcile                                              │
 │                                                                              │
@@ -713,15 +735,16 @@ Shows hours worked by job with rates
 │  ✅ Overtime alerts                                                         │
 │  ✅ Direct sync to QBO Payroll                                              │
 │                                                                              │
-│  PRICING (as of 2024):                                                       │
-│  ─────────────────────                                                       │
-│  • Premium: $10/month base + $8/user                                        │
-│  • Elite: $20/month base + $10/user                                         │
+│  PRICING (secondary sources, December 2026; confirm with Intuit):           │
+│  ─────────────────────                                                      │
+│  • Premium: $20/month base + $10/user                                       │
+│  • Elite: $40/month base + $12/user                                         │
+│  • Also bundled with Workforce Premium and Elite payroll                    │
 │                                                                              │
 │  SETUP STEPS:                                                                │
 │  ─────────────                                                               │
 │  1. Subscribe to QuickBooks Time                                            │
-│  2. Connect to QBO (Apps → Find Apps → QuickBooks Time)                     │
+│  2. Connect to QBO (All apps → Time, or the QuickBooks App Store)           │
 │  3. Sync customers/jobs from QBO                                            │
 │  4. Add employees and invite to mobile app                                  │
 │  5. Configure job/task lists                                                │
@@ -730,6 +753,8 @@ Shows hours worked by job with rates
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Pricing source: [QuickBooks Time pricing summary](https://hrpresso.com/blog/quickbooks-time-pricing). Sources conflict on whether Time is still sold on its own.
 
 ### Other Time Tracking Apps
 
@@ -748,15 +773,15 @@ Shows hours worked by job with rates
 │  BUSYBUSY                                                                    │
 │  ─────────                                                                   │
 │  • Construction-specific                                                     │
-│  • GPS tracking, facial recognition                                          │
+│  • GPS tracking                                                             │
 │  • Equipment tracking                                                        │
-│  • Integrates with QBO                                                       │
+│  • Confirm current QBO integration with the vendor                          │
 │  • Good for: Construction-focused features                                  │
 │                                                                              │
 │  RHUMBIX / HCSS                                                              │
 │  ──────────────                                                              │
 │  • Heavy construction focused                                                │
-│  • Certified payroll built-in                                               │
+│  • Ask each vendor about certified payroll support                          │
 │  • Equipment/materials tracking                                              │
 │  • Good for: Larger contractors, prevailing wage                            │
 │                                                                              │
@@ -829,12 +854,12 @@ Shows hours worked by job with rates
 │  PROBLEM: Labor costs not showing on job reports                            │
 │  ────────────────────────────────────────────                                │
 │  Causes:                                                                     │
-│  • Class not assigned on time entry                                          │
+│  • Project not assigned on time entry                                       │
 │  • Payroll expense accounts not mapped to COGS                              │
 │  • Report filtering out labor accounts                                       │
 │                                                                              │
 │  Fix:                                                                        │
-│  1. Check time entries have Class assigned                                  │
+│  1. Check time entries have a Project assigned                              │
 │  2. Verify payroll settings route to 50xxx accounts                         │
 │  3. Edit report to include all expense accounts                             │
 │                                                                              │
@@ -894,16 +919,16 @@ Shows hours worked by job with rates
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  ENABLE TIME TRACKING:                                                       │
-│  ⚙️ → Account and Settings → Advanced → Time tracking                       │
+│  ⚙️ → Account and settings → Time                                            │
 │                                                                              │
 │  ENTER TIME:                                                                 │
-│  + New → Single Time Activity (or Weekly Timesheet)                         │
+│  + Create → Single time activity (or Weekly timesheet)                      │
 │                                                                              │
 │  REQUIRED FIELDS:                                                            │
 │  • Employee name                                                             │
 │  • Date and hours                                                            │
-│  • Customer/Job                                                              │
-│  • Class (for job costing)                                                  │
+│  • Project (for job costing)                                                │
+│  • Class (segment, if you use classes)                                      │
 │  • Service (labor type)                                                     │
 │                                                                              │
 │  REVIEW TIME:                                                                │
@@ -912,7 +937,7 @@ Shows hours worked by job with rates
 │  KEY REPORTS:                                                                │
 │  • Time Activities by Employee Detail                                       │
 │  • Time Activities by Customer Detail                                       │
-│  • Profit and Loss by Class (for labor costs)                               │
+│  • Project profitability or P&L by Customer (for labor costs)               │
 │                                                                              │
 │  BEST PRACTICE: Require job assignment on EVERY time entry                  │
 │                                                                              │

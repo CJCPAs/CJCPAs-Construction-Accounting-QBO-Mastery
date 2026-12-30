@@ -25,10 +25,10 @@ Properly configuring QuickBooks Online settings is **critical** for construction
 
 **Navigation Path:**
 ```
-⚙️ Gear Icon (upper right) → Account and Settings
+⚙️ Gear Icon (upper right) → Account and settings
 ```
 
-The Account and Settings panel has five main tabs:
+The tabs you see depend on your plan. The main ones for contractors are:
 1. Company
 2. Sales
 3. Expenses
@@ -63,6 +63,8 @@ The Account and Settings panel has five main tabs:
 
 ### Company Type
 
+Pick the entity you actually are for tax. Choosing one here does not change your tax status with the IRS.
+
 **Recommended for Contractors:**
 ```
 Company type: [Select your legal structure]
@@ -95,8 +97,11 @@ Tax form: [Auto-selected based on type]
 │  S-Corp: Owner payments → Payroll (reasonable salary)                       │
 │          Distributions → Shareholder distributions                          │
 │                                                                              │
-│  LLC:    Owner payments → Owner's draw                                      │
-│          No payroll requirement (but may still do payroll)                  │
+│  LLC:     Depends on how the LLC is taxed:                                  │
+│           Single member (default) → Owner's draw, no W-2 to the owner       │
+│           Multi-member (default) → Partner draws/guaranteed payments, no W-2│
+│           Elected S or C corporation → Follow the corporation rules,        │
+│           including payroll for owners who work in the business             │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -189,13 +194,14 @@ Website: [www.yourcompany.com]
 │                                                                              │
 │  Custom transaction numbers: ON                                              │
 │  └── Allows manual invoice numbering                                        │
-│      Use: PAY-2024-001-03 (Job-Year-Draw#)                                  │
+│      Use: PAY-2026-001-03 (Job-Year-Draw#)                                  │
 │                                                                              │
 │  Service date: ON                                                            │
 │  └── Critical for construction - shows work period                          │
 │                                                                              │
-│  Discount: ON                                                                │
-│  └── Needed for retainage calculations                                      │
+│  Discount: ON only if you give real discounts                               │
+│  └── Do NOT use this field for retainage. It reduces revenue. Use a         │
+│      "Retainage Withheld" item mapped to Retention Receivable               │
 │                                                                              │
 │  Deposit: ON                                                                 │
 │  └── For recording deposits received                                        │
@@ -227,8 +233,11 @@ Website: [www.yourcompany.com]
 │  ─────────────────────────────────────────────────────────────────────────  │
 │  • Progress Billing (Service) → Income:Contract Revenue                     │
 │  • Change Order (Service) → Income:Contract Revenue                         │
-│  • Retainage Held (Service) → Liability:Retainage Payable                   │
-│  • Retainage Released (Service) → Liability:Retainage Payable               │
+│  • Retainage Withheld (Service) → Asset:11200 Retention Receivable          │
+│  • Retainage Released (Service) → Asset:11200 Retention Receivable          │
+│                                                                             │
+│  ⚠️ Money a CUSTOMER holds back from you is an ASSET. Retention PAYABLE     │
+│     (liability) is only for money YOU hold back from subs, entered on bills.│
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -335,7 +344,7 @@ File naming: Invoice_{number}_{customer}
 │  Use purchase orders: ON                                                     │
 │                                                                              │
 │  Custom transaction numbers: ON                                              │
-│  └── Format: PO-2024-001-015 (PO-Year-Job-Sequence)                         │
+│  └── Format: 2026-001-P15 (Year-Job-PO Sequence)                             │
 │                                                                              │
 │  Custom fields:                                                              │
 │  └── ☑️ Job/Project Name                                                    │
@@ -352,7 +361,7 @@ File naming: Invoice_{number}_{customer}
 │  • Documents authorization for job costs                                     │
 │  • Enables three-way matching (PO → Receipt → Bill)                         │
 │  • Provides audit trail for cost overruns                                   │
-│  • Required by many contracts and bonding companies                         │
+│  • Often expected by owners, lenders and auditors                           │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -371,29 +380,32 @@ File naming: Invoice_{number}_{customer}
 │  Accept payments online:                                                     │
 │  ☑️ Bank transfer (ACH): ON                                                 │
 │  ☑️ Credit cards: ON (consider fees)                                        │
-│  ☑️ PayPal: Optional                                                        │
+│  ☑️ PayPal: Optional (check current availability and fees)                  │
 │                                                                              │
 │  CONSTRUCTION CONSIDERATIONS:                                                │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │                                                                              │
-│  Credit Card Fees:                                                           │
-│  • Typical: 2.9% + $0.25 per transaction                                    │
-│  • On $50,000 draw: $1,475 in fees!                                         │
+│  Credit Card Fees (list rates, December 2026):                              │
+│  • Online/invoiced card: 2.99%; keyed in: 3.5%                              │
+│  • On a $50,000 draw at 2.99%: $1,495 in fees!                              │
 │  • Many contractors don't accept CC for large draws                         │
-│  • Some add surcharge (where legal)                                         │
-│                                                                              │
-│  ACH (Bank Transfer):                                                        │
-│  • Lower fees: ~1% or flat fee                                              │
-│  • Preferred for large payments                                              │
-│  • Longer clearing time (3-5 days)                                          │
+│  • Surcharges are limited by state law and card rules; ask first            │
+│                                                                             │
+│  ACH (Bank Transfer):                                                       │
+│  • 1%, with NO cap for accounts opened on or after September 6, 2023        │
+│  • On a $50,000 draw: $500 (some older accounts have a $10-$20 cap)         │
+│  • Check, wire or bank-to-bank ACH avoids the percentage fee                │
+│  • Clearing time varies                                                     │
 │                                                                              │
 │  Recommended Setup:                                                          │
-│  • ACH: Yes (primary for draws)                                              │
+│  • ACH: Yes, but take large draws by check, wire or direct bank ACH         │
 │  • Credit Card: Yes (for small change orders, service)                      │
 │  • Set threshold: "Credit cards accepted for amounts under $5,000"          │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Fee sources: [payment rates](https://quickbooks.intuit.com/community/payments-3/what-fees-does-quickbooks-payments-charge-for-online-credit-card-and-ach-payments-in-quickbooks-online-18487), [ACH cap change](https://quickbooks.intuit.com/learn-support/en-us/payments/ach-fees-used-to-be-10-how-do-we-go-back-to-that/00/1582243) (Intuit community answers). Your own rates are shown in your QBO account.
 
 ---
 
@@ -414,7 +426,8 @@ File naming: Invoice_{number}_{customer}
 │  └── Usually matches fiscal year                                             │
 │                                                                              │
 │  Accounting method: Accrual ✅                                               │
-│  └── CRITICAL for construction!                                              │
+│  └── CRITICAL for construction! This sets the default for reports; your     │
+│      tax return method is a separate choice                                 │
 │                                                                              │
 │  Close the books: ON                                                         │
 │  └── Password protect closed periods                                         │
@@ -423,8 +436,8 @@ File naming: Invoice_{number}_{customer}
 │  Tax form: Based on company type                                             │
 │  └── C-Corp: Form 1120                                                       │
 │      S-Corp: Form 1120-S                                                     │
-│      Partnership/LLC: Form 1065                                              │
-│      Sole Prop: Schedule C                                                   │
+│      Multi-member LLC/Partnership (default): Form 1065                      │
+│      Sole Prop/Single-member LLC (default): Schedule C                      │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -443,23 +456,30 @@ File naming: Invoice_{number}_{customer}
 │  • ❌ Cannot calculate WIP or overbilling                                    │
 │                                                                              │
 │  ACCRUAL BASIS:                                                              │
-│  • Revenue recorded when earned (billed)                                     │
+│  • QBO records revenue when you invoice; month-end WIP entries adjust it    │
+│    to what you have earned                                                  │
 │  • Expenses recorded when incurred (bill received)                          │
-│  • ✅ Shows accurate job profitability                                      │
-│  • ✅ Required for WIP schedules                                            │
-│  • ✅ Required for percentage-of-completion                                 │
-│  • ✅ Required for bonding/bank financing                                   │
+│  • ✅ Shows job profitability once WIP is adjusted                           │
+│  • ✅ Needed for WIP schedules and percentage-of-completion                  │
+│  • ✅ Usually expected for bonding/bank financing                            │
 │                                                                              │
 │  GAAP REQUIREMENT:                                                           │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  Contractors over certain thresholds MUST use accrual accounting            │
-│  under ASC 606 for financial reporting.                                      │
+│  GAAP financial statements use the accrual basis for contractors of any     │
+│  size. If a bank, surety or contract asks for GAAP statements, you need it. │
+│                                                                             │
+│  TAX IS SEPARATE:                                                           │
+│  For tax years beginning in 2026, the cash method and other small-business  │
+│  tax methods generally need average gross receipts of $32 million or less   │
+│  over the 3 prior tax years ($33 million for 2027).                         │
 │                                                                              │
 │  Note: You can maintain books on accrual and file taxes on cash             │
 │  (with CPA guidance) for eligible contractors.                               │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Sources: [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026), [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027).
 
 ### Categories (Classes and Locations)
 
@@ -468,19 +488,21 @@ File naming: Invoice_{number}_{customer}
 │  CATEGORIES SETTINGS                                                         │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  Track classes: ON ✅ (ESSENTIAL)                                            │
-│  └── Used for job/project tracking                                           │
+│  Track classes: ON ✅                                                        │
+│  └── Used for divisions and types of work. Use Projects for jobs: QBO Plus  │
+│      allows only 40 classes and locations combined                          │
 │                                                                              │
 │  Assign classes:                                                             │
 │  └── ○ One to entire transaction                                            │
 │  └── ● One to each row in transaction ✅                                    │
-│      (Allows split billing across jobs)                                      │
+│      (Allows one bill to be split across types of work)                     │
 │                                                                              │
 │  Warn me when a transaction isn't assigned a class: ON ✅                   │
-│  └── Prevents unclassified transactions                                      │
+│  └── A reminder only; staff can still save without a class                  │
 │                                                                              │
 │  Track locations: ON (if multi-site)                                         │
 │  └── Label as: Locations / Business / Divisions                             │
+│      One location applies to the whole transaction                          │
 │                                                                              │
 │  See: [Classes and Locations Guide](./01-classes-locations-tracking.md)     │
 │                                                                              │
@@ -505,8 +527,8 @@ File naming: Invoice_{number}_{customer}
 │  └── Don't auto-generate invoices                                            │
 │      Control billing cycle manually                                          │
 │                                                                              │
-│  Automatically apply bill payments: ON                                       │
-│  └── Matches payments to bills automatically                                 │
+│  Automatically apply bill payments: OFF if you hold or schedule sub payments│
+│  └── Otherwise a payment may be matched to the wrong bill or job            │
 │                                                                              │
 │  Copy estimates to invoices: ON                                              │
 │  └── Enables creating invoice from estimate                                  │
@@ -523,7 +545,7 @@ File naming: Invoice_{number}_{customer}
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  Organize all job-related activity in one place: ON ✅                      │
-│  └── Enables Project feature                                                 │
+│  └── Enables Project feature. Once on, it cannot be turned off              │
 │                                                                              │
 │  Sub-customers:                                                              │
 │  └── ● Bill with parent                                                     │
@@ -538,9 +560,9 @@ File naming: Invoice_{number}_{customer}
 │  • Task management                                                           │
 │  • All transactions in one view                                              │
 │                                                                              │
-│  RECOMMENDATION: Use Projects AND Classes                                    │
-│  • Projects: For dashboard and time tracking                                 │
-│  • Classes: For detailed financial reporting and WIP                        │
+│  RECOMMENDATION: Use Projects AND Classes                                   │
+│  • Projects: One per job, for job costs, time tracking and WIP data         │
+│  • Classes: Divisions or types of work, for rollup reporting                │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -571,7 +593,8 @@ File naming: Invoice_{number}_{customer}
 │  • Billable status                                                           │
 │  • Description                                                               │
 │                                                                              │
-│  Integrates with: QBO Workforce, TSheets, Clockify                          │
+│  Integrates with: QuickBooks Workforce, QuickBooks Time (formerly TSheets), │
+│  Clockify and others                                                        │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -619,36 +642,43 @@ Multi-currency: OFF (unless doing international work)
 │  SALES TAX FOR CONSTRUCTION                                                  │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  Navigate: Taxes → Sales Tax → Sales Tax Settings                           │
+│  Navigate: All apps → Sales Tax → Sales tax settings                        │
 │                                                                              │
 │  CONSTRUCTION TAX RULES (Vary by State):                                     │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │                                                                              │
-│  Model 1: Tax on Materials, Exempt Labor                                     │
+│  Model 1: Contractor Pays Tax on Materials, Labor Not Taxed                 │
 │  • Contractor pays sales tax on materials purchased                         │
-│  • Labor is not taxable                                                      │
 │  • Setup: Don't charge sales tax on invoices                                │
-│  • States: Texas, Florida, many others                                       │
-│                                                                              │
-│  Model 2: Tax on Completed Contract                                          │
-│  • Contractor charges sales tax on total contract                           │
-│  • Materials purchased with resale certificate                              │
-│  • Setup: Charge sales tax on invoices                                      │
-│  • States: Hawaii, New Mexico, some others                                   │
-│                                                                              │
-│  Model 3: Mixed/Complex                                                      │
-│  • Different rules for residential vs commercial                             │
-│  • Different rules for new construction vs repair                            │
-│  • States: California, New York, others                                      │
+│  • Common for real property improvements in many states                     │
+│                                                                             │
+│  Model 2: Tax on the Contract                                               │
+│  • Tax applies to gross receipts from the contract                          │
+│  • Materials may be bought with a resale or similar certificate             │
+│  • Setup: Charge or recover tax on invoices                                 │
+│  • Examples: Hawaii and New Mexico (gross receipts/excise taxes)            │
+│                                                                             │
+│  Model 3: Mixed/Complex                                                     │
+│  • Different rules for residential vs commercial                            │
+│  • Different rules for new construction vs repair                           │
+│  • Examples: Texas, California, New York, others                            │
+│                                                                             │
+│  TEXAS IS NOT "LABOR EXEMPT" ACROSS THE BOARD:                              │
+│  • Repair and remodeling of NONRESIDENTIAL property is taxable on the full  │
+│    price, labor and materials                                               │
+│  • New construction labor and residential labor are not taxed; tax still    │
+│    applies to materials                                                     │
 │                                                                              │
 │  ⚠️ CRITICAL: Consult with a tax professional for your specific state!     │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+Texas source: [Comptroller Publication 94-116](https://comptroller.texas.gov/taxes/publications/94-116.php). See also [Sales and Use Tax](../compliance/01-sales-use-tax.md).
+
 ### Default Accounts Setup
 
-**Products/Services Default Accounts:**
+**Products/Services Default Accounts** (numbers match the guide's [Chart of Accounts](../templates/09-chart-of-accounts.md)):
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -659,23 +689,24 @@ Multi-currency: OFF (unless doing international work)
 │  Product/Service Name        │  Income Account                              │
 │  ────────────────────────────┼────────────────────────────────────────────  │
 │  Progress Billing            │  40000 Contract Revenue                      │
-│  Change Order Revenue        │  40000 Contract Revenue (or separate)        │
-│  T&M Labor                   │  40100 T&M Revenue                           │
-│  Service/Repairs             │  40200 Service Revenue                       │
+│  Change Order Revenue        │  40600 Change Order Revenue                  │
+│  T&M Labor                   │  42000 T&M Revenue                           │
+│  Service/Repairs             │  41000 Service Revenue                       │
 │                                                                              │
 │  RETAINAGE ITEMS:                                                            │
 │  Product/Service Name        │  Account                                     │
 │  ────────────────────────────┼────────────────────────────────────────────  │
-│  Retainage Withheld          │  23000 Retainage Payable (Liability)         │
-│  Retainage Released          │  23000 Retainage Payable (Liability)         │
+│  Retainage Withheld          │  11200 Retention Receivable (ASSET)          │
+│  Retainage Released          │  11200 Retention Receivable (ASSET)          │
+│  Sub Retainage (on bills)    │  20200 Retention Payable (Liability)         │
 │                                                                              │
 │  COST ITEMS (for bill entry):                                                │
 │  Category                    │  Expense Account                             │
 │  ────────────────────────────┼────────────────────────────────────────────  │
-│  Materials                   │  50100 Materials                             │
-│  Subcontractor               │  50200 Subcontractor Costs                   │
-│  Equipment Rental            │  50300 Equipment Costs                       │
-│  Labor (if not payroll)      │  50400 Direct Labor                          │
+│  Materials                   │  51000 Direct Materials                      │
+│  Subcontractor               │  52000 Subcontractors                        │
+│  Equipment Rental            │  54200 Equipment - Rental                    │
+│  Labor (if not payroll)      │  50100 Labor - Wages                         │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -692,24 +723,25 @@ Multi-currency: OFF (unless doing international work)
 │  RECOMMENDED ROLES:                                                          │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │                                                                              │
-│  Owner/Controller: Master Admin                                              │
+│  Owner: Primary Admin     Controller: Company Admin                         │
 │  • Full access to all features                                               │
 │  • Can manage users and settings                                             │
 │  • Can close books                                                           │
 │                                                                              │
-│  Bookkeeper/Accountant: Standard User - All Access                          │
-│  • Full access to transactions and reports                                   │
-│  • No user management                                                        │
-│  • No settings changes                                                       │
+│  Bookkeeper: Standard User - All Access                                     │
+│  • Full access to transactions and reports                                  │
+│  • Have someone else reconcile the bank or review it each month             │
 │                                                                              │
-│  AP Clerk: Custom - Bills Only                                               │
+│  AP Clerk: Custom role - Bills Only (QBO Advanced ONLY)                     │
 │  • Enter and edit bills                                                      │
 │  • Create purchase orders                                                    │
 │  • View vendors                                                              │
 │  • No check writing                                                          │
-│  • No report access                                                          │
+│  • No report access                                                         │
+│  On lower plans, "Limited - Vendors" users CAN pay bills and write checks.  │
+│  Use bank-level approval instead.                                           │
 │                                                                              │
-│  Project Manager: Custom - View + Time                                       │
+│  Project Manager: Reports only, or Custom - View + Time (Advanced)          │
 │  • View job reports                                                          │
 │  • Enter time                                                                │
 │  • View expenses by job                                                      │
@@ -741,12 +773,12 @@ Use this checklist when setting up QBO for a new construction company:
 - [ ] Default terms set (Net 30)
 - [ ] Custom transaction numbers ON
 - [ ] Service date field ON
-- [ ] Discount field ON
+- [ ] Discount field reviewed (not used for retainage)
 - [ ] Products and services created:
   - [ ] Progress Billing
   - [ ] Change Order
-  - [ ] Retainage Held
-  - [ ] Retainage Released
+  - [ ] Retainage Withheld (mapped to Retention Receivable)
+  - [ ] Retainage Released (mapped to Retention Receivable)
 
 ### Expense Settings
 

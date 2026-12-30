@@ -1,5 +1,7 @@
 # Electronic Document Workflows for Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 The construction industry has rapidly adopted electronic documents—digital signatures, e-lien waivers, electronic pay applications, and paperless approvals. This guide covers how to implement electronic workflows and integrate them with QuickBooks Online.
@@ -49,33 +51,34 @@ ELECTRONIC DOCUMENT BENEFITS
 ### Legal Framework
 
 **E-SIGN Act (2000):**
-- Electronic signatures are legally binding
-- Same legal effect as handwritten signatures
+- A signature or contract cannot be denied legal effect solely because it is electronic
+- Signers must intend to sign and agree to do business electronically
 - Applies to most contracts and documents
 
 **UETA (Uniform Electronic Transactions Act):**
-- Adopted by 47 states
+- Adopted by [49 states](https://dlapiper.com/en/insights/publications/2021/07/with-illinoiss-adoption-of-ueta-united-states-near-full-adoption) and DC; New York has its own law (ESRA)
 - Validates electronic records and signatures
 
 **Exceptions (May Still Require Wet Signature):**
 - Wills and testamentary trusts
 - Family law documents
 - Court orders
-- Notarized documents (varies by state)
+- Notarized documents, including many recorded lien claims (varies by state)
 - Some government forms
 
 ### Digital Signature Platforms
 
 **Common Platforms:**
 
-| Platform | Cost | Features |
-|----------|------|----------|
-| **DocuSign** | $10-40/user/mo | Industry leader, integrations |
-| **Adobe Sign** | $15-35/user/mo | PDF integration |
-| **PandaDoc** | $19-49/user/mo | Document creation + signatures |
-| **HelloSign** | $15-25/user/mo | Simple, Dropbox integration |
-| **SignNow** | $8-30/user/mo | Cost-effective |
-| **QBO Built-in** | Included | Basic signing for invoices |
+Prices are approximate, from secondary sources in December 2026, and depend on annual or monthly billing. Confirm on the vendor's site.
+
+| Platform | Approx. Cost | Features |
+|---|------|---|
+| **Docusign** | $10-45/user/mo | Widely used, many integrations |
+| **Adobe Acrobat Sign** | $15-30/user/mo | PDF integration |
+| **PandaDoc** | From $19/user/mo | Document creation + signatures |
+| **Dropbox Sign** (formerly HelloSign) | $15-25/user/mo | Simple, Dropbox integration |
+| **SignNow** | $8-30/user/mo | Lower cost |
 
 ### Implementing Digital Signatures
 
@@ -104,11 +107,10 @@ ELECTRONIC DOCUMENT BENEFITS
 
 | Platform | Description |
 |----------|-------------|
-| **Levelset** | Lien rights management + e-waivers |
-| **Textura** | Oracle-owned, large commercial |
+| **Levelset** | Lien rights management + e-waivers (part of Procore) |
+| **Oracle Textura** | Payment management, large commercial |
 | **GCPay** | Payment + compliance platform |
-| **Siteline** | Billing + lien waiver tracking |
-| **BuildingConnected** | Bid management + compliance |
+| **Siteline** | Subcontractor billing + lien waiver tracking |
 
 ### E-Lien Waiver Workflow
 
@@ -123,7 +125,7 @@ Step 1: Payment Approved
 Step 2: Subcontractor Signs
 ├── Sub receives email notification
 ├── Clicks link to secure portal
-├── Reviews payment amount
+├── Reviews waiver TYPE (conditional or unconditional), amount, and date
 ├── Digitally signs waiver
 └── Waiver automatically timestamped
 
@@ -132,6 +134,9 @@ Step 3: Verification
 ├── Waiver attached to payment
 ├── GC receives notification
 └── Payment released
+
+CAUTION: An unconditional waiver can give up lien rights even if the
+check never clears. Subs should sign conditional waivers until paid.
 
 Step 4: Record Keeping
 ├── Waiver stored in cloud
@@ -142,13 +147,15 @@ Step 4: Record Keeping
 
 ### State Requirements for E-Lien Waivers
 
-| State | E-Lien Waivers Accepted? | Notes |
-|-------|--------------------------|-------|
-| California | Yes | Statutory forms can be electronic |
-| Texas | Yes | E-signatures valid for waivers |
-| Florida | Yes | Must meet e-signature requirements |
-| New York | Yes | Electronic records accepted |
-| Illinois | Yes | Mechanics Lien Act allows |
+Federal E-SIGN law and state e-signature laws generally support electronic waivers. The waiver's **form and wording** matter more. Confirm each point with a construction attorney.
+
+| State | Watch For |
+|-------|-------|
+| California | Must substantially follow the statutory form (four versions) |
+| Texas | Must follow the statutory form; notarization [no longer required](https://www.levelset.com/lien-waivers/texas-lien-waiver-faqs) for original contracts signed on or after January 1, 2022 |
+| Florida | Statutory form exists; a different form generally cannot be demanded |
+| New York | E-signatures governed by ESRA, not UETA |
+| Illinois | UETA adopted in 2021 |
 
 **Best Practice:** Verify your state's requirements before implementing.
 
@@ -160,9 +167,9 @@ Step 4: Record Keeping
 
 **Options for Electronic Pay Apps:**
 
-1. **Textura (Oracle Aconex)**
-   - Industry standard for large commercial
-   - AIA G702/G703 integration
+1. **Oracle Textura**
+   - Common on large commercial projects
+   - AIA-style G702/G703 billing
    - Compliance management
 
 2. **GCPay**
@@ -240,12 +247,12 @@ Step 4: Payment Processing
 **Native Integrations:**
 
 | Platform | QBO Integration |
-|----------|-----------------|
-| Procore | Yes - direct sync |
+|---|---|
+| Procore | Yes - [Procore-built connector](https://support.procore.com/products/online/user-guide/company-level/erp-integrations/qbo/things-to-know-about-qbo); read its limits first |
 | Buildertrend | Yes - direct sync |
-| GCPay | Yes - export/import |
-| Textura | Limited - manual export |
-| DocuSign | Yes - for invoices |
+| GCPay | Confirm with vendor |
+| Textura | Confirm with vendor; plan for manual entry |
+| Docusign | Confirm with vendor |
 
 ### Integration Methods
 
@@ -255,7 +262,7 @@ Step 4: Payment Processing
 - Minimal manual entry
 
 **2. File Export/Import**
-- Export from platform (CSV, IIF)
+- Export from platform (CSV or Excel; QBO does not import Desktop IIF files)
 - Import to QBO
 - Requires periodic process
 
@@ -271,7 +278,7 @@ Step 4: Payment Processing
 1. Open any transaction (invoice, bill, etc.)
 2. Click **Attachments** at bottom
 3. **Upload file** or drag-and-drop
-4. Document attached and stored
+4. Document attached and stored (about 20 MB per file; PDF, images, Word, Excel, CSV, and similar types)
 
 **Best Practice:** Attach:
 - Signed change orders to CO invoices
@@ -391,11 +398,11 @@ RECOMMENDED FOLDER STRUCTURE
 
 | Platform | Best For | QBO Integration |
 |----------|----------|-----------------|
-| **Google Drive** | General use | Attachment linking |
-| **Dropbox** | File sharing | Attachment linking |
-| **Box** | Enterprise | Advanced security |
-| **OneDrive** | Microsoft users | Office integration |
-| **Procore** | Construction-specific | Project management + QBO |
+| **Google Drive** | General use | Save the link in the memo or attach a copy |
+| **Dropbox** | File sharing | Save the link in the memo or attach a copy |
+| **Box** | Enterprise | Save the link in the memo or attach a copy |
+| **OneDrive** | Microsoft users | Save the link in the memo or attach a copy |
+| **Procore** | Construction-specific | Accounting connector available |
 
 ---
 
@@ -434,8 +441,9 @@ RECOMMENDED FOLDER STRUCTURE
 
 **Record Retention:**
 - Keep electronic records as long as paper would be required
-- Typically 7 years for tax documents
-- Contract + 10 years for construction (varies)
+- Tax records: IRS periods are usually 3 years, 4 for employment tax, longer in some cases; many firms keep 7
+- Certified payroll: 3 years after all prime contract work ends
+- Contracts: often 10 years or more; match your state's statute of repose
 
 **E-Discovery:**
 - Electronic documents are discoverable in litigation
@@ -462,19 +470,22 @@ RECOMMENDED FOLDER STRUCTURE
 ### Construction-Specific Considerations
 
 **Credit Card Payments:**
-- High fees (2.5-3.5%) on large amounts
-- Consider fee threshold ($1,000?)
-- May pass fees to customer (check legality)
+- QuickBooks Payments: 2.99% invoiced or online, 3.5% keyed (December 2026)
+- $50,000 draw at 2.99% = $1,495 in fees
+- Consider a card limit (such as $1,000)
+- May pass fees to customer (check state law and card rules)
 
 **ACH Payments:**
-- Lower fees (~1% or flat fee)
-- Good for large payments
-- 3-5 day processing
+- QuickBooks Payments: 1%, with no cap for accounts opened on or after September 6, 2023
+- $50,000 draw at 1% = $500, so compare your bank's ACH or wire price
+- Allow several business days for funds to settle
 
 **Best Practice:**
 - Offer ACH for progress payments
 - Accept cards for smaller amounts
 - Clearly communicate payment options
+
+Fee source: [QuickBooks Payments fees](https://quickbooks.intuit.com/community/payments-3/what-fees-does-quickbooks-payments-charge-for-online-credit-card-and-ach-payments-in-quickbooks-online-18487). Older accounts may keep a capped ACH rate.
 
 ---
 
@@ -494,7 +505,7 @@ RECOMMENDED FOLDER STRUCTURE
 ### ROI Calculation
 
 ```
-DIGITAL WORKFLOW ROI EXAMPLE
+DIGITAL WORKFLOW ROI EXAMPLE (all inputs are assumptions)
 
 COSTS:
   E-signature platform (annual)          $1,200
@@ -525,7 +536,7 @@ ONGOING ANNUAL ROI:
 
 ## Key Takeaways
 
-1. **E-signatures are legal** - E-SIGN Act makes them binding
+1. **E-signatures are generally valid** - E-SIGN and state law support them; check exceptions
 2. **Start with high-volume docs** - Lien waivers, pay apps
 3. **Choose integrated platforms** - Reduce manual data entry
 4. **Train your team** - Adoption requires education
@@ -543,4 +554,4 @@ ONGOING ANNUAL ROI:
 
 ---
 
-*[← Previous: Material Management](./07-material-management.md) | [Back to Workflows Index](./README.md)*
+*[← Previous: Material Management](./07-material-management.md) | [Back to Main Guide](../../README.md)*

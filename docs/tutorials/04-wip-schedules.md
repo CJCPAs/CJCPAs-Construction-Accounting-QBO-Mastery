@@ -1,10 +1,16 @@
 # WIP Schedules & Percentage-of-Completion Accounting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Work-in-Progress (WIP) schedules are the heartbeat of construction financial management. They tell you how much revenue you've actually earned (regardless of billing), whether you're over or under-billed, and provide the data your bonding company needs.
 
-This chapter provides a complete tutorial on WIP accounting, percentage-of-completion logic, and over/under billing mechanics.
+This chapter covers WIP accounting, percentage-of-completion logic, and over/under billing mechanics.
+
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
+
+> **Plan note (December 2026):** QBO **Advanced** now includes a WIP over/under-billing report ([Intuit, August 2026](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/)). Simple Start, Essentials and Plus do not. Even with the report, you still supply the cost-to-complete estimate and should check that the journal entry was made.
 
 ---
 
@@ -25,7 +31,7 @@ WIP schedules provide the true answer.
 
 ### The GAAP Foundation
 
-> **ASC 606 / ASC 340-10**: Revenue from long-term contracts should be recognized over time when the entity's performance creates or enhances an asset that the customer controls, or when the entity's performance creates an asset with no alternative use and the entity has an enforceable right to payment.
+> **ASC 606-10-25-27 (paraphrased)**: Revenue is recognized over time if the customer receives the benefit as the work is done, or the work creates or enhances an asset the customer controls, or the work creates an asset with no alternative use to the contractor who also has an enforceable right to payment for work done to date. Meeting any one of the three is enough.
 
 **Translation for Contractors**: If you're building something for a customer and they're obligated to pay you as you go, you recognize revenue as you perform the work—not when you bill and not when you receive cash.
 
@@ -62,6 +68,10 @@ WIP schedules provide the true answer.
 - Some projects have measurable units (miles, linear feet, apartments)
 - Can be more accurate for repetitive work
 - May differ from cost % (if some units cost more than others)
+
+> **Pick one measure per performance obligation** and apply it consistently. ASC 606 asks for the measure that best shows progress; it is not a free choice each month.
+
+> **Uninstalled materials caution:** large third-party materials delivered but not yet installed can overstate cost-to-cost progress. When the ASC 606-10-55-21(b) conditions are met, take that cost out of the % complete calculation and recognize revenue on it equal to cost only. If the customer does not yet control the material, it is your inventory, not job cost.
 
 ### Calculating Earned Revenue
 
@@ -130,7 +140,7 @@ Under-Billing:         $50,000 ← You've earned $50K more than you've billed
 
 **WHY This Matters:**
 
-1. **It's an Asset**: The customer owes you $50,000 (even if not invoiced yet)
+1. **It's an Asset**: You have earned $50,000 not yet billed. It is worth that only if it can be billed and collected; an "underbilling" can also be a cost overrun or an unapproved change order in disguise
 2. **Balance Sheet Impact**: Shows as "Costs in Excess of Billings" (asset)
 3. **Cash Flow Negative**: You're financing the customer's project
 4. **Collection Risk**: If you don't bill it, you may never collect it
@@ -145,7 +155,8 @@ Under-Billing:         $50,000 ← You've earned $50K more than you've billed
     ASSET (Good for net worth)  │                              │  LIABILITY
     BAD for cash flow           │   PERFECTLY BILLED           │  GOOD for cash flow
     Financing customer's job    │   (Rare!)                    │  Customer financing you
-    Risk: May not collect       │                              │  Risk: May have to give back
+    Risk: May not collect       │                              │  Risk: Cash spent before the
+    or may be hidden cost fade  │                              │  work it paid for is done
                                 │                              │
 ```
 
@@ -173,6 +184,8 @@ CURRENT LIABILITIES
 - Each project's status must be analyzed separately
 - Some jobs over-billed, some under-billed—both show on B/S
 
+**ASC 606 labels and retainage:** Under-billings are part of **contract assets** and over-billings are **contract liabilities**; the traditional captions above are still allowed. Within *one* contract, everything nets to a single contract asset or liability, and that includes retainage that is still conditional on completion or acceptance. Retainage is a receivable only when nothing but the passage of time remains. See the [FASB staff paper on retainage (April 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf).
+
 ---
 
 ## Building a WIP Schedule: Step-by-Step
@@ -184,14 +197,16 @@ Every WIP schedule contains these columns:
 | Column | Source | Purpose |
 |--------|--------|---------|
 | **Contract Price** | Original contract + approved COs | Total revenue potential |
-| **Est. Cost to Complete** | Budget - Costs to Date | Remaining cost forecast |
+| **Est. Cost to Complete** | Fresh PM estimate of remaining work, **not** budget minus costs to date | Remaining cost forecast |
 | **Total Est. Cost** | Costs to Date + Est. to Complete | Full project cost forecast |
 | **Est. Gross Profit** | Contract - Total Est. Cost | Expected total profit |
 | **Costs to Date** | QBO job cost reports | Actual costs incurred |
 | **% Complete** | Costs to Date ÷ Total Est. Cost | Progress measure |
 | **Earned Revenue** | Contract × % Complete | GAAP revenue |
-| **Billings to Date** | QBO customer balance | Amounts invoiced |
+| **Billings to Date** | Sum of invoices **before** retention is deducted (not the open customer balance) | Amounts invoiced |
 | **Over/(Under) Billing** | Billings - Earned Revenue | Billing position |
+
+> **Why "budget minus costs to date" is dangerous:** it forces total estimated cost to equal the original budget every month, so an overrun never shows until the money is gone.
 
 ### Step 1: Gather Data from QBO
 
@@ -203,15 +218,18 @@ Every WIP schedule contains these columns:
 4. Export to Excel
 
 **Data You Need:**
-- Total Income (Billings to Date)
-- Total Cost of Goods Sold (Costs to Date)
+- Billings to Date: total of the project's invoices, before retention
+- Total Cost of Goods Sold (Costs to Date), on the **accrual** basis
+
+⚠️ Do not use Total Income as "billings" once you post WIP journal entries to Contract Revenue. Income then equals *earned* revenue, and the over/under billing would always come out near zero. Post WIP entries to a separate sub-account (for example, 40900 WIP Revenue Adjustment), or run an invoice-only report.
 
 **HOW to Get Contract Values:**
 
-Since QBO doesn't have native contract tracking:
+Since QBO below Advanced doesn't have native contract tracking:
 - Option A: Maintain contract register in Excel
 - Option B: Create custom field in QBO for contract value
 - Option C: Use Estimates as contracts (partial solution)
+- Option D: On Advanced, use the project's budget and change order tools
 
 ### Step 2: Build the WIP Schedule in Excel
 
@@ -258,15 +276,37 @@ Summary:
 
 # Gross Profit Earned
 =Earned_Revenue - Costs_to_Date
+
+# Provision for loss (only when Total_Est_Cost > Contract_Price)
+=(Total_Est_Cost - Contract_Price) * (1 - Percent_Complete)
 ```
+
+### When a Job Is Going to Lose Money
+
+If total estimated cost exceeds the contract price, GAAP requires the **entire** expected loss to be recognized as soon as it is evident (ASC 605-35-25-45 to -47), not spread over the remaining work.
+
+```
+Contract price $500,000, total estimated cost $540,000, costs to date $324,000
+
+% complete          = $324,000 ÷ $540,000            = 60%
+Earned revenue      = $500,000 × 60%                 = $300,000
+Loss already in P&L = $324,000 - $300,000            = $24,000
+Total expected loss = $540,000 - $500,000            = $40,000
+Provision needed    = $40,000 × (1 - 60%)            = $16,000
+
+Dr  55950 Contract Loss Provision (COGS)     $16,000
+  Cr  24600 Provision for Losses on Contracts          $16,000
+```
+
+Accrue only the $16,000 that has not already run through the income statement. Accruing the full $40,000 on top of the $24,000 would count it twice. Re-measure the provision every month and reduce it as the job finishes.
 
 ### Step 4: Reconcile to QBO
 
 **CRITICAL**: Your WIP schedule must reconcile to QBO
 
 **Reconciliation Checklist:**
-- [ ] Total Costs to Date = Total COGS per QBO for active projects
-- [ ] Total Billings to Date = Total AR + Collections for active projects
+- [ ] Total Costs to Date = Total COGS per QBO for active projects, from job start (leave out 55950 Contract Loss Provision)
+- [ ] Total Billings to Date = Total AR + Retention Receivable + Collections for active projects
 - [ ] Any differences are explained and documented
 
 ---
@@ -282,15 +322,20 @@ Go to **Settings ⚙️** → **Chart of Accounts** → **New**
 | Account # | Name | Type | Detail Type | Description |
 |-----------|------|------|-------------|-------------|
 | 12500 | Costs in Excess of Billings | Other Current Assets | Other Current Assets | Under-billing on contracts |
-| 12510 | ↳ CIE - Project A | Other Current Assets | Other Current Assets | Under-billing detail |
 | 24500 | Billings in Excess of Costs | Other Current Liabilities | Other Current Liabilities | Over-billing on contracts |
-| 24510 | ↳ BIE - Project B | Other Current Liabilities | Other Current Liabilities | Over-billing detail |
+| 24600 | Provision for Losses on Contracts | Other Current Liabilities | Other Current Liabilities | Remaining expected loss on losing jobs |
+| 40900 | WIP Revenue Adjustment | Income | Service/Fee Income | WIP entries only, so invoice revenue stays separate |
+| 55950 | Contract Loss Provision | Cost of Goods Sold | Other Costs of Services - COS | Cost side of the loss provision |
+
+Tag each journal line with the **project** instead of making a sub-account for each job; Plus is limited to 250 accounts.
 
 ### Monthly WIP Adjustment Journal Entry
 
-At month-end, after completing your WIP schedule, you'll make an adjusting entry:
+At month-end, after completing your WIP schedule, you'll make an adjusting entry. Adjust the asset and the liability **separately**, each to its gross balance on the schedule. For the three-job schedule above, the ending balances are $57,500 in Costs in Excess and $30,000 in Billings in Excess, not one net $27,500.
 
-**Scenario: Your WIP shows net under-billing increased from $20,000 to $27,500**
+The simplest reliable method: book the full gross balances at month-end dated the last day, then reverse that entry on the first day of the next month. The two scenarios below show the alternative, booking only the change.
+
+**Scenario: Your WIP shows under-billing (the asset) increased from $20,000 to $27,500**
 
 ```
 Date: [Month End]
@@ -304,7 +349,7 @@ Costs in Excess of Billings      $7,500
 To recognize revenue earned in excess of billings
 ```
 
-**Scenario: Your WIP shows net over-billing increased from $10,000 to $30,000**
+**Scenario: Your WIP shows over-billing (the liability) increased from $10,000 to $30,000**
 
 ```
 Date: [Month End]
@@ -324,24 +369,25 @@ To defer revenue billed but not yet earned
 
 ### Revenue Recognition Principles
 
-> **ASC 606-10-25-27**: An entity shall recognize revenue when (or as) the entity satisfies a performance obligation by transferring a promised good or service (an asset) to a customer.
+> **ASC 606-10-25-23 (paraphrased)**: Revenue is recognized when, or as, a performance obligation is satisfied, which happens when the customer obtains control of the promised good or service.
 
 **For Construction:**
 - The "asset" is the building/structure being constructed
 - "Transfer" occurs as work is performed (on customer's property)
-- Revenue is recognized "over time" not "at a point in time"
+- Revenue is therefore usually recognized "over time" not "at a point in time." Work on property the customer does not control (for example, a spec home) usually fails the over-time tests
 
 ### Why Percentage-of-Completion, Not Completed Contract?
 
 **Completed Contract Method:**
 - Recognize ALL revenue and costs when project is 100% complete
 - Results in extreme swings in reported income
-- Not allowed under GAAP for most construction contracts
+- Not a method under ASC 606. A contract that fails the over-time tests is recognized at a point in time, which can look similar
+- May still be available on the **tax** return for contractors that qualify (see below)
 
 **Percentage-of-Completion Method:**
 - Recognize revenue proportionally as work is performed
-- Provides smooth, accurate income recognition
-- Required by GAAP for qualifying contracts
+- Reports income as it is earned, as long as the estimates are good
+- Required by GAAP when any of the over-time tests is met (ASC 606 calls it measuring progress)
 
 **Visual Comparison:**
 
@@ -504,7 +550,7 @@ Your WIP is only as good as your cost-to-complete estimate. If PMs don't update 
 
 **Problem**: Contract price not updated for approved COs
 **Impact**: Earned revenue understated
-**Solution**: Add approved COs to contract price immediately
+**Solution**: Add approved COs to contract price, and their cost to total estimated cost, immediately. For unapproved or unpriced changes, see [Change Orders](./08-change-orders.md)
 
 ### Mistake 3: Including Completed Jobs
 
@@ -535,14 +581,22 @@ Your WIP represents **GAAP (book) accounting**. Tax treatment may differ:
 | Method | GAAP | Tax (Small Contractor) | Tax (Large Contractor) |
 |--------|------|------------------------|------------------------|
 | Revenue Recognition | % Completion | Completed Contract OK | % Completion Required |
-| Threshold | All contracts | Revenue < $26M | Revenue > $26M |
-| Over-billing | Deferred (liability) | May be income | Deferred |
-| Under-billing | Accrued (asset) | May not be income | Accrued |
+| Who qualifies (tax years beginning in 2026) | All contracts | Average receipts of $32M or less **and** contract expected to finish within 2 years | Average receipts above $32M, unless a home or residential construction exception applies |
+| Over-billing | Deferred (liability) | Depends on method | Deferred |
+| Under-billing | Accrued (asset) | Depends on method | Accrued |
+
+The receipts test averages the **three tax years before** the current year, with related entities combined. The limit is $31M for 2025, **$32M for 2026** ([Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf)) and $33M for 2027 ([Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf)). Home construction contracts, and residential construction contracts entered into in tax years beginning after July 4, 2025, are not required to use percentage of completion at any size; for those residential contracts the small-contractor window is 3 years rather than 2 ([IRC §460](https://www.law.cornell.edu/uscode/text/26/460), [Rev. Proc. 2026-32](https://www.irs.gov/pub/irs-drop/rp-26-32.pdf)). Changing methods needs IRS consent, so talk to your CPA first.
 
 **WHY This Matters:**
 - You may have two sets of revenue numbers (book vs. tax)
 - Your CPA handles the tax reconciliation
 - Your WIP schedule is still needed for GAAP statements
+
+---
+
+## See It on One Job
+
+The [worked example](./12-worked-example.md) follows a single job through three month-ends: every invoice, bill, WIP entry and balance, tied out. The [WIP calculator](../../templates/wip-schedule-calculator.csv) has these formulas already built.
 
 ---
 

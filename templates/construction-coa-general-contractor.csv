@@ -5,8 +5,8 @@ Savings - Reserve,Bank,Savings,10200,Cash reserve account
 Money Market,Bank,Money Market,10300,Money market account
 Petty Cash,Bank,Cash on hand,10500,Petty cash fund
 Accounts Receivable,Accounts Receivable,Accounts Receivable,11000,Trade receivables
-Retention Receivable,Other Current Assets,Other Current Assets,11200,Retention held by customers
-Allowance for Doubtful Accounts,Other Current Assets,Allowance for Bad Debts,11500,Reserve for uncollectible AR
+Retention Receivable,Other Current Assets,Retainage,11200,Retention held by customers
+Allowance for Credit Losses,Other Current Assets,Allowance for Bad Debts,11500,Contra asset for expected credit losses on receivables and contract assets
 Inventory - Materials,Other Current Assets,Inventory,12000,Materials inventory
 Costs in Excess of Billings,Other Current Assets,Other Current Assets,12500,Under-billing - WIP asset
 Employee Advances,Other Current Assets,Employee Cash Advances,12600,Advances to employees
@@ -40,9 +40,11 @@ State Withholding Payable,Other Current Liabilities,Other Current Liabilities,23
 FICA Payable,Other Current Liabilities,Other Current Liabilities,23300,Social security and medicare payable
 401k Payable,Other Current Liabilities,Other Current Liabilities,23400,401k contributions payable
 Sales Tax Payable,Other Current Liabilities,Sales Tax Payable,24000,Sales tax collected
+Use Tax Payable,Other Current Liabilities,Other Current Liabilities,24100,Use tax owed on untaxed purchases
 Billings in Excess of Costs,Other Current Liabilities,Other Current Liabilities,24500,Over-billing - WIP liability
+Provision for Losses on Contracts,Other Current Liabilities,Other Current Liabilities,24600,Remaining expected loss on losing jobs
 Current Portion - Long Term Debt,Other Current Liabilities,Current Portion of Long-term Debt,25000,Current portion of long-term debt
-Note Payable - Line of Credit,Long Term Liabilities,Notes Payable,27100,Bank line of credit
+Note Payable - Line of Credit,Other Current Liabilities,Line of Credit,27100,Bank line of credit (current unless the agreement matures more than one year out)
 Note Payable - Term Loan,Long Term Liabilities,Notes Payable,27200,Bank term loan
 Note Payable - Vehicle Loans,Long Term Liabilities,Notes Payable,27300,Vehicle loan balances
 Note Payable - Equipment Loans,Long Term Liabilities,Notes Payable,27400,Equipment loan balances
@@ -57,19 +59,20 @@ Subcontractor Revenue,Income,Service/Fee Income,40300,Contract revenue - subcont
 Equipment Revenue,Income,Service/Fee Income,40400,Contract revenue - equipment component
 Other Contract Revenue,Income,Service/Fee Income,40500,Contract revenue - other
 Change Order Revenue,Income,Service/Fee Income,40600,Approved change order revenue
+WIP Revenue Adjustment,Income,Service/Fee Income,40900,Month-end WIP entries only
 Service Revenue,Income,Service/Fee Income,41000,Non-contract service revenue
 T&M Revenue,Income,Service/Fee Income,42000,Time and materials revenue
 Equipment Rental Income,Other Income,Other Miscellaneous Income,45100,Income from equipment rental
 Scrap Sales,Other Income,Other Miscellaneous Income,45200,Scrap and salvage sales
 Rebates and Discounts,Other Income,Other Miscellaneous Income,45300,Vendor rebates and discounts
 Miscellaneous Income,Other Income,Other Miscellaneous Income,45400,Other miscellaneous income
-Direct Labor - Regular,Cost of Goods Sold,Supplies & Materials - COGS,50110,Direct labor - regular hours
-Direct Labor - Overtime,Cost of Goods Sold,Supplies & Materials - COGS,50120,Direct labor - overtime hours
-Direct Labor - Premium,Cost of Goods Sold,Supplies & Materials - COGS,50130,Direct labor - premium/holiday pay
-Payroll Taxes - Direct,Cost of Goods Sold,Supplies & Materials - COGS,50200,Employer payroll taxes - direct labor
-Workers Comp - Direct,Cost of Goods Sold,Supplies & Materials - COGS,50300,Workers compensation - direct labor
-Benefits - Direct,Cost of Goods Sold,Supplies & Materials - COGS,50400,Employee benefits - direct labor
-Union Dues and Fringes,Cost of Goods Sold,Supplies & Materials - COGS,50500,Union dues and fringe payments
+Direct Labor - Regular,Cost of Goods Sold,Cost of labor - COS,50110,Direct labor - regular hours
+Direct Labor - Overtime,Cost of Goods Sold,Cost of labor - COS,50120,Direct labor - overtime hours
+Direct Labor - Premium,Cost of Goods Sold,Cost of labor - COS,50130,Direct labor - premium/holiday pay
+Payroll Taxes - Direct,Cost of Goods Sold,Cost of labor - COS,50200,Employer payroll taxes - direct labor
+Workers Comp - Direct,Cost of Goods Sold,Cost of labor - COS,50300,Workers compensation - direct labor
+Benefits - Direct,Cost of Goods Sold,Cost of labor - COS,50400,Employee benefits - direct labor
+Union Dues and Fringes,Cost of Goods Sold,Cost of labor - COS,50500,Employer union fringe contributions (dues withheld from workers are a liability not a cost)
 Materials - Lumber and Framing,Cost of Goods Sold,Supplies & Materials - COGS,51100,Lumber and framing materials
 Materials - Concrete and Masonry,Cost of Goods Sold,Supplies & Materials - COGS,51200,Concrete and masonry materials
 Materials - Electrical,Cost of Goods Sold,Supplies & Materials - COGS,51300,Electrical materials
@@ -79,32 +82,33 @@ Materials - Roofing,Cost of Goods Sold,Supplies & Materials - COGS,51600,Roofing
 Materials - Finishes and Trim,Cost of Goods Sold,Supplies & Materials - COGS,51700,Finish and trim materials
 Materials - Hardware and Fasteners,Cost of Goods Sold,Supplies & Materials - COGS,51800,Hardware and fasteners
 Materials - Other,Cost of Goods Sold,Supplies & Materials - COGS,51900,Other materials
-Sub - Excavation and Sitework,Cost of Goods Sold,Supplies & Materials - COGS,52100,Subcontractor - excavation/sitework
-Sub - Concrete,Cost of Goods Sold,Supplies & Materials - COGS,52200,Subcontractor - concrete
-Sub - Steel and Structural,Cost of Goods Sold,Supplies & Materials - COGS,52300,Subcontractor - steel/structural
-Sub - Framing,Cost of Goods Sold,Supplies & Materials - COGS,52400,Subcontractor - framing
-Sub - Roofing,Cost of Goods Sold,Supplies & Materials - COGS,52500,Subcontractor - roofing
-Sub - Electrical,Cost of Goods Sold,Supplies & Materials - COGS,52600,Subcontractor - electrical
-Sub - Plumbing,Cost of Goods Sold,Supplies & Materials - COGS,52700,Subcontractor - plumbing
-Sub - HVAC,Cost of Goods Sold,Supplies & Materials - COGS,52800,Subcontractor - HVAC
-Sub - Drywall,Cost of Goods Sold,Supplies & Materials - COGS,52900,Subcontractor - drywall
-Sub - Painting,Cost of Goods Sold,Supplies & Materials - COGS,53000,Subcontractor - painting
-Sub - Flooring,Cost of Goods Sold,Supplies & Materials - COGS,53100,Subcontractor - flooring
-Sub - Landscaping,Cost of Goods Sold,Supplies & Materials - COGS,53200,Subcontractor - landscaping
-Sub - Other Trades,Cost of Goods Sold,Supplies & Materials - COGS,53300,Subcontractor - other trades
-Equipment - Owned Charges,Cost of Goods Sold,Supplies & Materials - COGS,54100,Internal equipment charges to jobs
-Equipment - Rental,Cost of Goods Sold,Supplies & Materials - COGS,54200,Rented equipment costs
-Equipment - Fuel (Job),Cost of Goods Sold,Supplies & Materials - COGS,54300,Job site fuel costs
+Sub - Excavation and Sitework,Cost of Goods Sold,Other Costs of Services - COS,52100,Subcontractor - excavation/sitework
+Sub - Concrete,Cost of Goods Sold,Other Costs of Services - COS,52200,Subcontractor - concrete
+Sub - Steel and Structural,Cost of Goods Sold,Other Costs of Services - COS,52300,Subcontractor - steel/structural
+Sub - Framing,Cost of Goods Sold,Other Costs of Services - COS,52400,Subcontractor - framing
+Sub - Roofing,Cost of Goods Sold,Other Costs of Services - COS,52500,Subcontractor - roofing
+Sub - Electrical,Cost of Goods Sold,Other Costs of Services - COS,52600,Subcontractor - electrical
+Sub - Plumbing,Cost of Goods Sold,Other Costs of Services - COS,52700,Subcontractor - plumbing
+Sub - HVAC,Cost of Goods Sold,Other Costs of Services - COS,52800,Subcontractor - HVAC
+Sub - Drywall,Cost of Goods Sold,Other Costs of Services - COS,52900,Subcontractor - drywall
+Sub - Painting,Cost of Goods Sold,Other Costs of Services - COS,53000,Subcontractor - painting
+Sub - Flooring,Cost of Goods Sold,Other Costs of Services - COS,53100,Subcontractor - flooring
+Sub - Landscaping,Cost of Goods Sold,Other Costs of Services - COS,53200,Subcontractor - landscaping
+Sub - Other Trades,Cost of Goods Sold,Other Costs of Services - COS,53300,Subcontractor - other trades
+Equipment - Owned Charges,Cost of Goods Sold,Equipment Rental - COS,54100,Internal equipment charges to jobs (offset credit goes to 62900 with no job)
+Equipment - Rental,Cost of Goods Sold,Equipment Rental - COS,54200,Rented equipment costs
+Equipment - Fuel (Job),Cost of Goods Sold,Other Costs of Services - COS,54300,Job site fuel costs
 Small Tools - Job,Cost of Goods Sold,Supplies & Materials - COGS,54400,Small tools charged to jobs
-Permits and Fees,Cost of Goods Sold,Supplies & Materials - COGS,55100,Building permits and fees
-Testing and Inspection,Cost of Goods Sold,Supplies & Materials - COGS,55200,Testing and inspection costs
-Job Site Utilities,Cost of Goods Sold,Supplies & Materials - COGS,55300,Temporary utilities at job site
-Job Site Security,Cost of Goods Sold,Supplies & Materials - COGS,55400,Security costs at job site
-Bonds - Job Specific,Cost of Goods Sold,Supplies & Materials - COGS,55500,Job-specific bond premiums
-Insurance - Job Specific,Cost of Goods Sold,Supplies & Materials - COGS,55600,Job-specific insurance
-Temporary Facilities,Cost of Goods Sold,Supplies & Materials - COGS,55700,Temporary job site facilities
+Permits and Fees,Cost of Goods Sold,Other Costs of Services - COS,55100,Building permits and fees
+Testing and Inspection,Cost of Goods Sold,Other Costs of Services - COS,55200,Testing and inspection costs
+Job Site Utilities,Cost of Goods Sold,Other Costs of Services - COS,55300,Temporary utilities at job site
+Job Site Security,Cost of Goods Sold,Other Costs of Services - COS,55400,Security costs at job site
+Bonds - Job Specific,Cost of Goods Sold,Other Costs of Services - COS,55500,Job-specific bond premiums
+Insurance - Job Specific,Cost of Goods Sold,Other Costs of Services - COS,55600,Job-specific insurance
+Temporary Facilities,Cost of Goods Sold,Other Costs of Services - COS,55700,Temporary job site facilities
 Safety Equipment,Cost of Goods Sold,Supplies & Materials - COGS,55800,Safety equipment and supplies
-Miscellaneous Direct Costs,Cost of Goods Sold,Supplies & Materials - COGS,55900,Other direct job costs
+Miscellaneous Direct Costs,Cost of Goods Sold,Other Costs of Services - COS,55900,Other direct job costs
+Contract Loss Provision,Cost of Goods Sold,Other Costs of Services - COS,55950,Cost side of the contract loss provision
 Salaries - Officers,Expenses,Payroll Expenses,60100,Officer salaries
 Salaries - Office Staff,Expenses,Payroll Expenses,60200,Office staff salaries
 Salaries - Estimating,Expenses,Payroll Expenses,60300,Estimating department salaries
@@ -124,6 +128,9 @@ Vehicle Repairs and Maintenance,Expenses,Auto,62300,Vehicle repairs and maintena
 Equipment Maintenance - Shop,Expenses,Repair & Maintenance,62400,Shop equipment maintenance
 Depreciation - Vehicles,Expenses,Depreciation,62500,Vehicle depreciation expense
 Depreciation - Equipment,Expenses,Depreciation,62600,Equipment depreciation expense
+Equipment Insurance,Expenses,Insurance,62700,Insurance on owned equipment
+Small Tools and Supplies - Shop,Expenses,Supplies & Materials,62800,Small tools not charged to a job
+Equipment Costs Applied to Jobs,Expenses,Equipment Rental,62900,Contra-expense: credit when charging 54100 to a job
 Office Supplies,Expenses,Office/General Administrative Expenses,63100,Office supplies
 Postage and Shipping,Expenses,Office/General Administrative Expenses,63200,Postage and shipping costs
 Telephone and Internet,Expenses,Office/General Administrative Expenses,63300,Phone and internet service
@@ -146,9 +153,10 @@ Advertising,Expenses,Advertising/Promotional,66100,Advertising expense
 Website,Expenses,Advertising/Promotional,66200,Website costs
 Signage,Expenses,Advertising/Promotional,66300,Signage and graphics
 Trade Shows,Expenses,Advertising/Promotional,66400,Trade show costs
-Entertainment - Business Development,Expenses,Entertainment,66500,Business development entertainment
+Entertainment - Business Development,Expenses,Entertainment,66500,Entertainment (generally not deductible for federal tax; keep business meals separate)
+Business Meals,Expenses,Meals and Entertainment,66550,Business meals (keep separate from entertainment)
 Sponsorships and Donations,Expenses,Charitable Contributions,66600,Sponsorships and charitable donations
-Bad Debt Expense,Expenses,Bad Debts,67100,Bad debt expense
+Credit Loss Expense,Expenses,Bad Debts,67100,Expected credit losses and bad debts
 Penalties and Fines,Expenses,Penalties & Settlements,67200,Penalties and fines
 Miscellaneous Expense,Expenses,Other Miscellaneous Expense,67500,Other miscellaneous expenses
 Interest Income,Other Income,Interest Earned,70000,Interest earned

@@ -1,10 +1,16 @@
 # Job Costing Setup in QuickBooks Online
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Job costing is the foundation of construction accounting. It answers the most critical question: **"Am I making or losing money on this job?"**
 
 This chapter provides a hyper-detailed tutorial on setting up comprehensive job costing in QBO, with every HOW linked to the WHY behind it.
+
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
+
+> **Plan needed:** Projects and budgets require QBO **Plus or Advanced**. Plus caps classes and locations at 40 combined, so use **Projects** for jobs and keep classes for divisions or types of work ([Intuit usage limits](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US)).
 
 ---
 
@@ -61,7 +67,7 @@ Every construction project has five core cost categories. Your job costing syste
 - Benefits (health, retirement contributions)
 
 **WHY Track Separately:**
-Labor is typically 30-50% of project costs. Tracking it separately reveals:
+Labor share varies widely by trade and by how much work you self-perform. Tracking it separately reveals:
 - Which jobs have labor overruns
 - Which crews are most efficient
 - Whether estimates are accurate
@@ -89,7 +95,7 @@ Material costs can fluctuate dramatically. Tracking reveals:
 - Any work you don't self-perform
 
 **WHY Track Separately:**
-Subs are often 40-60% of commercial project costs. Tracking reveals:
+For many general contractors, subs are the largest cost category. Tracking reveals:
 - Sub performance and reliability
 - Budget variance by trade
 - Scope creep indicators
@@ -128,48 +134,51 @@ These costs are easy to forget in estimates. Tracking reveals true job costs.
 
 **WHY**: Your Chart of Accounts (COA) must have separate accounts for each cost category to enable meaningful job cost reports.
 
+> **Numbering:** these are the numbers in [Chart of Accounts Template 1](../templates/09-chart-of-accounts.md) and the CSV file, shortened to the accounts most contractors use first. The whole guide uses the same scheme.
+
 **HOW to Create Job Cost Accounts:**
 
-1. Go to **Settings ⚙️** → **Chart of Accounts**
+1. Go to **All apps** → **Accounting** → **Chart of Accounts** (or **Settings ⚙️** → **Chart of Accounts**)
 2. Click **New** to create each account below
 
 **Recommended Cost of Goods Sold Accounts:**
 
 | Account # | Name | Type | Detail Type |
 |-----------|------|------|-------------|
-| 50000 | Direct Costs | COGS | Cost of Labor-COS |
-| 50100 | ↳ Labor - Direct | COGS | Cost of Labor-COS |
+| 50000 | DIRECT LABOR | COGS | Cost of Labor-COS |
+| 50100 | ↳ Labor - Wages | COGS | Cost of Labor-COS |
 | 50110 | ↳ ↳ Labor - Regular | COGS | Cost of Labor-COS |
 | 50120 | ↳ ↳ Labor - Overtime | COGS | Cost of Labor-COS |
-| 50130 | ↳ ↳ Payroll Taxes | COGS | Cost of Labor-COS |
-| 50140 | ↳ ↳ Workers Comp | COGS | Cost of Labor-COS |
-| 50200 | ↳ Materials | COGS | Supplies & Materials-COGS |
-| 50210 | ↳ ↳ Lumber & Framing | COGS | Supplies & Materials-COGS |
-| 50220 | ↳ ↳ Electrical Materials | COGS | Supplies & Materials-COGS |
-| 50230 | ↳ ↳ Plumbing Materials | COGS | Supplies & Materials-COGS |
-| 50240 | ↳ ↳ Concrete & Masonry | COGS | Supplies & Materials-COGS |
-| 50250 | ↳ ↳ Finishes | COGS | Supplies & Materials-COGS |
-| 50260 | ↳ ↳ Other Materials | COGS | Supplies & Materials-COGS |
-| 50300 | ↳ Subcontractors | COGS | Subcontractors-COGS |
-| 50310 | ↳ ↳ Sub - Electrical | COGS | Subcontractors-COGS |
-| 50320 | ↳ ↳ Sub - Plumbing | COGS | Subcontractors-COGS |
-| 50330 | ↳ ↳ Sub - HVAC | COGS | Subcontractors-COGS |
-| 50340 | ↳ ↳ Sub - Drywall | COGS | Subcontractors-COGS |
-| 50350 | ↳ ↳ Sub - Concrete | COGS | Subcontractors-COGS |
-| 50360 | ↳ ↳ Sub - Other | COGS | Subcontractors-COGS |
-| 50400 | ↳ Equipment Costs | COGS | Equipment Rental-COS |
-| 50410 | ↳ ↳ Equipment Rental | COGS | Equipment Rental-COS |
-| 50420 | ↳ ↳ Equipment - Owned | COGS | Equipment Rental-COS |
-| 50430 | ↳ ↳ Fuel - Job | COGS | Equipment Rental-COS |
-| 50440 | ↳ ↳ Small Tools | COGS | Supplies & Materials-COGS |
-| 50500 | ↳ Other Direct Costs | COGS | Other Costs of Services-COS |
-| 50510 | ↳ ↳ Permits & Fees | COGS | Other Costs of Services-COS |
-| 50520 | ↳ ↳ Job Site Utilities | COGS | Other Costs of Services-COS |
-| 50530 | ↳ ↳ Testing & Inspections | COGS | Other Costs of Services-COS |
-| 50540 | ↳ ↳ Job Insurance | COGS | Other Costs of Services-COS |
+| 50200 | ↳ Payroll Taxes - Direct | COGS | Cost of Labor-COS |
+| 50300 | ↳ Workers Comp - Direct | COGS | Cost of Labor-COS |
+| 50400 | ↳ Benefits - Direct | COGS | Cost of Labor-COS |
+| 51000 | DIRECT MATERIALS | COGS | Supplies & Materials-COGS |
+| 51100 | ↳ Lumber & Framing | COGS | Supplies & Materials-COGS |
+| 51200 | ↳ Concrete & Masonry | COGS | Supplies & Materials-COGS |
+| 51300 | ↳ Electrical Materials | COGS | Supplies & Materials-COGS |
+| 51400 | ↳ Plumbing Materials | COGS | Supplies & Materials-COGS |
+| 51700 | ↳ Finishes & Trim | COGS | Supplies & Materials-COGS |
+| 51900 | ↳ Other Materials | COGS | Supplies & Materials-COGS |
+| 52000 | SUBCONTRACTORS | COGS | Other Costs of Services-COS |
+| 52200 | ↳ Sub - Concrete | COGS | Other Costs of Services-COS |
+| 52600 | ↳ Sub - Electrical | COGS | Other Costs of Services-COS |
+| 52700 | ↳ Sub - Plumbing | COGS | Other Costs of Services-COS |
+| 52800 | ↳ Sub - HVAC | COGS | Other Costs of Services-COS |
+| 52900 | ↳ Sub - Drywall | COGS | Other Costs of Services-COS |
+| 53300 | ↳ Sub - Other Trades | COGS | Other Costs of Services-COS |
+| 54000 | EQUIPMENT - DIRECT | COGS | Equipment Rental-COS |
+| 54100 | ↳ Equipment - Owned Charges | COGS | Equipment Rental-COS |
+| 54200 | ↳ Equipment - Rental | COGS | Equipment Rental-COS |
+| 54300 | ↳ Equipment - Fuel (Job) | COGS | Equipment Rental-COS |
+| 54400 | ↳ Small Tools - Job | COGS | Supplies & Materials-COGS |
+| 55000 | OTHER DIRECT COSTS | COGS | Other Costs of Services-COS |
+| 55100 | ↳ Permits & Fees | COGS | Other Costs of Services-COS |
+| 55200 | ↳ Testing & Inspection | COGS | Other Costs of Services-COS |
+| 55300 | ↳ Job Site Utilities | COGS | Other Costs of Services-COS |
+| 55600 | ↳ Insurance - Job Specific | COGS | Other Costs of Services-COS |
 
 **WHY This Structure:**
-- **Sub-accounts** create hierarchy: You can see total Direct Costs OR drill into Labor detail
+- **Sub-accounts** create hierarchy: You can see total Direct Labor OR drill into wages, taxes and workers comp
 - **Consistent numbering**: Easy to sort and find accounts
 - **COGS classification**: These show *before* Gross Profit on P&L, distinguishing from overhead
 
@@ -184,7 +193,7 @@ These costs are easy to forget in estimates. Tracking reveals true job costs.
 | 40200 | ↳ Materials Revenue | Income | Sales of Product Income |
 | 40300 | ↳ Subcontractor Revenue | Income | Service/Fee Income |
 | 40400 | ↳ Equipment Revenue | Income | Service/Fee Income |
-| 40500 | ↳ Other Revenue | Income | Service/Fee Income |
+| 40500 | ↳ Other Contract Revenue | Income | Service/Fee Income |
 | 40600 | Change Order Revenue | Income | Service/Fee Income |
 
 **WHY Separate Income Categories:**
@@ -211,33 +220,35 @@ When you select a Product/Service on an invoice or bill, it determines which acc
 | Labor - Fixed | Service | 40100 Labor Revenue | Per job |
 | Materials - Cost Plus | Service | 40200 Materials Revenue | Cost + % |
 | Materials - Lump Sum | Service | 40200 Materials Revenue | Fixed |
-| Subcontractor Markup | Service | 40300 Sub Revenue | Per invoice |
+| Subcontractor Markup | Service | 40300 Subcontractor Revenue | Per invoice |
 | Equipment Charge | Service | 40400 Equipment Revenue | Daily/Weekly |
-| Permit Reimbursement | Service | 40500 Other Revenue | Cost |
+| Permit Reimbursement | Service | 40500 Other Contract Revenue | Cost |
 | Change Order | Service | 40600 Change Order Revenue | Per CO |
 
 **Expense Items (for Bills/Expenses):**
 
 | Product/Service Name | Type | Expense Account | Description |
 |---------------------|------|-----------------|-------------|
-| Labor Cost | Service | 50100 Labor - Direct | For time tracking import |
-| Materials - Lumber | Service | 50210 Lumber & Framing | Material purchases |
-| Materials - Electrical | Service | 50220 Electrical Materials | Material purchases |
-| Sub - Electrical | Service | 50310 Sub - Electrical | Sub bills |
-| Sub - Plumbing | Service | 50320 Sub - Plumbing | Sub bills |
-| Equipment Rental | Service | 50410 Equipment Rental | Rental invoices |
-| Permits | Service | 50510 Permits & Fees | Permit payments |
+| Labor Cost | Service | 50100 Labor - Wages | For time tracking import |
+| Materials - Lumber | Service | 51100 Lumber & Framing | Material purchases |
+| Materials - Electrical | Service | 51300 Electrical Materials | Material purchases |
+| Materials - Other | Service | 51900 Other Materials | Material purchases |
+| Sub - Electrical | Service | 52600 Sub - Electrical | Sub bills |
+| Sub - Plumbing | Service | 52700 Sub - Plumbing | Sub bills |
+| Equipment Rental | Service | 54200 Equipment - Rental | Rental invoices |
+| Permits | Service | 55100 Permits & Fees | Permit payments |
 
 ### Step 4: Create Projects for Each Job
 
 **HOW:**
-1. Go to **Projects** in left navigation
+1. Go to **All apps** → **Projects**
 2. Click **New project** (or **Start a project**)
 3. Enter:
    - **Name**: Use established naming convention (e.g., `2024-001-SmithResidence-Kitchen`)
    - **Customer**: Select or create customer
-   - **Status**: Active (or your preferred status)
+   - **Status**: In progress (or Not started)
 4. Click **Save**
+5. If the job has an estimate, add it to the project **before** creating progress invoices
 
 **WHY Projects vs. Just Customers:**
 Projects give you:
@@ -255,15 +266,17 @@ Projects give you:
 #### Method 1: Time Tracking (Recommended)
 
 **HOW:**
-1. Go to **Time** (left navigation) → **Enter time** or use **Single time activity**
+1. Go to **All apps** → **Time** → **Enter time** or use **Single time activity**
 2. Fill in:
    - **Employee/Contractor**: Who worked
    - **Customer**: Which customer
    - **Service**: Labor - T&M (or appropriate item)
    - **Billable**: Check if billing to customer
    - **Hours**: Time worked
-   - **Rate**: Employee's hourly cost (not bill rate)
+   - **Rate**: The *billing* rate, if billable. Do not type the employee's pay rate here, or you may invoice the customer at cost
 3. Save
+
+**Set the labor cost separately.** Enter each worker's loaded **hourly cost rate** in Projects. It applies to new timesheets only and is an estimate for the project dashboard; it does not post to your books. Actual labor cost reaches the general ledger through payroll or a journal entry. See [Intuit: hourly cost rates](https://quickbooks.intuit.com/learn-support/en-us/help-article/project-profitability/estimate-hourly-employee-cost-rates-quickbooks/L4aZ6lH2K_US_en_US).
 
 **WHY Time Tracking is Superior:**
 - Creates audit trail for billing disputes
@@ -274,7 +287,7 @@ Projects give you:
 #### Method 2: Payroll Integration
 
 If using QBO Payroll:
-1. Employee hours flow to Projects automatically
+1. Timesheet hours carry payroll cost to Projects after you run payroll. Intuit says payroll cost by project needs QuickBooks payroll **Premium or Elite** ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/job-costing/set-use-projects/L60zOagsN_US_en_US))
 2. Ensure employees select correct Project when entering time
 3. Review **Reports** → **Project Profitability** to verify
 
@@ -322,7 +335,7 @@ Total: $1,375.00
 **WHY Assign Customer/Project:**
 Without project assignment:
 - Cost appears in total COGS but not on project report
-- Job profitability is understated
+- Job cost is understated, so job profit looks **better** than it really is
 - You can't identify which job drove the material purchase
 
 ### Recording Subcontractor Costs
@@ -341,7 +354,7 @@ Without project assignment:
 
 **WHY Lien Waiver Attachment:**
 - Creates paper trail for payment disputes
-- Proves payment was made before releasing retention
+- Shows which lien rights were released, for which amount and through what date (keep the cleared payment as proof of payment)
 - Required by most GCs for payment
 
 ### Recording Equipment Costs
@@ -364,22 +377,22 @@ Your backhoe costs money whether it's working or not (depreciation, insurance, m
 **HOW to Set Up Internal Equipment Charges:**
 
 Method A: Journal Entry (Monthly)
-1. Go to **+ New** → **Journal Entry**
+1. Go to **+ Create** → **Journal Entry**
 2. Entry:
    ```
    Date: [Last day of month]
    
    | Account                    | Debit     | Credit    | Customer              |
    |----------------------------|-----------|-----------|----------------------|
-   | 50420 Equipment - Owned    | $2,500.00 |           | 2024-001-SmithRes... |
-   | 16000 Accum Depreciation   |           | $2,000.00 |                      |
-   | 60400 Equipment Maint Exp  |           | $500.00   |                      |
+   | 54100 Equipment - Owned    | $2,500.00 |           | 2024-001-SmithRes... |
+   | 62900 Equip Costs Applied  |           | $2,500.00 |                      |
    ```
+3. **62900 Equipment Costs Applied** is a contra-expense that offsets the depreciation, insurance and maintenance you already recorded in overhead. Keep recording actual depreciation in its own entry; crediting Accumulated Depreciation here as well would count it twice
 
 Method B: Create "Internal Equipment" Vendor
 1. Create vendor named "Internal Equipment Charges"
-2. Create bill from this vendor for equipment used
-3. Pay bill from an equity account (to avoid affecting cash)
+2. Create a bill from this vendor with **two lines that net to zero**: +$2,500 to 54100 Equipment - Owned Charges (assigned to the project) and -$2,500 to 62900 Equipment Costs Applied (no project)
+3. The bill totals $0, so there is nothing to pay. **Never clear an internal charge through an equity account**: that overstates expense and equity and hides the offset
 
 **WHY Journal Entry vs. Bill:**
 - Journal entries are cleaner for recurring charges
@@ -394,9 +407,9 @@ Method B: Create "Internal Equipment" Vendor
 
 **WHY Budgets Matter:**
 
-> **The 80/20 Rule**: 80% of your project overruns will be caught in the first 20% of the project—IF you have budgets and monitor them.
+The earlier an overrun is seen, the more remaining work there is on which to recover it. Without budgets, you discover problems when the job is done (too late).
 
-Without budgets, you discover problems when the job is done (too late).
+> **Advanced plan:** since August/September 2026, QBO Advanced includes phase budgets, change orders, and budget-versus-actual for projects ([Intuit, August 2026](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/)). On Plus, use the steps below or a spreadsheet.
 
 **HOW to Create a Project Budget:**
 
@@ -408,7 +421,7 @@ Without budgets, you discover problems when the job is done (too late).
    - **Interval**: Monthly (or quarterly)
    - **Pre-fill data**: Optionally copy from prior year
 4. Click **Next**
-5. **Critical**: Select **By Customer** view and filter to your project
+5. **Critical**: Choose a **Subdivided** budget, subdivide by **Customer**, and pick your project ([Intuit budget help](https://quickbooks.intuit.com/learn-support/en-us/help-articles/how-to-create-edit-and-manage-budgets/00/239788)). If your screen does not list projects, keep the job budget in Excel
 6. Enter budgeted amounts for each cost account per period
 7. Save
 
@@ -424,11 +437,11 @@ Duration: Jan-Mar 2024
 ├────────────────────────┼──────────┼──────────┼──────────┼──────────┤
 │ 40000 Contract Revenue │ $50,000  │ $50,000  │ $50,000  │ $150,000 │
 ├────────────────────────┼──────────┼──────────┼──────────┼──────────┤
-│ 50100 Labor - Direct   │ $15,000  │ $18,000  │ $12,000  │ $45,000  │
-│ 50200 Materials        │ $20,000  │ $12,000  │ $8,000   │ $40,000  │
-│ 50300 Subcontractors   │ $5,000   │ $15,000  │ $10,000  │ $30,000  │
-│ 50400 Equipment        │ $2,000   │ $2,000   │ $1,000   │ $5,000   │
-│ 50500 Other Direct     │ $1,000   │ $500     │ $500     │ $2,000   │
+│ 50000 Direct Labor     │ $15,000  │ $18,000  │ $12,000  │ $45,000  │
+│ 51000 Direct Materials │ $20,000  │ $12,000  │ $8,000   │ $40,000  │
+│ 52000 Subcontractors   │ $5,000   │ $15,000  │ $10,000  │ $30,000  │
+│ 54000 Equipment        │ $2,000   │ $2,000   │ $1,000   │ $5,000   │
+│ 55000 Other Direct     │ $1,000   │ $500     │ $500     │ $2,000   │
 ├────────────────────────┼──────────┼──────────┼──────────┼──────────┤
 │ TOTAL COSTS            │ $43,000  │ $47,500  │ $31,500  │ $122,000 │
 │ GROSS PROFIT           │ $7,000   │ $2,500   │ $18,500  │ $28,000  │
@@ -553,7 +566,7 @@ Catch problems DURING the job:
 
 ### Mistake 3: Ignoring Small Transactions
 
-**Symptom**: Job profits mysteriously low
+**Symptom**: Every job looks profitable but the company's overall profit is lower than the jobs suggest
 **Cause**: Job-site gas, small tools, etc. not coded
 **Fix**: Create petty cash process that requires project coding
 

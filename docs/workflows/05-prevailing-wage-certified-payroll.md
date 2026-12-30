@@ -43,9 +43,9 @@ Government-funded construction projects often require contractors to pay "prevai
 │  • Protect workers on public projects                                       │
 │                                                                              │
 │  WHEN IT APPLIES:                                                            │
-│  • Federal projects over $2,000 (Davis-Bacon Act)                           │
+│  • Federal contracts over $2,000 (Davis-Bacon Act)                          │
 │  • State/local projects (varies by state threshold)                         │
-│  • Projects using federal funding (highways, schools, etc.)                 │
+│  • Federally assisted projects under a "Related Act" (highways, etc.)       │
 │  • Some private projects with government subsidies                          │
 │                                                                              │
 │  WHO MUST COMPLY:                                                            │
@@ -72,7 +72,7 @@ Prevailing Wage Project (same area):
   Burden on base: $12/hour
   Total labor cost: $72/hour
 
-Difference: 100% higher labor costs!
+In this illustration, labor costs double. Your figures will differ.
 
 BIDDING IMPLICATIONS:
 • Must use prevailing wage rates in estimates
@@ -104,7 +104,7 @@ BIDDING IMPLICATIONS:
 │  2. Pay required fringe benefits (or cash equivalent)                       │
 │  3. Submit weekly certified payroll reports                                 │
 │  4. Post wage determination at job site                                     │
-│  5. Maintain payroll records for 3 years                                    │
+│  5. Keep payroll records for 3 years after ALL prime contract work ends     │
 │                                                                              │
 │  RELATED ACTS:                                                               │
 │  • Copeland Anti-Kickback Act (no kickbacks from wages)                     │
@@ -115,8 +115,17 @@ BIDDING IMPLICATIONS:
 │  • Contracting agency                                                        │
 │  • Can result in contract termination, debarment, back wages                │
 │                                                                              │
+│  2026 COURT RULING:                                                         │
+│  On June 24, 2026, a federal court in Texas (AGC v. DOL) vacated,           │
+│  nationwide, parts of DOL's 2023 rule: automatic insertion of omitted       │
+│  clauses, coverage of contractor-run material suppliers, and coverage of    │
+│  some delivery truck drivers. The rest of the 2023 rule still stands.       │
+│  A separate challenge continues, so check status before you bid.            │
+│                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Source: [AGC statement on the June 24, 2026 ruling](https://www.agc.org/news/2026/06/24/biden-era-effort-expand-davis-bacon-rules-beyond-construction-vacated-federal-court-after-agc-and) (a party to the case).
 
 ### Davis-Bacon Thresholds and Coverage
 
@@ -125,14 +134,14 @@ COVERAGE DETERMINATION:
 
 Question 1: Is it a federal contract?
 ├── Yes → Continue
-└── No → May still have state prevailing wage
+└── No → Check whether federal funding triggers a "Related Act"; state law may also apply
 
 Question 2: Is it over $2,000?
 ├── Yes → Continue
 └── No → Davis-Bacon doesn't apply (but state may)
 
 Question 3: Is it construction, alteration, or repair?
-├── Yes → Davis-Bacon applies
+├── Yes → Continue
 └── No → Service Contract Act may apply instead
 
 Question 4: Is it a public building or public work?
@@ -159,19 +168,21 @@ COMMON FEDERALLY-FUNDED PROJECTS:
 │                    STATE PREVAILING WAGE LAWS                                │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  STATES WITH PREVAILING WAGE LAWS (as of 2024):                             │
+│  STATES WITH PREVAILING WAGE LAWS (plus DC), as of December 2026:           │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  Alaska, Arkansas, California, Colorado, Connecticut, Delaware,             │
-│  Hawaii, Illinois, Indiana, Kentucky, Maine, Maryland, Massachusetts,       │
-│  Michigan, Minnesota, Missouri, Montana, Nebraska, Nevada, New Jersey,      │
-│  New Mexico, New York, Ohio, Oregon, Pennsylvania, Rhode Island,            │
-│  Tennessee, Texas, Vermont, Washington, West Virginia, Wisconsin, Wyoming   │
-│                                                                              │
-│  STATES WITHOUT PREVAILING WAGE (or repealed):                              │
+│  Alaska, California, Colorado, Connecticut, Delaware, Hawaii, Illinois,     │
+│  Maine, Maryland, Massachusetts, Michigan (reinstated Feb 2024),            │
+│  Minnesota, Missouri, Montana, Nebraska, Nevada, New Jersey, New Mexico,    │
+│  New York, Ohio, Oregon, Pennsylvania, Rhode Island, Tennessee, Texas,      │
+│  Vermont, Virginia, Washington, Wyoming                                     │
+│                                                                             │
+│  STATES WITHOUT A STATEWIDE LAW (or repealed):                              │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  Alabama, Arizona, Florida, Georgia, Idaho, Iowa, Kansas, Louisiana,        │
-│  Mississippi, New Hampshire, North Carolina, North Dakota, Oklahoma,        │
-│  South Carolina, South Dakota, Utah, Virginia                               │
+│  Alabama, Arizona, Arkansas (repealed 2017), Florida, Georgia, Idaho,       │
+│  Indiana (repealed 2015), Iowa, Kansas, Kentucky (repealed 2017),           │
+│  Louisiana, Mississippi, New Hampshire, North Carolina, North Dakota,       │
+│  Oklahoma, South Carolina, South Dakota, Utah, West Virginia (repealed      │
+│  2016), Wisconsin (repealed 2017)                                           │
 │                                                                              │
 │  ⚠️ IMPORTANT: Laws change! Verify current status for your state.          │
 │                                                                              │
@@ -179,10 +190,13 @@ COMMON FEDERALLY-FUNDED PROJECTS:
 
 KEY STATE VARIATIONS:
 
+Source: https://www.dol.gov/agencies/whd/state/prevailing-wages
+
 THRESHOLD AMOUNTS:
 • California: $1,000+
 • New York: $0 (all public work)
-• Texas: $2,000+ (follows Davis-Bacon)
+• Texas: no dollar threshold (Gov't Code ch. 2258); maintenance is excluded
+• Virginia: state contracts of $250,000 or more
 • Illinois: $0 (all public work)
 
 DETERMINATION METHOD:
@@ -206,7 +220,8 @@ Project Location: Kansas City metro (Missouri and Kansas)
 
 Missouri portion:
 • State prevailing wage applies
-• Missouri rates for Missouri work
+• Federal funding means Davis-Bacon applies here too
+• Pay the HIGHER of the two rates for each classification
 
 Kansas portion:
 • No state prevailing wage
@@ -225,7 +240,7 @@ Must track hours by state AND apply correct wage determination!
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                    SAMPLE WAGE DETERMINATION                                 │
+│              SAMPLE WAGE DETERMINATION (rates are made up)                   │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  General Decision Number: TX20240001                                        │
@@ -252,7 +267,9 @@ Must track hours by state AND apply correct wage determination!
 │  PAINTER                          │ $24.50       │ $ 9.80      │ $34.30   │
 │  ROOFER                           │ $25.80       │ $10.35      │ $36.15   │
 │  TRUCK DRIVER                     │ $22.40       │ $ 9.00      │ $31.40   │
-│                                                                              │
+│                                                                             │
+│  Look up the real one at https://sam.gov before you bid or pay anyone.      │
+│                                                                             │
 │  APPRENTICE RATES: (See separate schedule below)                            │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -280,7 +297,7 @@ The "fringe" portion can include:
 │  • Workers' compensation insurance                                          │
 │  • Unemployment insurance                                                    │
 │  • Tools or equipment                                                        │
-│  • Travel expenses (unless per diem)                                        │
+│  • Travel, lodging, and other expense reimbursements                        │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 
@@ -313,8 +330,8 @@ Common Classification Issues:
 
 1. WORKING FOREMAN
    Does foreman do manual work?
-   • More than 20% manual = pay prevailing wage
-   • Supervision only = may be exempt
+   • More than 20% manual = usually pay the prevailing rate for those hours
+   • Bona fide supervisor on salary = may be exempt; get legal advice
 
 2. MULTI-TRADE WORKERS
    Worker does electrical AND plumbing
@@ -331,11 +348,12 @@ Common Classification Issues:
 
 4. APPRENTICE RATIOS
    • May only use apprentices at specified ratios
-   • Apprentice must be registered
+   • Apprentice must be registered; if not, pay the full journeyman rate
    • Apprentice rates are % of journeyman
 
    Example: 1 apprentice per 3 journeymen
-   4 journeymen + 2 apprentices = VIOLATION (ratio is 2:1, not 3:1)
+   4 journeymen + 2 apprentices = VIOLATION (4 journeymen allow only 1)
+   The extra apprentice must be paid the full journeyman rate
 ```
 
 ---
@@ -361,8 +379,9 @@ Common Classification Issues:
 │                                                                              │
 │  REQUIRED INFORMATION:                                                       │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  • Worker name and last 4 of SSN                                            │
-│  • Worker address                                                            │
+│  • Worker name and an identifying number (e.g., last 4 of SSN)              │
+│    Do NOT put full SSNs or home addresses on what you submit. Keep          │
+│    those in your own records and give them to the agency on request.        │
 │  • Work classification                                                       │
 │  • Hours worked each day                                                     │
 │  • Total hours (straight time and overtime)                                 │
@@ -372,7 +391,7 @@ Common Classification Issues:
 │  • Net wages                                                                 │
 │                                                                              │
 │  RETENTION:                                                                  │
-│  • Keep copies for 3 years after project completion                         │
+│  • Keep for 3 years after all work on the PRIME contract is complete        │
 │  • Must be available for DOL inspection                                     │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -385,7 +404,8 @@ CERTIFIED PAYROLL WORKFLOW:
 
 Week Ending: Saturday
 Payroll Processed: Following Tuesday
-Certified Payroll Due: Following Friday (7 days)
+Certified Payroll Due: Within 7 days after payday (the next Tuesday)
+Internal target: Friday, to leave time for corrections
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                                                                              │
@@ -414,6 +434,8 @@ Certified Payroll Due: Following Friday (7 days)
 
 ### Form Structure
 
+> Use the current form: [WH-347, revised January 2025](https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/wh347.pdf) (OMB 1235-0008, expires 01/31/2028). It has a new layout and asks for more detail on fringe benefits. The form is optional, but the weekly payroll data is not. The outline below shows the information needed, not the exact column numbers on the current form.
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    WH-347 PAYROLL FORM                                       │
@@ -431,7 +453,7 @@ Certified Payroll Due: Following Friday (7 days)
 │                                                                              │
 │  PAYROLL DATA (Columns):                                                     │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  (1) Name, Address, SSN (last 4)                                            │
+│  (1) Name and identifying number (last 4 of SSN)                            │
 │  (2) Work Classification                                                     │
 │  (3) OT/Hours worked (S M T W T F S)                                        │
 │  (4) Total Hours (ST / OT)                                                  │
@@ -440,7 +462,7 @@ Certified Payroll Due: Following Friday (7 days)
 │  (7) Deductions                                                              │
 │  (8) Net Wages Paid                                                          │
 │                                                                              │
-│  STATEMENT OF COMPLIANCE (Reverse side):                                     │
+│  STATEMENT OF COMPLIANCE:                                                   │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │  Certification that:                                                         │
 │  • Information is correct and complete                                      │
@@ -461,38 +483,43 @@ Certified Payroll Due: Following Friday (7 days)
 SAMPLE WH-347 LINE ITEM:
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ (1) John Smith                                                               │
-│     456 Worker Ave, Dallas TX 75202                                         │
+│ (1) John Smith                                                              │
 │     xxx-xx-1234                                                              │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │ (2) Classification: ELECTRICIAN                                              │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │ (3) Hours:  S  M  T   W   T   F   S                                         │
-│      OT:    0  0  0   0   2   0   4                                         │
-│      ST:    0  8  8   8   8   8   4                                         │
+│      OT:    0  0  0   0   0   2   8                                        │
+│      ST:    0  8  8   8  10   6   0                                        │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ (4) Total Hours: 44 ST / 6 OT                                               │
+│ (4) Total Hours: 40 ST / 10 OT                                              │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │ (5) Rate of Pay:                                                             │
 │     Basic: $38.45/hr                                                         │
-│     Fringe: $15.23/hr (paid to: Health $8.50, Pension $4.25, Cash $2.48)   │
+│     Fringe: $15.23/hr (Health $8.50, Pension $4.25, Cash $2.48)             │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │ (6) Gross Amount Earned:                                                     │
-│     ST: 44 hrs × $38.45 = $1,691.80                                         │
-│     OT: 6 hrs × $57.68 (1.5x base) = $346.08                                │
+│     ST: 40 hrs × $38.45 = $1,538.00                                         │
+│     OT: 10 hrs × $57.675 (1.5x base) = $576.75                              │
 │     Fringe (cash): 50 hrs × $2.48 = $124.00                                 │
-│     Total Gross: $2,161.88                                                  │
+│     Total Gross: $2,238.75                                                  │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │ (7) Deductions:                                                              │
-│     Federal Tax: $324.28                                                     │
-│     State Tax: $86.48                                                        │
-│     FICA: $165.38                                                            │
-│     Union Dues: $25.00                                                       │
-│     Total Deductions: $601.14                                               │
+│     Federal Tax: $335.81 (illustrative, 15%)                                │
+│     State Tax: $0.00 (Texas has no state income tax)                        │
+│     FICA (7.65%): $171.26                                                   │
+│     Union Dues: $25.00                                                      │
+│     Total Deductions: $532.07                                               │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ (8) Net Wages Paid: $1,560.74                                               │
+│ (8) Net Wages Paid: $1,706.68                                               │
 │     Check #: 4521  Date: 03/26/2024                                         │
 └─────────────────────────────────────────────────────────────────────────────┘
+
+Hours worked: Mon-Wed 8 each, Thu 10, Fri 8, Sat 8 = 50.
+Overtime starts after 40 hours in the WEEK, so Friday's last 2 hours and all
+of Saturday are overtime. Paying 44 straight-time hours in a 50-hour week
+would underpay this worker (FLSA and Contract Work Hours Act).
+Cash fringe is paid on every hour at 1x and is not part of the 1.5x base.
 
 FRINGE BENEFIT RECONCILIATION:
 Required Fringe: $15.23/hr × 50 hrs = $761.50
@@ -518,12 +545,12 @@ Total Fringe Provided: $761.50 ✓
 │                                                                              │
 │  LIMITATIONS:                                                                │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  ✗ Cannot track multiple pay rates per employee by project                 │
+│  ✗ Holds several pay rates per employee, but does not pick the right        │
+│    one by project or wage determination for you                             │
 │  ✗ Cannot automatically calculate fringe benefit requirements               │
-│  ✗ No built-in certified payroll (WH-347) generation                       │
+│  ✗ WH-347 draft only with QuickBooks Workforce Elite (since June 2026)      │
 │  ✗ Limited classification tracking                                          │
 │  ✗ No apprentice ratio monitoring                                           │
-│  ✗ Cannot split hours by wage determination                                 │
 │                                                                              │
 │  WORKAROUND OPTIONS:                                                         │
 │  ─────────────────────────────────────────────────────────────────────────  │
@@ -534,7 +561,7 @@ Total Fringe Provided: $761.50 ✓
 │                                                                              │
 │  Option 2: Manual Tracking + QBO                                            │
 │    • Spreadsheet for certified payroll                                      │
-│    • Process payroll in QBO at higher rate                                  │
+│    • Process payroll in QBO at the required rate and fringe                 │
 │    • Manual WH-347 preparation                                              │
 │                                                                              │
 │  Option 3: Payroll Service Bureau                                           │
@@ -552,7 +579,7 @@ IF USING QBO PAYROLL FOR PREVAILING WAGE:
 
 Step 1: Create Pay Types for Each Rate
 ────────────────────────────────────────
-Navigation: Payroll → Payroll Settings → Pay Types
+Navigation: ⚙️ → Payroll settings, or the employee's Pay types (menus vary)
 
 Create separate pay types:
 • Regular Pay - Standard (your normal rate)
@@ -561,8 +588,8 @@ Create separate pay types:
 • Overtime - Prevailing Wage
 • Fringe Benefit - Cash (for fringe paid as wages)
 
-Step 2: Create Earnings Codes
-─────────────────────────────
+Step 2: Name a Pay Type for Each Classification
+───────────────────────────────────────────────
 For each wage determination classification you use:
 • PW - Electrician
 • PW - Carpenter
@@ -580,7 +607,7 @@ For employees working prevailing wage projects:
 Step 4: Time Tracking
 ─────────────────────
 Track time separately by:
-• Project (Class in QBO)
+• Project
 • Classification
 • Prevailing wage vs. non-prevailing wage
 ```
@@ -622,10 +649,10 @@ Memo: Fringe benefit payment - Project XYZ - March 2024
 
 Account                              Debit      Credit
 ────────────────────────────────────────────────────────────────
-23510 Union Health Fund Payable                 $4,250.00
-23520 Union Pension Payable                     $2,125.00
-23530 Training Fund Payable                       $500.00
-  10000 Checking - Operating         $6,875.00
+23510 Union Health Fund Payable     $4,250.00
+23520 Union Pension Payable         $2,125.00
+23530 Training Fund Payable           $500.00
+  10000 Checking - Operating                    $6,875.00
 ────────────────────────────────────────────────────────────────
 
 ORIGINAL ENTRY (when payroll processed):
@@ -637,7 +664,7 @@ Account                              Debit      Credit
   23520 Union Pension Payable                    $2,125.00
   23530 Training Fund Payable                      $500.00
 ────────────────────────────────────────────────────────────────
-Customer/Class: [Assign to PW Project]
+Project: [Assign to PW project]
 ```
 
 ---
@@ -685,9 +712,14 @@ Customer/Class: [Assign to PW Project]
 │  Electrician: 150 hrs × ($15.23 - $9.64*) = $838.50                        │
 │  Carpenter:    80 hrs × ($11.20 - $8.25*) = $236.00                        │
 │  Laborer:     200 hrs × ($ 7.45 - $7.45*) = $0.00 (fully covered)          │
-│  Operator:     60 hrs × ($12.15 - $9.90*) = $75.00                         │
+│  Operator:     60 hrs × ($12.15 - $10.90*) = $75.00                         │
+│  TOTAL (ties to Cash Owed):                 $1,149.50                       │
 │  ────────────────────────────────────────────────                           │
-│  *Prorated share of bona fide benefits provided                             │
+│  *Hourly share of bona fide benefits provided                               │
+│                                                                             │
+│  The legal test is worker by worker. A surplus for one worker cannot        │
+│  cover a shortfall for another. Accrued vacation and holiday count only     │
+│  if the plan meets DOL rules for unfunded plans.                            │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -695,6 +727,9 @@ Customer/Class: [Assign to PW Project]
 ### Annualization of Benefits
 
 ```
+RULE: Divide by ALL hours the worker works in the year, on public AND
+private jobs. Use expected hours actually worked; 2,080 is a simple example.
+
 ANNUALIZING BENEFITS FOR HOURLY FRINGE CREDIT:
 
 Health Insurance Example:
@@ -784,11 +819,13 @@ POTENTIAL PENALTIES:
 
 BACK WAGES:
 • Must pay all underpaid wages to workers
-• Plus interest from date wages were due
-• Can go back 3 years
+• DOL can also seek interest
+• The look-back period depends on the type of case; ask counsel
 
 LIQUIDATED DAMAGES:
-• Up to $27 per day per violation (CWHSSA)
+• An inflation-adjusted amount for each worker for each day of unpaid
+  overtime (CWHSSA). DOL kept 2026 amounts at 2025 levels.
+  Current figure: https://www.dol.gov/agencies/whd/resources/penalties
 • Applies to overtime violations
 
 WITHHOLDING:
@@ -797,21 +834,21 @@ WITHHOLDING:
 
 DEBARMENT:
 • Contractor banned from federal contracts
-• Typically 3 years
+• Generally 3 years
 • Devastating for government contractors
 
 CRIMINAL PENALTIES:
 • Willful violations can be prosecuted
 • Falsifying certified payroll = federal crime
-• Up to $10,000 fine and/or imprisonment
+• Penalties can include fines and imprisonment
 
 EXAMPLE SCENARIO:
 ────────────────
 Underpaid 10 workers by $5/hour for 6 months
 • 10 workers × $5/hour × 40 hours × 26 weeks = $52,000 back wages
-• Interest and penalties could add 25-50%
-• Plus legal fees, audit costs, potential debarment
-• Total exposure: $75,000+ (and loss of federal work)
+• Interest, penalties, legal fees, and audit costs come on top
+• If those added 25-50% (an assumption), exposure is $65,000-$78,000
+• Debarment could cost far more in lost federal work
 ```
 
 ---
@@ -843,8 +880,8 @@ Underpaid 10 workers by $5/hour for 6 months
 │  □ Process payroll with correct rates                                       │
 │  □ Calculate and pay fringe benefits (or cash equivalent)                  │
 │  □ Prepare WH-347 certified payroll                                        │
-│  □ Collect subcontractor certified payrolls                                □
-│  □ Submit to contracting agency by deadline                                □
+│  □ Collect subcontractor certified payrolls                                 │
+│  □ Submit to contracting agency by deadline                                 │
 │  □ File copies in project records                                          │
 │                                                                              │
 │  MONTHLY:                                                                    │
@@ -857,7 +894,7 @@ Underpaid 10 workers by $5/hour for 6 months
 │  □ Final certified payroll submitted                                        │
 │  □ All fringe benefits paid/reconciled                                     │
 │  □ Subcontractor compliance verified                                        │
-│  □ Records organized for retention (3 years minimum)                       │
+│  □ Records kept 3 years after all prime contract work is complete           │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -892,8 +929,8 @@ CERTIFIED PAYROLL SOFTWARE OPTIONS:
 └──────────────────┴───────────────────────────────────────────────────────┘
 
 INTEGRATION WITH QBO:
-Most of these systems can export journal entry summaries that you import
-to QBO for your general ledger. This gives you:
+Ask each vendor what it exports. A common approach is a journal entry
+summary you enter in QBO for your general ledger. This gives you:
 • Specialized PW compliance in the dedicated system
 • Clean financial records in QBO
 • Best of both worlds
@@ -915,11 +952,11 @@ to QBO for your general ledger. This gives you:
 │                                                                              │
 │  CERTIFIED PAYROLL DUE: Within 7 days of pay date                          │
 │                                                                              │
-│  RECORD RETENTION: 3 years after project completion                        │
+│  RECORD RETENTION: 3 years after prime contract work is complete            │
 │                                                                              │
 │  KEY FORMS:                                                                  │
 │  • WH-347: Certified Payroll form                                          │
-│  • WH-348: Statement of Compliance (or reverse of WH-347)                  │
+│  • Statement of Compliance: signed with every WH-347                        │
 │  • SF-1444: Request for Authorization of Additional Classification          │
 │                                                                              │
 │  WAGE DETERMINATION LOOKUP:                                                  │

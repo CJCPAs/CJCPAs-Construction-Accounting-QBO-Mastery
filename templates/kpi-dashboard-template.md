@@ -4,6 +4,8 @@
 
 Use this template to track key performance indicators for your construction business. Copy into Excel or Google Sheets for automatic calculations and charts.
 
+All figures and targets are made-up samples. Sections use different sample periods (income data is January-June), so they will not all agree. Set targets with your own history, bank covenants, and surety.
+
 ---
 
 ## Company Information
@@ -28,7 +30,7 @@ DATE: ____________________________________
 PROFITABILITY                          LIQUIDITY
 ┌─────────────────────────────┐       ┌─────────────────────────────┐
 │  Gross Profit Margin        │       │  Current Ratio              │
-│  ████████████░░░   28.5%    │       │  ████████████████░   1.8    │
+│  ████████████░░░   28.1%    │       │  ████████████████░   1.8    │
 │  Target: 25%    ✓ On Track  │       │  Target: 1.5+     ✓ Good    │
 ├─────────────────────────────┤       ├─────────────────────────────┤
 │  Net Profit Margin          │       │  Quick Ratio                │
@@ -39,8 +41,8 @@ PROFITABILITY                          LIQUIDITY
 BACKLOG & PIPELINE                     CASH POSITION
 ┌─────────────────────────────┐       ┌─────────────────────────────┐
 │  Backlog Value              │       │  Cash on Hand               │
-│  $2,450,000                 │       │  $385,000                   │
-│  6.2 months work            │       │  Weeks of Payroll: 4.2      │
+│  $2,450,000                 │       │  $298,000                   │
+│  6.2 months work            │       │  Weeks of Payroll: 10.1     │
 ├─────────────────────────────┤       ├─────────────────────────────┤
 │  Bid Success Rate           │       │  AR Days Outstanding        │
 │  ████████░░░░░░░   32%      │       │  ████████████░░░░   38 days │
@@ -74,7 +76,9 @@ BACKLOG & PIPELINE                     CASH POSITION
 | Jones Office | $450,000 | $450,000 | $324,000 | $126,000 | 28.0% | 25.0% | +3.0% |
 | Main St Retail | $875,000 | $780,000 | $592,800 | $187,200 | 24.0% | 28.0% | -4.0% ⚠ |
 | City Park | $320,000 | $145,000 | $101,500 | $43,500 | 30.0% | 27.0% | +3.0% |
-| **ALL PROJECTS** | **$1,930,000** | **$1,640,000** | **$1,209,300** | **$430,700** | **26.3%** | **26.5%** | **-0.2%** |
+| **ALL PROJECTS** | **$1,930,000** | **$1,640,000** | **$1,209,300** | **$430,700** | **26.3%** | **26.8%** | **-0.5%** |
+
+Total budget GP % is weighted by revenue to date.
 
 ### Net Profit Analysis
 
@@ -121,13 +125,15 @@ NET PROFIT BEFORE TAX                         $166,110      8.2%
 
 | Week Ending | Beginning Cash | Receipts | Disbursements | Net Flow | Ending Cash | vs. Target |
 |-------------|----------------|----------|---------------|----------|-------------|------------|
-| 11/1 | $342,000 | $185,000 | $168,000 | $17,000 | $359,000 | +$109,000 |
-| 11/8 | $359,000 | $92,000 | $175,000 | ($83,000) | $276,000 | +$26,000 |
-| 11/15 | $276,000 | $245,000 | $136,000 | $109,000 | $385,000 | +$135,000 |
-| 11/22 | $385,000 | $78,000 | $182,000 | ($104,000) | $281,000 | +$31,000 |
-| 11/29 | $281,000 | $165,000 | $148,000 | $17,000 | $298,000 | +$48,000 |
+| 6/1 | $342,000 | $185,000 | $168,000 | $17,000 | $359,000 | +$109,000 |
+| 6/8 | $359,000 | $92,000 | $175,000 | ($83,000) | $276,000 | +$26,000 |
+| 6/15 | $276,000 | $245,000 | $136,000 | $109,000 | $385,000 | +$135,000 |
+| 6/22 | $385,000 | $78,000 | $182,000 | ($104,000) | $281,000 | +$31,000 |
+| 6/29 | $281,000 | $165,000 | $148,000 | $17,000 | $298,000 | +$48,000 |
 
 **Minimum Cash Target: $250,000**
+
+Weeks of payroll = cash ÷ weekly payroll. Sample: $298,000 ÷ (($580,000 labor + $185,000 salaries) ÷ 26 weeks) = 10.1 weeks.
 
 ### Days Sales Outstanding (DSO)
 
@@ -137,17 +143,21 @@ DSO CALCULATION
 Method 1: Simple DSO
 ────────────────────────────────────────────────────────────────────────────────
   Accounts Receivable:              $428,000
-  Annual Revenue:                   $2,020,000
-  Daily Revenue:                    $5,534
+  Revenue (Jan-Jun, 181 days):      $2,020,000
+  Daily Revenue:                    $11,160
 
-  DSO = AR ÷ Daily Revenue = $428,000 ÷ $5,534 = 77 days
+  DSO = AR ÷ Daily Revenue = $428,000 ÷ $11,160 = 38 days
+
+  Match the revenue to the days it covers. Dividing six months of revenue
+  by 365 would double the answer. Decide whether AR includes retainage
+  and stay consistent; retainage makes DSO look slow.
 
 Method 2: Count-Back DSO (More Accurate)
 ────────────────────────────────────────────────────────────────────────────────
   Current AR:                       $428,000
-  November Revenue:                 $402,000    →  30 days
+  June Revenue:                     $402,000    →  30 days
   Remaining AR:                     $26,000
-  October Daily:                    $12,600     →  2 days
+  May Daily ($378,000 ÷ 31):        $12,194     →  2 days
                                               ──────────
   Count-Back DSO:                               32 days
 
@@ -166,13 +176,16 @@ AR AGING BREAKDOWN:
 DPO CALCULATION
 
   Accounts Payable:                 $312,000
-  Annual Direct Costs:              $1,452,890
-  Daily Costs:                      $3,980
+  Direct Costs (Jan-Jun, 181 days): $1,452,890
+  Daily Costs:                      $8,027
 
-  DPO = AP ÷ Daily Costs = $312,000 ÷ $3,980 = 78 days
+  DPO = AP ÷ Daily Costs = $312,000 ÷ $8,027 = 39 days
 
   Target DPO: 30-45 days
-  Current Status: ⚠ Stretched - Review vendor relationships
+  Current Status: ✓ Within target
+
+  Direct costs include payroll, which never passes through AP. For a truer
+  figure, leave field labor out of the daily cost.
 ```
 
 ### Cash Conversion Cycle
@@ -180,14 +193,15 @@ DPO CALCULATION
 ```
 CASH CONVERSION CYCLE
 
-  DSO (Days to Collect):                    +32 days
+  DSO (Days to Collect, count-back):        +32 days
   + WIP Days (Unbilled Work):               +15 days
-  - DPO (Days to Pay):                      -78 days
+  - DPO (Days to Pay):                      -39 days
                                           ───────────
-  CASH CONVERSION CYCLE:                    -31 days ✓
+  CASH CONVERSION CYCLE:                     +8 days
 
-  Negative = Good (Collecting faster than paying)
-  Positive = Cash tied up in operations
+  Positive = Your cash is tied up for that many days
+  Negative = Others are funding the work; check that it is not
+             because vendors are being paid late
 ```
 
 ---
@@ -201,7 +215,7 @@ BACKLOG SUMMARY
 
 Active Projects:
 ────────────────────────────────────────────────────────────────────────────────
-Project                Contract Value    Billed to Date    Remaining
+Project                Contract Value    Revenue Earned    Remaining
 ────────────────────────────────────────────────────────────────────────────────
 Smith Residence        $285,000          $265,000          $20,000
 Main St Retail         $875,000          $780,000          $95,000
@@ -217,7 +231,9 @@ Riverside Office       $455,000          Start: Jan 15
 ────────────────────────────────────────────────────────────────────────────────
 TOTAL COMMITTED BACKLOG                                    $2,450,000
 
-Months of Backlog = $2,450,000 ÷ $395,000/mo = 6.2 months
+Backlog = contract value less revenue EARNED (from the WIP), not less billed.
+
+Months of Backlog = $2,450,000 ÷ $395,000/mo planned revenue = 6.2 months
 Target: 6+ months ✓
 ```
 
@@ -266,13 +282,14 @@ Direct Labor:
   Average Loaded Rate:            $45.25/hour
   Total Direct Labor:             $382,363
 
-  Labor Burden Rate:              35%
-  Breakdown:
-    FICA (7.65%)                  $29,251
-    FUTA/SUTA (3.0%)              $11,471
-    Workers Comp (8.5%)           $32,501
-    Health Insurance (12%)        $45,884
-    Other Benefits (3.85%)        $14,721
+  Base Wages ($382,363 ÷ 1.35):   $283,232
+  Labor Burden Rate:              35% of base wages = $99,131
+  Breakdown (% of base wages):
+    FICA (7.65%)                  $21,667
+    FUTA/SUTA (3.0%)              $8,497
+    Workers Comp (8.5%)           $24,075
+    Health Insurance (12%)        $33,988
+    Other Benefits (3.85%)        $10,904
 
 Indirect Labor (Office/Admin):
   Hours:                          2,080 hours
@@ -316,7 +333,7 @@ Target: 365+ days
 | Bids Won | 3 | 5 | 6 | 5 | 19 | - |
 | Win Rate | 25% | 33% | 33% | 36% | 32% | 25%+ ✓ |
 | Value Won | $450K | $680K | $1.2M | $890K | $3.22M | - |
-| Avg Bid Size | $285K | $320K | $295K | $310K | $302K | - |
+| Avg Bid Size | $285K | $320K | $295K | $310K | $303K | - |
 
 ### Estimate Accuracy
 
@@ -330,7 +347,7 @@ River Road          $312,000          $305,000       -$7,000     -2.2%
 Downtown Lofts      $892,000          $918,000       +$26,000    +2.9%
 Medical Office      $425,000          $412,000       -$13,000    -3.1%
 ────────────────────────────────────────────────────────────────────────────────
-AVERAGE VARIANCE                                                 +0.4%
+AVERAGE VARIANCE                                                 +0.3%
 
 Target: Within ±5%  ✓ Good estimating accuracy
 ```
@@ -380,7 +397,7 @@ Referral Business:                  28%
 | Ratio | Formula | Current | Target | Status |
 |-------|---------|---------|--------|--------|
 | Current Ratio | CA ÷ CL | 1.8 | >1.5 | ✓ Good |
-| Quick Ratio | (CA - Inventory) ÷ CL | 1.2 | >1.0 | ✓ Good |
+| Quick Ratio | (Cash + Receivables) ÷ CL | 1.2 | >1.0 | ✓ Good |
 | Working Capital | CA - CL | $485,000 | Positive | ✓ Good |
 
 ### Profitability Ratios
@@ -428,7 +445,7 @@ $100 ┤
 | Metric | Q1 | Q2 | Q3 | Q4 | Trend |
 |--------|----|----|----|----|-------|
 | Gross Margin | 26.5% | 27.8% | 28.5% | 28.1% | ↑ Improving |
-| DSO | 42 days | 38 days | 35 days | 32 days | ↑ Improving |
+| DSO (count-back) | 42 days | 38 days | 35 days | 32 days | ↑ Improving |
 | Backlog | $1.8M | $2.1M | $2.3M | $2.45M | ↑ Growing |
 | Win Rate | 25% | 33% | 33% | 36% | ↑ Improving |
 | Labor % | 31% | 29% | 29% | 29% | ↑ Improving |
@@ -450,11 +467,11 @@ $100 ┤
 ⚠ WARNING (Monitor Closely)
 ────────────────────────────────────────────────────────────────────────────────
   • Smith Residence - 5 days behind schedule - Review acceleration options
-  • DPO at 78 days - Vendor relationships may be strained
+  • Near-miss reports and overtime (8.2%) - Keep watching each month
 
 ✓ POSITIVE TRENDS
 ────────────────────────────────────────────────────────────────────────────────
-  • DSO improved from 42 to 32 days this year
+  • Count-back DSO improved from 42 to 32 days this year
   • Backlog increased to 6.2 months
   • Bid win rate up to 36% in Q4
   • Safety: 127 days without recordable incident
@@ -470,12 +487,12 @@ $100 ┤
 
 | KPI Category | QBO Report | Frequency |
 |--------------|------------|-----------|
-| Profitability | P&L by Customer | Monthly |
+| Profitability | Project profitability; P&L by Customer | Monthly |
 | Cash Position | Statement of Cash Flows | Weekly |
 | AR/DSO | A/R Aging Summary | Weekly |
 | AP/DPO | A/P Aging Summary | Weekly |
 | Labor | Payroll Summary | Bi-weekly |
-| Job Costs | Job Cost Detail | Monthly |
+| Job Costs | Project profitability; Transaction Detail by Account filtered by project | Monthly |
 
 ### Custom Report Setup
 
@@ -520,3 +537,7 @@ QUARTERLY UPDATE:
 ---
 
 *Template designed for use with QBO Construction Accounting Guide*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

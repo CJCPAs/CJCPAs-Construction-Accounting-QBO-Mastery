@@ -1,8 +1,10 @@
 # Common Mistakes in Construction Bookkeeping
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-After reviewing thousands of construction company books, certain mistakes appear repeatedly. This chapter catalogs the most common errors, explains why they're problematic, and provides actionable fixes.
+Certain mistakes come up again and again in construction company books. This chapter catalogs common errors, explains why they're problematic, and provides actionable fixes. Dollar amounts in the examples are illustrations.
 
 ---
 
@@ -18,16 +20,20 @@ These subscription levels lack essential features:
 - No inventory
 
 **Why It's Critical:**
-Without these features, job costing is impossible. You're flying blind on project profitability.
+Without these features, QBO cannot give you job costing. You're flying blind on project profitability.
 
 **The Fix:**
-Upgrade to QBO Plus (minimum) or QBO Advanced (recommended for construction).
+Upgrade to QBO Plus (minimum) or QBO Advanced. Advanced adds phase budgets, change orders, AIA-style progress billing and a WIP over/under-billing report, included since August/September 2026 ([Intuit update](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/)). Plus allows only 40 classes and locations combined, so use Projects for jobs and classes for divisions or types of work.
 
 **Cost-Benefit:**
 ```
-Monthly cost difference: ~$35-80
-Cost of not knowing a job is losing money: $10,000+
+List price per month (December 2026):
+  Simple Start $38 | Essentials $85 | Plus $140 | Advanced $340
+Upgrade to Plus costs $55 more than Essentials, $102 more than Simple Start
+Compare that with one job that loses money without anyone noticing
 ```
+
+Check current prices at [quickbooks.intuit.com/pricing](https://quickbooks.intuit.com/pricing/).
 
 ---
 
@@ -53,7 +59,7 @@ Actual Job Profitability: $100K (need accrual to see this)
 
 **The Fix:**
 1. Set QBO to Accrual basis for internal reporting
-2. Work with CPA on tax method choice (small contractors may still file cash)
+2. Work with CPA on tax method choice. Many small contractors may still file on the cash method (the average gross receipts limit is $32 million for tax years beginning in 2026, per [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf))
 3. Always run job cost reports on accrual basis
 
 ---
@@ -77,7 +83,7 @@ Jobs named inconsistently:
 Establish and document a naming convention:
 ```
 Recommended: YYYY-###-ClientName-Description
-Example: 2024-015-Johnson-KitchenRemodel
+Example: 2026-015-Johnson-KitchenRemodel
 ```
 
 Train all users. Update existing jobs if practical.
@@ -94,12 +100,12 @@ Projects provide:
 - Single dashboard for all job activity
 - Time tracking association
 - Profitability reports
-- Milestone tracking
+- Estimates and progress invoices grouped by project
 
 Without Projects, you lose these features.
 
 **The Fix:**
-Enable Projects (Settings → Advanced → Projects). Create sub-projects under customers for each job.
+Enable Projects (Settings → Account and settings → Advanced → Projects). Create a project under the customer for each job. Once Projects is on, it cannot be turned off.
 
 ---
 
@@ -124,8 +130,8 @@ Result:
 ```
 
 **The Fix:**
-1. Make Customer field required (train staff)
-2. Run weekly "Transaction List by Customer" filtered for blank customer
+1. Require the Customer/Project field by policy and train staff (QBO does not force it)
+2. Run weekly "Transaction List by Customer" and review the transactions with no customer
 3. Correct any unassigned transactions
 4. Review before month-end close
 
@@ -165,7 +171,7 @@ Customer pays: $90,000
 
 Wrong Way (no retention tracking):
 AR shows: $10,000 outstanding (but it's retention, not delinquent!)
-AP aging looks bad, collection efforts wasted
+AR aging looks bad, collection efforts wasted
 
 Right Way:
 Trade AR: $0 (fully collected)
@@ -176,6 +182,7 @@ Retention AR: $10,000 (separate account, expected at job completion)
 1. Create separate Retention Receivable and Retention Payable accounts
 2. Use negative line item on invoices for retention withheld
 3. Track by project for release at completion
+4. For GAAP statements, retention that still depends on further work or acceptance is part of the net contract asset or liability, not a receivable (see [GAAP Principles](./12-gaap-principles.md#retainage-under-gaap))
 
 ---
 
@@ -291,21 +298,22 @@ You find out when:
 ### Mistake #13: Using Wrong Report Date Range
 
 **The Problem:**
-Running job cost reports for wrong period or all time.
+Using contract-to-date numbers where current-period numbers belong, or the reverse.
 
 **Why It's Critical:**
 ```
-Report: "All Dates"
-Shows: Job A has $500K revenue
+WIP schedule needs CONTRACT-TO-DATE (job inception to today):
+Job A started 3 years ago. Billed to date $500K, this year $50K.
+Run it for "This Year" only and % complete, earned revenue and
+over/under billing are all wrong.
 
-Reality: Job A started 3 years ago
-This Year: $50K revenue
-WIP needs THIS year data, not all time
+Income statement needs the CURRENT PERIOD:
+Current-year revenue = earned to date - earned through prior year-end
 ```
 
 **The Fix:**
 1. Match report period to analysis need
-2. For active jobs: use project start date to current
+2. For WIP: use All Dates (project start to the as-of date), accrual basis
 3. For monthly analysis: use specific month
 4. Document report parameters
 
@@ -381,11 +389,12 @@ Original Budget: $800K cost, $200K profit
 PM doesn't update despite scope changes
 
 Reality:
-Actual cost to complete: $950K
-Actual profit: $50K
+Estimated total cost at completion is now: $950K
+Expected profit is now: $50K
 
-WIP still shows $200K profit because estimate wasn't updated
-→ Financial statements wrong by $150K
+WIP still shows $200K total profit because the estimate wasn't updated
+→ Expected job profit is overstated by $150K, and % complete and earned
+  revenue are overstated every month until it is fixed
 ```
 
 **The Fix:**
@@ -427,10 +436,11 @@ Progress billing submitted late or inconsistently.
 Contract allows billing on 25th of month
 You bill on 10th of next month = 15 days late
 Net 30 payment terms
-Total delay: 45 days extra
+Net 30 runs from the invoice date either way, so cash arrives 15 days later
 
 On $100K billing:
-Lost interest @ 5%: $617
+Interest cost @ 5% for 15 days: $205 ($100,000 × 5% × 15 ÷ 365)
+Repeated every month for a year: about $2,466
 Working capital tied up unnecessarily
 ```
 
@@ -451,13 +461,14 @@ Paying subcontractors before receiving corresponding payment from customer.
 - You're financing the job
 - Cash flow stress
 - Risk if customer doesn't pay
-- No leverage for sub performance
+- Less control if sub paperwork (lien waivers, insurance) is not in hand
 
 **The Fix:**
-1. Align sub payment terms with customer receipt
-2. "Pay when paid" or "pay if paid" clauses
-3. Don't release retention until you receive yours
-4. Monitor cash conversion cycle
+1. Align sub payment terms with expected customer receipt, and bill the owner on time
+2. Have a construction attorney review "pay when paid" or "pay if paid" clauses. Some states will not enforce "pay if paid", and a clause does not override a prompt payment law
+3. Know your payment deadlines. Federal-aid work requires paying subs, and releasing their retainage, within 30 days ([49 CFR 26.29](https://www.ecfr.gov/current/title-49/subtitle-A/part-26/subpart-B/section-26.29)); states set their own, often shorter. Texas public work: 10 days after you are paid
+4. Tie retention release to what the contract and law require. Do not assume you may hold a sub's retention until you receive yours
+5. Monitor cash conversion cycle
 
 ---
 
@@ -471,7 +482,8 @@ No one follows up on unpaid invoices.
 AR Aging Ignored:
 Invoice from 90 days ago: $50,000
 No one noticed → No follow up → Now 180 days
-Collection probability drops 50%+
+The older the invoice gets, the harder it is to collect,
+and lien or bond claim deadlines may pass
 ```
 
 **The Fix:**
@@ -479,7 +491,7 @@ Collection probability drops 50%+
 2. Assign collection responsibility
 3. Call at 30 days overdue
 4. Escalate at 60 days
-5. Consider collection action at 90 days
+5. Consider collection action at 90 days, but check lien and bond claim deadlines from the day work starts; some expire sooner than 90 days
 
 ---
 
@@ -496,7 +508,7 @@ Owner uses business accounts for personal expenses (or vice versa).
 
 **The Fix:**
 1. Strict separation of accounts
-2. All personal expenses through Owner Draw
+2. Pay all personal expenses from a personal account. If one slips through, code it to owner draw/distribution or a due-from-owner account, not a job. Ask your CPA which applies; S corporation owners who work in the business also need reasonable wages
 3. Monthly owner draw review
 4. Educate owner on risks
 
@@ -546,15 +558,15 @@ Rate your company (0-2 points each):
 - [ ] Bonding requirements maintained
 
 **Cash Management**
-- [ ] Bills on time
+- [ ] Customers billed on time
 - [ ] AR aging monitored weekly
 - [ ] Business/personal separate
 
-**Scoring:**
-- 20-26 points: Excellent - fine-tuning only
-- 14-19 points: Good - address gaps
-- 8-13 points: Fair - significant improvement needed
-- 0-7 points: Poor - major overhaul required
+**Scoring (17 items, 34 points maximum):**
+- 28-34 points: Excellent - fine-tuning only
+- 19-27 points: Good - address gaps
+- 10-18 points: Fair - significant improvement needed
+- 0-9 points: Poor - major overhaul required
 
 ---
 

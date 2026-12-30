@@ -4,6 +4,10 @@
 
 Purchase Orders (POs) are critical control documents for construction companies. They authorize spending, set expectations with vendors, and enable verification of bills before payment. This guide covers PO creation, approval workflows, receiving, and three-way matching.
 
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
+
+> **Plan needed:** purchase orders require QBO **Plus or Advanced**.
+
 > ⚠️ **Disclaimer**: This guide is for informational purposes only. Consult with a qualified CPA before implementing. See full [disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).
 
 ---
@@ -78,7 +82,7 @@ Purchase Orders (POs) are critical control documents for construction companies.
 | Transaction Type | Use PO? | Why |
 |-----------------|---------|-----|
 | Materials orders | ✅ Yes | Cost control, receiving verification |
-| Subcontract work | ✅ Yes | Budget control, scope documentation |
+| Subcontract work | ✅ Yes, plus a signed subcontract | Budget control. A PO alone does not cover insurance, retention, indemnity, or change terms |
 | Equipment rental | ✅ Yes | Rate verification, duration tracking |
 | Supplies (misc) | Optional | For amounts over threshold |
 | Utilities | No | Recurring, no receiving |
@@ -106,7 +110,8 @@ Purchase Orders (POs) are critical control documents for construction companies.
 │  ✅ Written authorization chain                                             │
 │  ✅ Verification before payment                                             │
 │                                                                              │
-│  This can positively impact your bonding capacity!                          │
+│  Good controls support your case. Bonding capacity still depends mainly on   │
+│  working capital, equity, and track record.                                  │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -145,8 +150,8 @@ Purchase Orders (POs) are critical control documents for construction companies.
 │                                                                              │
 │  Custom transaction numbers: ON                                              │
 │  └── Allows manual PO numbering                                             │
-│      Recommended format: PO-YYYY-JOB-SEQ                                    │
-│      Example: PO-2024-001-015                                               │
+│      Recommended format: YYYY-JOB-PSEQ                                       │
+│      Example: 2024-001-P01 (year, job, then PO sequence)                     │
 │                                                                              │
 │  Default message on purchase orders:                                         │
 │  └── Enter your standard terms and conditions                               │
@@ -172,6 +177,7 @@ Purchase Orders (POs) are critical control documents for construction companies.
 
 ```
 Navigate: ⚙️ → Custom Fields
+(Plus allows 4 active custom fields per transaction; Advanced allows 12.)
 
 Create fields for Purchase Orders:
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -206,7 +212,7 @@ Create fields for Purchase Orders:
 **Step 1: Start New PO**
 
 ```
-Navigation: + New → Purchase Order
+Navigation: + Create → Purchase Order
 ```
 
 **Step 2: Fill Header Information**
@@ -241,30 +247,34 @@ Navigation: + New → Purchase Order
 ├─────────────┬─────────────────────────┬─────────┬───────────┬───────────────┤
 │ CATEGORY    │ DESCRIPTION             │ QTY     │ RATE      │ AMOUNT        │
 ├─────────────┼─────────────────────────┼─────────┼───────────┼───────────────┤
-│ 50100       │ 2x4x8 SPF #2           │ 500     │ $4.25     │ $2,125.00     │
+│ 51100       │ 2x4x8 SPF #2           │ 500     │ $4.25     │ $2,125.00     │
 │ Materials   │ Studs for framing      │ EA      │           │               │
 ├─────────────┼─────────────────────────┼─────────┼───────────┼───────────────┤
-│ 50100       │ 2x6x12 SPF #2          │ 200     │ $8.50     │ $1,700.00     │
+│ 51100       │ 2x6x12 SPF #2          │ 200     │ $8.50     │ $1,700.00     │
 │ Materials   │ Headers and blocking   │ EA      │           │               │
 ├─────────────┼─────────────────────────┼─────────┼───────────┼───────────────┤
-│ 50100       │ 2x10x16 SPF #2         │ 80      │ $12.00    │ $960.00       │
+│ 51100       │ 2x10x16 SPF #2         │ 80      │ $12.00    │ $960.00       │
 │ Materials   │ Floor joists           │ EA      │           │               │
 ├─────────────┼─────────────────────────┼─────────┼───────────┼───────────────┤
-│ 50100       │ Hardware/Fasteners     │ 1       │ $415.00   │ $415.00       │
+│ 51100       │ Hardware/Fasteners     │ 1       │ $415.00   │ $415.00       │
 │ Materials   │ Nails, hangers, plates │ LOT     │           │               │
 ├─────────────┴─────────────────────────┴─────────┴───────────┴───────────────┤
 │                                                   TOTAL:     $5,200.00      │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+(51100 is Lumber & Framing in the [Chart of Accounts Templates](../templates/09-chart-of-accounts.md). Use your own number.)
+
 **Step 4: Assign Job/Class**
 
 ```
 For each line item:
-Customer/Project: Smith Family Trust
-Class: 2024-001 Smith Residence
+Customer/Project: 2024-001 Smith Residence (project under Smith Family Trust)
+Class: Residential (optional; use for division or type of work, not for jobs)
 
-⚠️ CRITICAL: Assign class to EACH LINE for proper job costing!
+⚠️ CRITICAL: Assign the PROJECT to EACH LINE for proper job costing!
+(Plus allows only 40 classes and locations combined, so classes run out
+if you make one per job.)
 ```
 
 **Step 5: Add Message/Instructions**
@@ -283,10 +293,12 @@ Message displayed on purchase order:
 
 ```
 Options:
-• Save: Creates PO in Open status
+• Save: Creates PO in Open status (this does NOT mean it is approved)
 • Save and Send: Creates PO and emails to vendor
 • Save and Print: Creates PO and generates PDF
 ```
+
+A purchase order is **non-posting**: it does not touch your books until it becomes a bill or expense. Track open POs as *committed cost* when you estimate cost to complete.
 
 ### PO Numbering Best Practices
 
@@ -384,8 +396,10 @@ Options:
 │                                                                              │
 │  WORKFLOW:                                                                   │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  1. PM creates PO in "Draft" (by saving without sending)                    │
-│  2. PM requests approval via email/Slack                                    │
+│  1. PM saves the PO without sending it. QBO still shows it as OPEN,          │
+│     so mark it "NOT APPROVED" in Approved By or the memo                     │
+│  2. PM requests approval in writing (email) from someone ELSE.               │
+│     The person who created the PO should not approve it                      │
 │  3. Approver reviews, checks budget                                         │
 │  4. Approver adds name to "Approved By" field                               │
 │  5. PM sends PO to vendor                                                   │
@@ -406,7 +420,7 @@ Options:
 │  • Waiting for delivery                                                      │
 │  • No bill linked yet                                                        │
 │                                                                              │
-│  STATUS: PARTIALLY RECEIVED                                                  │
+│  STILL OPEN: PARTLY BILLED                                                   │
 │  ────────────────────────                                                    │
 │  • Some items billed                                                         │
 │  • Some items still on order                                                 │
@@ -474,7 +488,7 @@ Scenario: Ordered 500 studs, received 450
 Options:
 1. PARTIAL BILL NOW
    • Create bill for 450 received
-   • PO remains "Partially Received"
+   • PO stays Open for the remaining 50
    • Bill for remaining 50 when delivered
 
 2. WAIT FOR COMPLETE DELIVERY
@@ -515,6 +529,10 @@ Steps:
    c. Negotiate resolution
 4. Document resolution in bill memo
 5. Update PO if price change accepted
+
+⚠️ If a vendor's bank details change at the same time, call the vendor on a
+number you already had on file before paying. Fake bank-change requests are
+a common fraud.
 ```
 
 ---
@@ -542,7 +560,7 @@ Step-by-Step:
 
 ```
 Step-by-Step:
-1. Navigate: + New → Bill
+1. Navigate: + Create → Bill
 2. Select Vendor
 3. QBO prompts: "Add to this bill from..."
 4. Click: "Add" next to the PO
@@ -564,7 +582,7 @@ Step-by-Step:
 │  ┌─────────────────────────────────────────────────────────────────────┐    │
 │  │  Add to this bill from:                                             │    │
 │  │  ┌──────────────────────────────────────────────────────────────┐   │    │
-│  │  │ ✅ PO-2024-001-P01  $5,200.00  03/15/2024  [Add]             │   │    │
+│  │  │ ✅ 2024-001-P01     $5,200.00  03/15/2024  [Add]             │   │    │
 │  │  │    (Smith Residence - Framing Lumber)                        │   │    │
 │  │  └──────────────────────────────────────────────────────────────┘   │    │
 │  └─────────────────────────────────────────────────────────────────────┘    │
@@ -577,16 +595,16 @@ Step-by-Step:
 │  ├─────────────┬──────────────────────┬──────────┬──────────┬─────────┤    │
 │  │ CATEGORY    │ DESCRIPTION          │ QTY      │ RATE     │ AMOUNT  │    │
 │  ├─────────────┼──────────────────────┼──────────┼──────────┼─────────┤    │
-│  │ 50100       │ 2x4x8 SPF #2        │ 500 EA   │ $4.25    │ $2,125  │    │
-│  │ 50100       │ 2x6x12 SPF #2       │ 200 EA   │ $8.50    │ $1,700  │    │
-│  │ 50100       │ 2x10x16 SPF #2      │ 80 EA    │ $12.00   │ $960    │    │
-│  │ 50100       │ Hardware            │ 1 LOT    │ $415.00  │ $415    │    │
+│  │ 51100       │ 2x4x8 SPF #2        │ 500 EA   │ $4.25    │ $2,125  │    │
+│  │ 51100       │ 2x6x12 SPF #2       │ 200 EA   │ $8.50    │ $1,700  │    │
+│  │ 51100       │ 2x10x16 SPF #2      │ 80 EA    │ $12.00   │ $960    │    │
+│  │ 51100       │ Hardware            │ 1 LOT    │ $415.00  │ $415    │    │
 │  ├─────────────┴──────────────────────┴──────────┴──────────┼─────────┤    │
-│  │ Linked to PO: PO-2024-001-P01                    TOTAL: │ $5,200  │    │
+│  │ Linked to PO: 2024-001-P01                       TOTAL: │ $5,200  │    │
 │  └──────────────────────────────────────────────────────────┴─────────┘    │
 │                                                                              │
-│  Customer: Smith Family Trust                                                │
-│  Class: 2024-001 Smith Residence                                            │
+│  Customer/Project: 2024-001 Smith Residence (on every line)                  │
+│  Class: Residential (optional)                                               │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -600,7 +618,7 @@ When you receive partial shipments:
 │                    PARTIAL BILLING WORKFLOW                                  │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  PO-2024-001-P01: 500 studs @ $4.25 = $2,125                                │
+│  PO 2024-001-P01: 500 studs @ $4.25 = $2,125                                │
 │                                                                              │
 │  DELIVERY 1 (03/18): 350 studs received                                      │
 │  ───────────────────────────────────────────────────────────────────────    │
@@ -608,7 +626,7 @@ When you receive partial shipments:
 │  2. Change qty from 500 to 350                                               │
 │  3. Amount auto-calculates: $1,487.50                                        │
 │  4. Save bill                                                                │
-│  5. PO status: "Partially Received" (150 remaining)                          │
+│  5. PO stays Open (150 remaining)                                            │
 │                                                                              │
 │  DELIVERY 2 (03/25): 150 studs received                                      │
 │  ───────────────────────────────────────────────────────────────────────    │
@@ -911,12 +929,14 @@ Solution: Either bill the remainder or reduce PO qty
 **Issue: Need to change PO after bill created**
 
 ```
-You cannot edit a PO after it's been converted to a bill.
+A PO linked to a bill may not update the bill when you change it.
 
 Options:
-1. Void the bill, edit PO, recreate bill
-2. Create a credit memo for the difference
-3. Leave as-is and note discrepancy
+1. If the bill is unpaid and the month is open: correct the bill directly
+2. If the vendor owes you: enter a VENDOR CREDIT for the difference
+   (a credit memo is for customers, not vendors)
+3. If the vendor supplied more: issue a new PO for the added amount
+Do not void or change a bill in a closed period.
 ```
 
 **Issue: Vendor doesn't reference PO on invoice**

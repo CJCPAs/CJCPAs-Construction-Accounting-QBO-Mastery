@@ -1,5 +1,7 @@
 # Connecting Credit Cards in QuickBooks Online
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Credit cards are commonly used in construction for materials, supplies, fuel, and other job-related purchases. Properly connecting and managing credit cards in QBO ensures:
@@ -30,7 +32,7 @@ Credit cards are commonly used in construction for materials, supplies, fuel, an
 
 **HOW:**
 1. Log into QuickBooks Online
-2. Click **Banking** in the left navigation
+2. Go to **All apps** → **Accounting** → **Bank transactions** (older layouts call this **Banking**)
 3. Click **Connect account** or **Add account**
 
 ### Step 2: Search for Your Credit Card Issuer
@@ -50,6 +52,8 @@ Credit cards are commonly used in construction for materials, supplies, fuel, an
 - Wells Fargo
 
 ### Step 3: Enter Your Credentials
+
+Many issuers send you to their own sign-in page to approve access. Check the web address before entering a password.
 
 **HOW:**
 1. Enter your credit card online account username
@@ -128,7 +132,7 @@ Credit cards are commonly used in construction for materials, supplies, fuel, an
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────────────┐
-│  BANKING - Credit Cards                                                              │
+│  BANK TRANSACTIONS - Credit Cards                                                    │
 ├─────────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                      │
 │  Chase Business Card ****4567     Last updated: Today 9:00 AM   Balance: $3,456.78  │
@@ -155,8 +159,9 @@ Credit cards are commonly used in construction for materials, supplies, fuel, an
 |-------------|------|------------|-------------------|
 | **Purchase** | + (adds to balance) | Something you bought | Categorize as expense |
 | **Payment** | - (reduces balance) | Payment you made | Match to bank payment |
-| **Credit/Return** | - (reduces balance) | Refund received | Match to original expense |
-| **Interest/Fee** | + (adds to balance) | Card charges | 70500 Interest Expense |
+| **Credit/Return** | - (reduces balance) | Refund received | Record as a credit card credit to the same account and job as the purchase |
+| **Interest** | + (adds to balance) | Finance charges | 70500 Interest Expense |
+| **Fees** | + (adds to balance) | Annual, late, foreign transaction fees | 63600 Bank Charges |
 
 ---
 
@@ -238,15 +243,11 @@ Credit Card Balance decreases: -$2,000
 
 **HOW:**
 1. Find the credit in the credit card feed
-2. Choose one of these approaches:
+2. If you already entered a **Credit Card Credit** (+ Create → Credit card credit), **Match** the feed line to it
+3. If not, **Add** it to the same category, customer/project and vendor as the original purchase
+4. Date it when the card company posted the credit, even if the purchase was in an earlier month
 
-**Option A: If you find the original purchase:**
-- Match the credit to the original expense
-- Or manually reduce the original expense
-
-**Option B: If original was in prior period:**
-- Categorize as negative expense to same account
-- Assign to same customer/job
+**Do not** edit the original expense down to the net amount. The statement shows two separate lines, and changing the original can break a completed reconciliation. If you already billed the customer for the material, credit the customer too.
 
 ```
 Transaction: HOME DEPOT RETURN  -$125.00
@@ -315,7 +316,7 @@ Many construction companies use fleet fuel cards:
 ### Setting Up Fuel Card in QBO
 
 **HOW:**
-1. Try to connect directly first (Banking → Add account → search for card)
+1. Try to connect directly first (Bank transactions → Link account → search for card)
 2. If not available, create manual Credit Card account:
 
 ```
@@ -327,6 +328,8 @@ For each transaction:
 - Enter as Credit Card Expense
 - OR import from CSV file
 ```
+
+If you pay the fleet card company from a statement, record **either** the individual card charges **or** the vendor's bill, not both.
 
 ### Fuel Card Categorization Tips
 
@@ -395,9 +398,9 @@ Credit card statements are your source of truth. Reconciliation catches:
 | Issue | Cause | Solution |
 |-------|-------|----------|
 | Balance doesn't match | Missing transactions | Check for unrecorded purchases |
-| Duplicate transactions | Entered manually AND via feed | Delete the duplicate |
+| Duplicate transactions | Entered manually AND via feed | Match the feed line to your entry, or undo and exclude the extra line |
 | Payment not showing | Not matched properly | Find and match payment |
-| Wrong starting balance | Prior reconciliation error | May need to adjust opening balance |
+| Wrong starting balance | Prior reconciliation error | Find the previously cleared transaction that was changed, deleted or added, and correct it. Do not force the opening balance |
 
 ---
 
@@ -409,9 +412,9 @@ Credit card statements are your source of truth. Reconciliation catches:
 |-----------|-------------------|----------|--------|
 | Home Depot | HOME DEPOT | 51000 Direct Materials | Home Depot |
 | Lowe's | LOWES | 51000 Direct Materials | Lowe's |
-| Shell Fuel | SHELL | 54300 Fuel - Job | Shell |
+| Shell Fuel | SHELL | 54300 Fuel - Job, or 62200 Fuel - Non-Job (review each time) | Shell |
 | Office Supplies | STAPLES, OFFICE DEPOT | 63100 Office Supplies | (varies) |
-| Amazon | AMAZON, AMZN | 63100 Office Supplies | Amazon |
+| Amazon | AMAZON, AMZN | Vendor only; choose the category each time | Amazon |
 
 **CAUTION with Auto-Rules for Job Costs:**
 - Rules can pre-fill category/vendor
@@ -456,6 +459,8 @@ Credit card statements are your source of truth. Reconciliation catches:
 - Catch errors in categorization
 - Support billable expense claims
 
+A card statement alone usually does not show *what* was bought. Keep the itemized receipt.
+
 **HOW TO ATTACH RECEIPTS IN QBO:**
 1. When categorizing transaction, click **Attachments**
 2. Upload photo or PDF of receipt
@@ -481,13 +486,13 @@ Use QBO Mobile app to:
 
 **Problem:** Payment recorded as expense instead of payment on card
 **Symptom:** Credit card balance never decreases
-**Fix:** Delete incorrect entry, match payment properly
+**Fix:** Undo or delete the incorrect entry (not if it is already reconciled; ask your accountant), then match the payment properly
 
 ### Mistake 3: Mixing Personal and Business
 
 **Problem:** Personal charges on business card
 **Symptom:** Job costs include non-business items
-**Fix:** Categorize personal items to Owner Draw, discuss card policy with team
+**Fix:** Sole proprietors and partnerships: categorize to owner draw/distribution. Corporations: record a receivable from the shareholder and have it repaid, or ask your CPA how to report it. Employees: a receivable to be repaid
 
 ### Mistake 4: Not Assigning to Jobs
 
@@ -499,7 +504,7 @@ Use QBO Mobile app to:
 
 **Problem:** Manual entry AND bank feed entry for same transaction
 **Symptom:** Expenses overstated, reconciliation fails
-**Fix:** Delete duplicate, rely on bank feed going forward
+**Fix:** Match the feed line to the manual entry. If both are already posted, undo the bank feed one and match it
 
 ---
 

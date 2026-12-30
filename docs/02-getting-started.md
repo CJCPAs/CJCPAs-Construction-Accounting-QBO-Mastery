@@ -1,5 +1,7 @@
 # Getting Started with QBO for Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Before diving into job costing and WIP schedules, we need to configure QuickBooks Online with the proper settings for construction accounting. This chapter covers the essential setup that makes everything else possible.
@@ -16,15 +18,23 @@ Before diving into job costing and WIP schedules, we need to configure QuickBook
 | **Location Tracking** | ❌ | ❌ | ✅ | ✅ |
 | **Project Tracking** | ❌ | ❌ | ✅ | ✅ |
 | **Budgets** | ❌ | ❌ | ✅ | ✅ |
-| **Custom Fields** | ❌ | ❌ | Limited | ✅ |
-| **Bill by Customer** | ❌ | ✅ | ✅ | ✅ |
+| **Combined Class + Location Limit** | - | - | 40 | Unlimited |
+| **Chart of Accounts Limit** | Check Intuit | Check Intuit | 250 | Unlimited |
+| **Custom Fields** | Check Intuit | Check Intuit | 4 per transaction | 12 per transaction |
+| **Billable Expenses** | ❌ | ❌ (billable time only) | ✅ | ✅ |
+| **Progress Invoicing** | ✅ | ✅ | ✅ | ✅ |
 | **Inventory** | ❌ | ❌ | ✅ | ✅ |
+| **Phase Budgets, Change Orders, WIP Over/Under Report** | ❌ | ❌ | ❌ | ✅ (since Aug-Sept 2026) |
 
-> **WHY IT MATTERS**: Job costing requires tracking income and expenses by project. Without Class/Location/Project tracking (available only in Plus and Advanced), you cannot generate job-level profitability reports.
+*As of December 2026. Sources: Intuit's [usage limits](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US), [custom fields](https://quickbooks.intuit.com/learn-support/en-us/help-article/customize-forms/add-custom-fields-sales-forms-purchase-orders/L6saJYHdg_US_en_US), [progress invoicing](https://quickbooks.intuit.com/learn-support/en-us/help-article/invoicing/set-send-progress-invoices-quickbooks-online/L0Ymm6WjR_US_en_US), and [Advanced release notes](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/). Intuit support answers disagree on billable expenses in Essentials; most say Plus or Advanced is required. Features and prices change often: confirm on the [pricing page](https://quickbooks.intuit.com/pricing/) before you subscribe.*
+
+> **WHY IT MATTERS**: Job costing requires tracking income and expenses by project. The Projects feature, which produces job-level profitability reports, is available only in Plus and Advanced.
 
 ---
 
 ## Step 1: Enable Essential Features
+
+> **Finding menus:** QuickBooks redesigned its navigation. The old **+ New** button is now **+ Create**, and Projects, Expenses, Sales and Accounting sit under **All apps** or your pinned items. Layouts vary by account, so if a path below does not match your screen, use the search box.
 
 ### Turn On Project Tracking
 
@@ -39,6 +49,8 @@ Before diving into job costing and WIP schedules, we need to configure QuickBook
 - You'll struggle to calculate job profitability
 - Progress billing becomes a manual nightmare
 
+**Before you turn it on:** Intuit's help pages say Projects [cannot be turned off](https://quickbooks.intuit.com/learn-support/en-uk/help-article/manage-projects/set-create-projects-quickbooks-online/L9GAdLMyT_GB_en_GB) once enabled.
+
 ### Turn On Class Tracking
 
 **HOW:**
@@ -49,10 +61,12 @@ Before diving into job costing and WIP schedules, we need to configure QuickBook
 5. Click **Save**, then **Done**
 
 **WHY (The Accounting Reason):** 
-Classes create a parallel tracking dimension. While your Chart of Accounts tracks *what* money is (labor, materials, equipment), Classes track *which job* the money relates to. This enables:
-- Job-level P&L statements
+Classes create a parallel tracking dimension. While your Chart of Accounts tracks *what* money is (labor, materials, equipment), Classes track *which part of the business* it belongs to (commercial vs. residential, new construction vs. service). Projects track *which job*. This enables:
+- P&L by division or type of work
 - Comparison across jobs of the same type
 - Departmental tracking (if you have multiple divisions)
+
+**Do not create a class for every job on Plus.** Plus allows 40 classes and locations *combined*, so a contractor with steady job turnover will hit the limit. Use Projects for jobs and Classes for segments.
 
 **WHY (The Practical Reason):**
 When your bonding company asks "What's your gross profit on commercial projects vs. residential?" you can answer in 2 minutes instead of 2 days.
@@ -94,13 +108,18 @@ When your bonding company asks "What's your gross profit on commercial projects 
 
 > **GAAP Principle**: The **Matching Principle** requires that expenses be recognized in the same period as the revenues they help generate.
 
-| Scenario | Cash Basis | Accrual Basis |
-|----------|------------|---------------|
-| You buy $50K materials in January | January: $50K expense | January: $50K asset (inventory/WIP) |
-| You bill customer $200K in March | March: $200K income | March: $200K income & matched expenses |
-| **Result** | January shows huge loss, March shows huge profit | Both months show accurate profit |
+**Example:** In January you buy, pay for, and install $50K of materials that earn $65K of contract revenue. You bill the $65K in March and collect it in April.
 
-**For Tax Purposes**: You can still file taxes on cash basis (if you qualify), but your internal books should be accrual for accurate job costing.
+| Scenario | Cash Basis | Accrual Basis (with WIP adjustment) |
+|----------|------------|---------------|
+| January: materials bought and installed | $50K expense, no income: $50K loss | $50K cost, $65K revenue: $15K profit, plus a $65K contract asset (under-billing) |
+| March: customer billed $65K | Nothing recorded | Contract asset becomes accounts receivable; no new revenue |
+| April: customer pays $65K | $65K income | Receivable becomes cash; no new revenue |
+| **Result** | January shows a loss, April shows a big profit | January shows the $15K actually earned |
+
+> Setting QBO to "Accrual" records revenue when you *invoice*. It does not measure progress for you. You still need the monthly [WIP adjustment](./tutorials/04-wip-schedules.md) to report revenue as it is earned.
+
+**For Tax Purposes**: You may still file taxes on the cash basis if you qualify. For 2026 tax years the gross receipts test is an average of $32 million or less over the three prior tax years ($33 million for 2027), per [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) and [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf). Changing methods normally requires IRS consent, so talk to your CPA first. Your internal books should be accrual for accurate job costing.
 
 ---
 
@@ -116,9 +135,9 @@ Establish a consistent naming convention **before** creating projects. This deci
 ```
 
 **Examples:**
-- `2024-001-SmithResidence-Kitchen-Remodel`
-- `2024-002-ABCCorp-Office-Buildout`
-- `2024-003-Johnson-NewConstruction`
+- `2026-001-SmithResidence-Kitchen-Remodel`
+- `2026-002-ABCCorp-Office-Buildout`
+- `2026-003-Johnson-NewConstruction`
 
 **WHY THIS FORMAT:**
 1. **Year prefix**: Jobs sort chronologically
@@ -129,7 +148,7 @@ Establish a consistent naming convention **before** creating projects. This deci
 ### Creating Your First Project
 
 **HOW:**
-1. Go to **Projects** (left navigation)
+1. Go to **Projects** (under **All apps** or your pinned items)
 2. Click **Start a project** (or **+ New project** if you have existing projects)
 3. Fill in:
    - **Project name**: Use your naming convention
@@ -163,19 +182,18 @@ Establish a consistent naming convention **before** creating projects. This deci
       │   (Job)   │   │   (Job)   │   │   (Job)   │
       └─────┬─────┘   └─────┬─────┘   └─────┬─────┘
             │               │               │
-    ┌───────┼───────┐       │         ┌─────┴─────┐
-    │       │       │       │         │           │
-┌───▼──┐┌───▼──┐┌───▼──┐┌───▼──┐ ┌────▼───┐ ┌────▼───┐
-│Sub-  ││Sub-  ││Sub-  ││ All  │ │Phase 1 │ │Phase 2 │
-│Project││Project││Project││Trans │ │(Optional││(Optional│
-│ 1    ││ 2    ││ 3    ││      │ │  Sub)  │ │  Sub)  │
-└──────┘└──────┘└──────┘└──────┘ └────────┘ └────────┘
+            ▼               ▼               ▼
+     Transactions tagged to the project: estimates, invoices,
+     bills, expenses, time. Break down phases with
+     products/services (and, in Advanced, project phases).
 ```
 
-**KEY INSIGHT:** QBO uses "Sub-customers" and "Sub-projects" for hierarchy. For construction:
+**KEY INSIGHT:** A QBO project sits under a customer. For construction:
 - **Customer** = The legal entity paying you (homeowner, GC, developer)
 - **Project** = The specific job/contract
-- **Sub-project** = Phases or cost divisions within a job (optional)
+- **Phases or cost codes** = Products/services on each line, or [project phases](https://quickbooks.intuit.com/learn-support/en-us/help-article/job-estimates/group-line-items-project-phases-estimates-invoices/L6WVkBBbz_US_en_US) in Advanced
+
+**No sub-projects (yet):** Intuit's help text says [projects can't be nested](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-product-orders/move-jobs-quickbooks-desktop-quickbooks-online/L2p7mSa2r_US_en_US). Multi-level job structures for Advanced were in beta in [November 2026](https://quickbooks.intuit.com/r/product-update/whats-new-quickbooks-online-november-2026/). If you need separate P&Ls for phases, create separate projects with a shared name prefix.
 
 ---
 
@@ -190,8 +208,10 @@ Every time you create an invoice or bill, you select a Product/Service. This det
 
 ### Essential Service Items to Create
 
+Account numbers below follow the [Chart of Accounts template](./templates/09-chart-of-accounts.md). A single item can carry both an income and an expense account, if you prefer one item for each cost type.
+
 **HOW:**
-1. Go to **Settings ⚙️** → **Products and Services**
+1. Go to **Settings ⚙️** → **Products and Services** (or search "Products and services")
 2. Click **New** → **Service** (for most construction items)
 3. Fill in details for each item below
 
@@ -199,23 +219,23 @@ Every time you create an invoice or bill, you select a Product/Service. This det
 
 | Name | Income Account | Description |
 |------|----------------|-------------|
-| Labor - General | 40000 Labor Income | Billable labor hours |
-| Labor - Overtime | 40000 Labor Income | OT labor at premium rate |
-| Materials | 40100 Materials Income | Pass-through materials |
-| Materials - Markup | 40100 Materials Income | Materials with markup |
-| Subcontractor | 40200 Subcontractor Income | Sub work billed to customer |
-| Equipment Rental | 40300 Equipment Income | Equipment charges to customer |
-| Permits & Fees | 40400 Other Income | Reimbursable permits |
-| Change Order | 40500 Change Order Income | Approved changes |
+| Labor - General | 40100 Labor Revenue | Billable labor hours |
+| Labor - Overtime | 40100 Labor Revenue | OT labor at premium rate |
+| Materials | 40200 Materials Revenue | Pass-through materials |
+| Materials - Markup | 40200 Materials Revenue | Materials with markup |
+| Subcontractor | 40300 Subcontractor Revenue | Sub work billed to customer |
+| Equipment Rental | 40400 Equipment Revenue | Equipment charges to customer |
+| Permits & Fees | 40500 Other Contract Revenue | Reimbursable permits |
+| Change Order | 40600 Change Order Revenue | Approved changes |
 
 **Expense Items (for Bills):**
 
 | Name | Expense Account | Description |
 |------|-----------------|-------------|
-| Materials Purchase | 50000 Materials Cost | Direct material costs |
-| Subcontractor Cost | 50100 Subcontractor Cost | Sub invoices |
-| Equipment Rental Exp | 50200 Equipment Cost | Rented equipment |
-| Permits Expense | 50300 Permits & Fees | Permit costs |
+| Materials Purchase | 51000 Direct Materials | Direct material costs |
+| Subcontractor Cost | 52000 Subcontractors | Sub invoices |
+| Equipment Rental Exp | 54200 Equipment - Rental | Rented equipment |
+| Permits Expense | 55100 Permits & Fees | Permit costs |
 
 **WHY MATCHING ITEMS MATTER:**
 
@@ -278,6 +298,8 @@ Payment terms: Net 30. Retention of 10% will be held until
 project completion and release of lien waivers.
 ```
 
+Use the rate and release terms in your signed contract; an invoice footer does not create a right to withhold or collect. Many states cap retainage. For example, secondary sources report a 5% cap on most *private* California contracts entered into from January 1, 2026 (SB 61). Check your state's statute.
+
 ---
 
 ## Step 8: Initial Data Entry Strategy
@@ -296,15 +318,18 @@ Start fresh! Don't try to import years of old data. Instead:
 - [ ] Customer list with open balances
 - [ ] Vendor list with open balances  
 - [ ] Active project list with:
-  - Contract value
+  - Contract value (original plus approved change orders)
+  - Estimated total cost (needed for % complete)
   - Costs incurred to date
   - Billings to date
-  - Retention held
+  - Retention held (receivable and payable)
 
 **Don't Migrate:**
 - Closed projects (unless needed for warranty tracking)
 - Transaction-level detail from old system
-- Old invoices (enter as opening balances instead)
+- Old *paid* invoices (enter each open invoice and bill individually so aging works)
+
+Keep read-only access or a full backup of the old system. You will need the detail for tax, audit, warranty and lien questions.
 
 ---
 
@@ -314,7 +339,7 @@ Before proceeding to Job Costing Setup, verify:
 
 - [ ] QBO Plus or Advanced subscription active
 - [ ] Projects feature enabled
-- [ ] Class tracking enabled  
+- [ ] Class tracking enabled (segments, not one class per job)
 - [ ] Accrual accounting method set
 - [ ] Fiscal year configured
 - [ ] Naming convention documented

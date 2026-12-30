@@ -1,8 +1,10 @@
 # Daily & Weekly Operational Checklists
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Consistent daily and weekly routines are the foundation of accurate construction accounting. These checklists ensure nothing falls through the cracks and keep your books in real-time condition.
+Consistent daily and weekly routines are the foundation of accurate construction accounting. These checklists ensure nothing falls through the cracks and keep your books current.
 
 This guide provides detailed checklists for:
 - **Daily tasks** (15-30 minutes)
@@ -31,7 +33,7 @@ This guide provides detailed checklists for:
 │  │ □ Categorize/match operating account transactions                        │   │
 │  │ □ Categorize/match payroll account transactions                          │   │
 │  │ □ Categorize/match credit card transactions                              │   │
-│  │ □ Assign job/class to all job-related expenses                           │   │
+│  │ □ Assign project to all job-related expenses                             │   │
 │  │ □ Flag any unusual transactions for review                               │   │
 │  │ □ Note any transactions needing receipts: ________________________       │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
@@ -41,7 +43,7 @@ This guide provides detailed checklists for:
 │  │ □ Check mail for incoming invoices                                       │   │
 │  │ □ Collect emailed invoices from AP inbox                                 │   │
 │  │ □ Enter new vendor bills in QBO (# entered: ____)                        │   │
-│  │ □ Verify job/class coding on all new bills                               │   │
+│  │ □ Verify project coding on all new bills                                 │   │
 │  │ □ Attach invoice images to QBO transactions                              │   │
 │  │ □ Route bills needing approval to appropriate person                     │   │
 │  │ □ Check for bills due this week: ________________________                │   │
@@ -92,9 +94,9 @@ This guide provides detailed checklists for:
 **HOW:**
 
 1. Log into QBO
-2. Go to **Banking** (or **Transactions** → **Banking**)
+2. Go to **All apps** → **Accounting** → **Bank transactions** (older menus: **Banking** or **Transactions**)
 3. Check each connected account:
-   - Look for green "For Review" count
+   - Look for the "For Review" or "Pending" count
    - Work through each transaction
 
 **For Each Transaction:**
@@ -104,10 +106,12 @@ This guide provides detailed checklists for:
 | **Match** | Transaction already recorded (payment, transfer) |
 | **Add** | New transaction needing categorization |
 | **Transfer** | Money moving between accounts |
-| **Exclude** | Duplicate or personal transaction |
+| **Exclude** | A bank line that downloaded twice, or that you already recorded and cannot match |
+
+**Do not exclude personal spending from a business account.** The money really left the bank, so excluding it breaks the reconciliation. Record it as owner draw, or as a receivable from the shareholder or employee.
 
 **Construction-Specific:**
-- Always assign **Class/Project** to job costs
+- Always assign the **Project** to job costs (add a class if you use classes for segments)
 - Use consistent vendor names
 - Split transactions hitting multiple jobs
 
@@ -115,7 +119,7 @@ This guide provides detailed checklists for:
 
 **HOW:**
 
-1. Go to **+ New** → **Bill**
+1. Go to **+ Create** → **Bill**
 2. Select **Vendor**
 3. Enter **Bill Date** and **Due Date**
 4. Enter line items with:
@@ -136,11 +140,11 @@ This guide provides detailed checklists for:
 
 **HOW:**
 
-1. Go to **+ New** → **Receive Payment**
+1. Go to **+ Create** → **Receive Payment**
 2. Select **Customer**
 3. Enter **Payment Date** and **Amount**
 4. Select invoices being paid
-5. Choose **Deposit to** account (Undeposited Funds or bank)
+5. Choose **Deposit to** account (Undeposited Funds, also shown as Payments to deposit, or the bank)
 6. Save
 
 **For Partial Payments:**
@@ -152,7 +156,7 @@ This guide provides detailed checklists for:
 
 **HOW:**
 
-1. Go to **+ New** → **Bank Deposit**
+1. Go to **+ Create** → **Bank Deposit**
 2. Select payments to include in deposit
 3. Verify total matches bank deposit slip
 4. Select account and date
@@ -178,8 +182,9 @@ This guide provides detailed checklists for:
 │  │ □ Over 30 days: $_____________                                           │   │
 │  │ □ Over 60 days: $_____________                                           │   │
 │  │ □ Over 90 days: $_____________                                           │   │
+│  │ □ Check lien/bond notice deadlines on slow-paying jobs                   │   │
 │  │ □ Send statements to past-due customers                                  │   │
-│  │ □ Make collection calls for 60+ day balances                             │   │
+│  │ □ Make collection calls as soon as invoices are past due                 │   │
 │  │ □ Document collection efforts: _____________________________________     │   │
 │  │ □ Review retention receivable status                                     │   │
 │  │ □ Identify invoices ready to bill (work completed)                       │   │
@@ -191,6 +196,7 @@ This guide provides detailed checklists for:
 │  │ □ Total AP Outstanding: $_____________                                   │   │
 │  │ □ Prepare payment run list for approval                                  │   │
 │  │ □ Verify all bills have proper approval                                  │   │
+│  │ □ Call back (known number) to confirm any changed bank details           │   │
 │  │ □ Check for early payment discounts available                            │   │
 │  │ □ Match payments to cash availability                                    │   │
 │  │ □ Process approved payments (checks, ACH)                                │   │
@@ -201,10 +207,10 @@ This guide provides detailed checklists for:
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
 │  │ □ All time sheets collected and reviewed                                 │   │
 │  │ □ Time coded to correct jobs/cost codes                                  │   │
-│  │ □ Overtime calculated correctly                                          │   │
+│  │ □ Overtime calculated correctly (federal: over 40 hrs; states vary)      │   │
 │  │ □ Payroll submitted/processed                                            │   │
 │  │ □ Payroll journal entry recorded in QBO                                  │   │
-│  │ □ Payroll taxes funded (if applicable)                                   │   │
+│  │ □ Payroll taxes deposited or funded ON TIME (never borrow these)         │   │
 │  │ □ Compare labor hours to budget by job                                   │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
@@ -221,7 +227,7 @@ This guide provides detailed checklists for:
 │  ┌──────────────────────────────────────────────────────────────────────────┐   │
 │  │ □ W-9s on file for all active subs? Yes / No                             │   │
 │  │ □ Insurance certificates current for active subs? Yes / No               │   │
-│  │ □ Lien waivers collected for payments made: Yes / No                     │   │
+│  │ □ Lien waivers exchanged with each payment: Yes / No                     │   │
 │  │ □ Subs with expiring insurance this month: _________________________     │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
@@ -420,7 +426,7 @@ This guide provides detailed checklists for:
 │  │ □ Total AP outstanding: $_____________                                   │   │
 │  │ □ Payment run approved: $_____________                                   │   │
 │  │ □ Any payments to hold/defer? _____________________________________      │   │
-│  │ □ Subcontractor payments aligned with collections? Yes / No              │   │
+│  │ □ Sub payments within contract and prompt-pay limits? Yes / No           │   │
 │  └──────────────────────────────────────────────────────────────────────────┘   │
 │                                                                                  │
 │  JOB PROFITABILITY                                                               │
@@ -595,7 +601,7 @@ This guide provides detailed checklists for:
 │  │   □ _________________________ Call by: _________                         │   │
 │  │   □ _________________________ Call by: _________                         │   │
 │  │                                                                          │   │
-│  │ Payments to hold/delay (if needed):                                      │   │
+│  │ Payments to hold/delay (never payroll or payroll taxes):                 │   │
 │  │   □ _________________________ Delay until: _________                     │   │
 │  │   □ _________________________ Delay until: _________                     │   │
 │  │                                                                          │   │
@@ -607,6 +613,10 @@ This guide provides detailed checklists for:
 │                                                                                  │
 └─────────────────────────────────────────────────────────────────────────────────┘
 ```
+
+---
+
+**Before delaying anyone:** withheld payroll taxes are trust funds, and owners and check signers can be [held personally liable](https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes-and-the-trust-fund-recovery-penalty-tfrp) for them. State prompt payment and construction trust fund laws may also limit how long you can hold a subcontractor's or supplier's money.
 
 ---
 
@@ -638,15 +648,16 @@ This guide provides detailed checklists for:
 
 ### 5. Accountability
 
+- Separate duties where you can: the person who enters bills should not also approve payments and reconcile the bank. In a small office, the owner should open the bank statement and review cleared checks and payees every month
 - Assign specific people to each checklist
 - Review completion in weekly meetings
 - Address chronic incomplete items
 
 ---
 
-## Downloadable Templates
+## Using These Checklists
 
-All checklists are available in editable format:
+There are no separate download files. Copy the checklist you need from this page into Word, Excel, or your task app and edit it:
 
 - **Daily Bookkeeper Checklist** - Print one per day or use digitally
 - **Weekly Bookkeeper Checklist** - Friday or Monday completion

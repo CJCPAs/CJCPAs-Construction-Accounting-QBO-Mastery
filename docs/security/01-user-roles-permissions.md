@@ -33,7 +33,7 @@ Proper user access controls are essential for protecting your financial data, ma
 │  FRAUD PREVENTION:                                                           │
 │  ─────────────────                                                           │
 │  • Limit who can write checks                                               │
-│  • Control who can create vendors (ghost employee schemes)                  │
+│  • Control who can create vendors (fake vendor schemes)                     │
 │  • Restrict who can modify transactions                                     │
 │  • Prevent unauthorized disbursements                                       │
 │                                                                              │
@@ -74,6 +74,14 @@ Proper user access controls are essential for protecting your financial data, ma
 │                                                                              │
 │  Prevention: Separate vendor creation from bill payment                     │
 │             Owner/manager approves new vendors                              │
+│             Collect a W-9 and check the business before the first payment   │
+│                                                                             │
+│  SCENARIO 1B: Changed Bank Details (payment fraud by email)                 │
+│  ─────────────────────────────────────────────────────────────────────────  │
+│  Someone posing as a real vendor emails "new" bank details                  │
+│                                                                             │
+│  Prevention: Call the vendor at a number you ALREADY have on file, never    │
+│             the one in the email. A second person approves the change       │
 │                                                                              │
 │  SCENARIO 2: Check Diversion                                                 │
 │  ──────────────────────────                                                  │
@@ -106,7 +114,7 @@ Proper user access controls are essential for protecting your financial data, ma
 │                    QBO USER TYPES                                            │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  1. MASTER ADMIN (Primary Admin)                                             │
+│  1. PRIMARY ADMIN (formerly called Master Admin)                            │
 │     ────────────────────────────                                             │
 │     • Full access to everything                                              │
 │     • Can manage all users                                                   │
@@ -118,8 +126,7 @@ Proper user access controls are essential for protecting your financial data, ma
 │     ─────────────                                                            │
 │     • Full access to QBO features                                           │
 │     • Can add/remove standard users                                         │
-│     • Cannot manage billing                                                  │
-│     • Cannot remove Master Admin                                            │
+│     • Cannot remove the Primary Admin                                       │
 │     • Usually: CFO, Controller, Office Manager                              │
 │                                                                              │
 │  3. STANDARD USER                                                            │
@@ -127,15 +134,15 @@ Proper user access controls are essential for protecting your financial data, ma
 │     • Access controlled by admin                                            │
 │     • Multiple access levels available:                                     │
 │       - All access                                                          │
-│       - Limited access (customizable)                                       │
-│       - Custom access (QBO Advanced)                                        │
+│       - Limited access (customers, vendors, or both)                        │
+│       - Preset and custom roles (QBO Advanced)                              │
 │     • Most employees                                                         │
 │                                                                              │
 │  4. REPORTS ONLY                                                             │
 │     ────────────                                                             │
-│     • Can only view reports                                                  │
+│     • Can only view reports                                                 │
 │     • Cannot enter/modify transactions                                      │
-│     • Usually: Project Managers, Estimators                                 │
+│     • Caution: can see company-wide financial reports, not just one job     │
 │                                                                              │
 │  5. TIME TRACKING ONLY                                                       │
 │     ──────────────────                                                       │
@@ -147,7 +154,7 @@ Proper user access controls are essential for protecting your financial data, ma
 │     ─────────────────────────                                                │
 │     • Free user slot for accountant                                          │
 │     • Full access                                                            │
-│     • Can invite other accountants                                          │
+│     • Your firm manages which of its staff have access                      │
 │     • Your CPA firm                                                          │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -167,10 +174,14 @@ Proper user access controls are essential for protecting your financial data, ma
 │  Plus              │ 5              │ 2                │ Unlimited (free)  │
 │  Advanced          │ 25             │ 3                │ Unlimited (free)  │
 │                                                                              │
-│  Additional users can be purchased for most plans                           │
+│  Need more billable users? Upgrade the plan. 25 is the Advanced maximum.    │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Limits as of December 2026. Reports-only and time-only users are generally not counted, but Intuit's help pages are not consistent on this, so confirm before you budget seats ([Intuit: user roles and access rights](https://quickbooks.intuit.com/learn-support/en-us/help-article/access-permissions/user-roles-access-rights-quickbooks-online/L66POfRrI_US_en_US)).
+
+> **Read this if you are on Simple Start, Essentials or Plus.** The fine-grained restrictions in this guide ("no check writing," "no vendor creation," "prepare only") need custom roles, which only QBO **Advanced** has. Intuit's help page says a standard user with limited vendor access **can** add, edit and delete vendors, enter bills, pay bills, and write and print checks. On those plans, put the control at the bank (dual approval, Positive Pay) and have the owner review bank statements and new vendors. See [Small Company Workarounds](#small-company-workarounds).
 
 ---
 
@@ -185,7 +196,7 @@ Proper user access controls are essential for protecting your financial data, ma
 │                                                                              │
 │  OWNER/PRINCIPAL                                                             │
 │  ───────────────                                                             │
-│  User Type: Master Admin                                                     │
+│  User Type: Primary Admin                                                   │
 │  Access: Full                                                                │
 │  Responsibilities:                                                           │
 │  • Ultimate oversight                                                        │
@@ -200,13 +211,14 @@ Proper user access controls are essential for protecting your financial data, ma
 │  Responsibilities:                                                           │
 │  • Day-to-day financial oversight                                           │
 │  • Month-end close                                                           │
-│  • Bank reconciliations                                                      │
+│  • Review of bank reconciliations (see Separation of Duties)                │
 │  • Financial reporting                                                       │
 │  • User management                                                           │
 │                                                                              │
 │  BOOKKEEPER/AP CLERK                                                         │
 │  ──────────────────                                                          │
-│  User Type: Standard User (Limited)                                          │
+│  User Type: Custom role (QBO Advanced). On Plus, use Limited - Vendors      │
+│  plus bank-level controls, because that role can pay bills                  │
 │  Access: Bills, Expenses, Vendor management                                 │
 │  Restrictions: No check writing, no vendor creation                         │
 │  Responsibilities:                                                           │
@@ -222,7 +234,7 @@ Proper user access controls are essential for protecting your financial data, ma
 │  Restrictions: No AP access, no bank access                                 │
 │  Responsibilities:                                                           │
 │  • Create and send invoices                                                 │
-│  • Record customer payments                                                 │
+│  • Match receipts to invoices (someone else deposits and records cash)      │
 │  • Track AR aging                                                            │
 │  • Customer collections                                                      │
 │                                                                              │
@@ -232,7 +244,7 @@ Proper user access controls are essential for protecting your financial data, ma
 │  Access: Reports, Time entry, maybe Job costs                               │
 │  Restrictions: No transaction entry, no modifications                       │
 │  Responsibilities:                                                           │
-│  • View job profitability                                                   │
+│  • View job profitability (reports show company-wide numbers too)           │
 │  • Approve time entries                                                      │
 │  • Review budgets                                                            │
 │  • Cost monitoring                                                           │
@@ -248,7 +260,8 @@ Proper user access controls are essential for protecting your financial data, ma
 │                                                                              │
 │  FIELD SUPERVISOR                                                            │
 │  ────────────────                                                            │
-│  User Type: Time Tracking Only                                               │
+│  User Type: Time Tracking Only (confirm it allows entering crew time;       │
+│  a time tracking app may be needed)                                         │
 │  Access: Time entry only                                                     │
 │  Responsibilities:                                                           │
 │  • Enter crew time                                                           │
@@ -291,13 +304,15 @@ Proper user access controls are essential for protecting your financial data, ma
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+The controller above can create vendors, pay bills and reconcile. That is too much for one person. Have the owner or an outside bookkeeper reconcile the bank, or have the owner approve every payment at the bank and review the statement and reconciliation each month.
+
 ---
 
 ## Setting Up Users
 
 ### Step-by-Step: Add a New User
 
-**Navigation: ⚙️ Gear → Manage Users → Add User**
+**Navigation: ⚙️ Gear → Manage users → Add user** (option names change; match the closest)
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -364,10 +379,11 @@ Proper user access controls are essential for protecting your financial data, ma
 │  Time Tracking:            Full access                                       │
 │  Reports:                  Full access                                       │
 │                                                                              │
-│  Additional restrictions (if using QBO Advanced):                            │
+│  Additional restrictions (REQUIRES a custom role in QBO Advanced):          │
 │  • Cannot write checks (prepare only)                                       │
 │  • Cannot create new vendors                                                │
 │  • Cannot void/delete transactions                                          │
+│  Without Advanced, this user CAN do all three.                              │
 │                                                                              │
 │  AR CLERK CONFIGURATION:                                                     │
 │  ───────────────────────                                                     │
@@ -423,7 +439,7 @@ Proper user access controls are essential for protecting your financial data, ma
 
 ### Custom Role Builder
 
-QBO Advanced allows creating custom roles with granular permissions:
+QBO Advanced allows creating custom roles with granular permissions, including bill approval workflows. The lists below show what to aim for. Permission names and detail differ on screen ([Intuit: add and manage custom roles](https://quickbooks.intuit.com/learn-support/en-us/help-article/access-permissions/add-manage-custom-roles-quickbooks-online-advanced/L8Ugph7xl_US_en_US)).
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
@@ -451,7 +467,7 @@ QBO Advanced allows creating custom roles with granular permissions:
 │  VENDORS                                                                     │
 │  ☑️ View vendors                                                             │
 │  ☐ Create vendors (manager creates)                                         │
-│  ☑️ Edit vendor info                                                        │
+│  ☐ Edit vendor info (bank or address changes need a second person)          │
 │  ☐ Delete vendors                                                            │
 │                                                                              │
 │  BANKING                                                                     │
@@ -503,7 +519,7 @@ QBO Advanced allows creating custom roles with granular permissions:
 │  ☑️ View/create/edit invoices                                               │
 │  ☑️ View/create/edit estimates                                              │
 │  ☑️ View customers                                                           │
-│  ☑️ Record payments received                                                │
+│  ☐ Record payments received (someone else records cash)                     │
 │  ☑️ AR reports                                                               │
 │  ☐ Bank deposits                                                             │
 │  ☐ Vendors/AP                                                                │
@@ -540,7 +556,7 @@ Navigation: ⚙️ Gear → Audit Log
 │  03/15 2:45p │ M. Johnson │ Edited   │ Bill #4521 - changed amount          │
 │  03/15 3:00p │ J. Smith   │ Created  │ Bill Payment - Check #1542           │
 │  03/15 3:15p │ Admin      │ Deleted  │ Expense - Fuel purchase              │
-│  03/16 9:00a │ J. Smith   │ Login    │ Sign in from 192.168.1.100           │
+│  03/16 9:00a │ J. Smith   │ Login    │ Signed in                            │
 │                                                                              │
 │  FILTERING:                                                                  │
 │  ──────────                                                                  │
@@ -551,6 +567,8 @@ Navigation: ⚙️ Gear → Audit Log
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Intuit's help pages say audit log events are available for **two years** ([Intuit](https://quickbooks.intuit.com/learn-support/en-ca/help-article/audit-log/use-audit-log-quickbooks-online/L2WoVnW6I_CA_en_CA)). Save a copy at each year-end if you may need it longer.
 
 ### Using Audit Log for Controls
 
@@ -583,7 +601,7 @@ Navigation: ⚙️ Gear → Audit Log
 │  ⚠️ Vendor address/bank changes before payment                              │
 │  ⚠️ Large transactions by unauthorized users                                │
 │  ⚠️ Activity during unusual hours                                           │
-│  ⚠️ Multiple failed login attempts                                          │
+│  ⚠️ Sign-ins by former employees or unknown users                           │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -595,26 +613,26 @@ Navigation: ⚙️ Gear → Audit Log
 │                    CLOSE THE BOOKS                                           │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  Navigation: ⚙️ → Account and Settings → Advanced → Accounting             │
+│  Navigation: ⚙️ → Account and settings → Advanced → Accounting              │
 │                                                                              │
 │  Close the books: ON ✅                                                     │
 │                                                                              │
-│  Closing date: [12/31/2023]                                                 │
-│  └── Transactions before this date are protected                            │
+│  Closing date: [12/31/2025]                                                 │
+│  └── Transactions on or before this date are protected                      │
 │                                                                              │
 │  Allow changes after viewing a warning: ○                                   │
 │  Allow changes after entering password: ●                                   │
 │  └── RECOMMENDED: Require password                                          │
 │                                                                              │
 │  Password: [Set a strong password]                                          │
-│  └── Only share with Controller/CPA                                         │
+│  └── Only share with Controller/CPA. An admin can still change it           │
 │                                                                              │
 │  WHAT THIS DOES:                                                             │
 │  ────────────────                                                            │
 │  • Prevents accidental changes to prior periods                             │
 │  • Protects filed tax periods                                               │
-│  • Creates audit trail for any changes                                      │
-│  • Satisfies auditor requirements                                           │
+│  • Changes to closed periods can be traced                                  │
+│  • Supports what auditors look for (it is one control, not the whole test)  │
 │                                                                              │
 │  WHEN TO UPDATE CLOSING DATE:                                                │
 │  ─────────────────────────────                                               │
@@ -638,17 +656,17 @@ Navigation: ⚙️ Gear → Audit Log
 │                                                                              │
 │  1. STRONG PASSWORDS                                                         │
 │     ────────────────                                                         │
-│     • Minimum 12 characters                                                  │
-│     • Mix of upper, lower, numbers, symbols                                 │
-│     • Unique (not used elsewhere)                                           │
-│     • Changed regularly (quarterly)                                          │
+│     • Long: 15 or more characters, such as a passphrase                     │
+│     • Unique (not used elsewhere); use a password manager                   │
+│     • Change it at once if it may be exposed. Routine quarterly changes     │
+│       are no longer recommended                                             │
 │                                                                              │
 │  2. TWO-FACTOR AUTHENTICATION (2FA)                                          │
 │     ──────────────────────────────                                           │
 │     • Enable for ALL users                                                   │
-│     • Required by QBO for admins                                            │
-│     • Use authenticator app (not SMS)                                       │
-│     • Navigation: ⚙️ → Account and Settings → Security                     │
+│     • Do not wait for Intuit to require it                                  │
+│     • Use an authenticator app or passkey where offered (not SMS)           │
+│     • Set in each user's own Intuit Account → Sign in & security            │
 │                                                                              │
 │  3. INDIVIDUAL ACCOUNTS                                                      │
 │     ───────────────────                                                      │
@@ -677,6 +695,8 @@ Navigation: ⚙️ Gear → Audit Log
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+Password advice follows the direction of [NIST SP 800-63B-4](https://csrc.nist.gov/pubs/sp/800/63/b/4/final) (July 2025), which moves away from forced complexity and routine changes.
+
 ### Termination Checklist
 
 ```
@@ -687,7 +707,7 @@ Navigation: ⚙️ Gear → Audit Log
 │  IMMEDIATELY upon termination:                                               │
 │                                                                              │
 │  □ Remove QBO access                                                         │
-│    ⚙️ → Manage Users → [User] → Delete                                     │
+│     ⚙️ → Manage users → [User] → Delete (their past entries remain)         │
 │                                                                              │
 │  □ Remove access to all integrated apps                                     │
 │    (Time tracking, project management, etc.)                                │
@@ -731,7 +751,7 @@ Navigation: ⚙️ Gear → Audit Log
 │     • Person who creates vendors ≠ Person who pays vendors                  │
 │     • Prevents creation of fake vendors for payment                         │
 │                                                                              │
-│     WHO CREATES VENDORS: Controller or Office Manager                       │
+│     WHO CREATES VENDORS: Office Manager or Owner (not whoever pays)         │
 │     WHO ENTERS BILLS: AP Clerk                                              │
 │     WHO PAYS BILLS: Controller (with owner approval > threshold)            │
 │                                                                              │
@@ -750,7 +770,7 @@ Navigation: ⚙️ Gear → Audit Log
 │     • Reconciler can detect unauthorized transactions                       │
 │                                                                              │
 │     WHO ENTERS TRANSACTIONS: AP/AR Clerks                                   │
-│     WHO RECONCILES: Controller (or Owner)                                   │
+│     WHO RECONCILES: Owner or outside bookkeeper (not whoever pays bills)    │
 │                                                                              │
 │  4. PAYROLL vs HR                                                            │
 │     ─────────────                                                            │
@@ -783,7 +803,7 @@ Navigation: ⚙️ Gear → Audit Log
 │  2. EXTERNAL REVIEW                                                          │
 │     • CPA performs monthly review                                           │
 │     • External bookkeeper handles reconciliation                            │
-│     • Periodic surprise audits                                              │
+│     • Periodic unannounced checks                                           │
 │                                                                              │
 │  3. TRANSACTION LIMITS                                                       │
 │     • Bank limits on ACH/wire without approval                              │
@@ -814,12 +834,12 @@ Navigation: ⚙️ Gear → Audit Log
 │                                                                              │
 │  MANAGE USERS: ⚙️ → Manage Users                                            │
 │  AUDIT LOG: ⚙️ → Audit Log                                                  │
-│  CLOSE BOOKS: ⚙️ → Account Settings → Advanced → Accounting                │
+│  CLOSE BOOKS: ⚙️ → Account and settings → Advanced → Accounting             │
 │                                                                              │
 │  RECOMMENDED ROLES:                                                          │
-│  • Owner: Master Admin                                                       │
+│  • Owner: Primary Admin                                                     │
 │  • Controller: Company Admin                                                │
-│  • AP Clerk: Limited - Vendors only                                         │
+│  • AP Clerk: Custom role (Advanced), or Limited - Vendors + bank controls   │
 │  • AR Clerk: Limited - Customers only                                       │
 │  • PM: Reports only or Custom                                               │
 │  • Field: Time tracking only                                                │

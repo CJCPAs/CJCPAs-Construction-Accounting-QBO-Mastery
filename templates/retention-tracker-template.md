@@ -4,6 +4,8 @@
 
 Use this template to track retention held and released across all projects. Copy into Excel or Google Sheets for automatic calculations and alerts.
 
+Retention caps and release deadlines vary by state and by type of owner, and several states changed them recently. Check the contract and the current statute before you set a percentage or hold a payment.
+
 ---
 
 ## Company Information
@@ -121,26 +123,28 @@ TOTAL RETENTION RECEIVABLE             $115,750
 
 ### By Subcontractor
 
-| Subcontractor | Project | Subcontract | Retention % | Total Paid | Retention Held | Released | Balance Owed | Lien Waiver | Status |
+| Subcontractor | Project | Subcontract | Retention % | Total Billed by Sub | Retention Held | Released | Balance Owed | Lien Waiver | Status |
 |---------------|---------|-------------|-------------|------------|----------------|----------|--------------|-------------|--------|
-| ABC Electric | Smith Res | $45,000 | 10% | $38,000 | $4,500 | $0 | $4,500 | Pending | Active |
+| ABC Electric | Smith Res | $45,000 | 10% | $38,000 | $3,800 | $0 | $3,800 | Pending | Active |
 | ABC Electric | Jones Off | $62,000 | 5% | $62,000 | $3,100 | $1,550 | $1,550 | Partial | Punchlist |
-| DEF Plumbing | Smith Res | $38,000 | 10% | $32,000 | $3,800 | $0 | $3,800 | Pending | Active |
-| DEF Plumbing | Main St | $95,000 | 10% | $85,000 | $9,500 | $0 | $9,500 | Pending | Active |
+| DEF Plumbing | Smith Res | $38,000 | 10% | $32,000 | $3,200 | $0 | $3,200 | Pending | Active |
+| DEF Plumbing | Main St | $95,000 | 10% | $85,000 | $8,500 | $0 | $8,500 | Pending | Active |
 | GHI HVAC | Jones Off | $78,000 | 5% | $78,000 | $3,900 | $3,900 | $0 | Final | PAID |
-| JKL Roofing | Main St | $125,000 | 10% | $110,000 | $12,500 | $0 | $12,500 | Pending | Active |
+| JKL Roofing | Main St | $125,000 | 10% | $110,000 | $11,000 | $0 | $11,000 | Pending | Active |
 | | | | | | | | | | |
-| **TOTALS** | | | | | **$37,300** | **$5,450** | **$31,850** | | |
+| **TOTALS** | | | | | **$33,500** | **$5,450** | **$28,050** | | |
+
+Retention is held on work billed to date, not on the full subcontract.
 
 ### By Project Summary
 
 | Project | Total Sub Contracts | Total Retention Held | Released | Balance to Release |
 |---------|---------------------|----------------------|----------|---------------------|
-| Smith Residence | $83,000 | $8,300 | $0 | $8,300 |
+| Smith Residence | $83,000 | $7,000 | $0 | $7,000 |
 | Jones Office | $140,000 | $7,000 | $5,450 | $1,550 |
-| Main St Retail | $220,000 | $22,000 | $0 | $22,000 |
+| Main St Retail | $220,000 | $19,500 | $0 | $19,500 |
 | | | | | |
-| **TOTALS** | **$443,000** | **$37,300** | **$5,450** | **$31,850** |
+| **TOTALS** | **$443,000** | **$33,500** | **$5,450** | **$28,050** |
 
 ---
 
@@ -159,10 +163,12 @@ PRE-RELEASE VERIFICATION:
 □ O&M manuals received (if applicable)
 □ Warranty documentation received
 □ All permits closed
-□ Final lien waiver received
+□ Final lien waiver received (CONDITIONAL until the payment clears,
+  then exchange for the unconditional final waiver)
 □ All invoices reconciled
 □ No back charges pending
-□ We have received corresponding retention from owner/GC
+□ Checked the release deadline in the subcontract AND state law. Do not
+  assume you may wait until the owner pays you
 
 APPROVAL:
 □ PM Approval: _________________ Date: _______
@@ -190,8 +196,8 @@ Check #: _________ Date: _________ Amount: $_________
 | Subcontractor | Project | Expected Date | Amount | Requirements | Notes |
 |---------------|---------|---------------|--------|--------------|-------|
 | ABC Electric | Jones Off | 02/01/25 | $1,550 | Final waiver | Tied to our retention |
-| ABC Electric | Smith Res | 03/15/25 | $4,500 | Complete & waiver | |
-| DEF Plumbing | Smith Res | 03/15/25 | $3,800 | Complete & waiver | |
+| ABC Electric | Smith Res | 03/15/25 | $3,800 | Complete & waiver | |
+| DEF Plumbing | Smith Res | 03/15/25 | $3,200 | Complete & waiver | |
 | | | | | | |
 
 ---
@@ -210,7 +216,7 @@ BEGINNING BALANCES (1st of Month):
 
 RETENTION HELD THIS MONTH:
   From Owners (new billings)              $______________
-  From Subcontractors (new payments)      $______________
+  On Subcontractors (new bills)           $______________
 
 RETENTION RELEASED THIS MONTH:
   From Owners (received)                  $______________
@@ -233,41 +239,43 @@ CHANGE IN NET POSITION                    $______________
 ```
 RECOMMENDED QBO CHART OF ACCOUNTS
 
+Numbers match construction-coa-general-contractor.csv.
+
 Assets:
-  12100 - Retention Receivable (Current Asset)
+  11200 - Retention Receivable (Other Current Assets)
 
 Liabilities:
-  22100 - Retention Payable (Current Liability)
+  20200 - Retention Payable (Other Current Liabilities)
 
-Sub-Accounts by Project (Optional):
-  12100 - Retention Receivable
-    12101 - Smith Residence Retention
-    12102 - Jones Office Retention
-    12103 - Main St Retail Retention
-
-  22100 - Retention Payable
-    22101 - Smith Residence - Sub Retention
-    22102 - Jones Office - Sub Retention
-    22103 - Main St Retail - Sub Retention
+Track each job with the Project field and this tracker. One sub-account per
+job uses up accounts (QBO Plus is limited to 250).
 ```
 
 ### Recording Retention in QBO
 
-**When Billing with Retention:**
-1. Create invoice for full work completed
-2. Create credit memo for retention amount
-3. Apply credit memo to invoice
-4. Journal entry: DR Retention Receivable, CR A/R
+Create two items first: **Retention Held** mapped to 11200 and **Sub Retention** mapped to 20200.
 
-**When Paying Sub with Retention:**
-1. Record bill for full amount
-2. Apply partial payment (less retention)
-3. Journal entry: DR A/P, CR Retention Payable
+**When Billing with Retention** ($100,000 billed, 10% held):
+1. Create one invoice for the full work completed
+2. Add a line with the Retention Held item for -$10,000
+3. Result: DR A/R $90,000, DR Retention Receivable $10,000, CR Contract Revenue $100,000
+
+Do not also post a credit memo or a journal entry for the same retention. That would remove it from A/R twice.
+
+**When Recording a Sub Bill with Retention** ($40,000 billed, 10% held):
+1. Enter one bill for the full $40,000 of cost
+2. Add a line to 20200 for -$4,000
+3. Result: DR Job Cost $40,000, CR A/P $36,000, CR Retention Payable $4,000
 
 **When Releasing Retention:**
-1. Invoice owner for retention
-2. When collected: DR Cash, CR Retention Receivable
-3. Pay sub retention: DR Retention Payable, CR Cash
+1. Invoice the owner using the Retention Held item for +$10,000: DR A/R, CR Retention Receivable
+2. When collected: DR Cash, CR A/R
+3. Enter a bill from the sub coded to 20200 for $4,000: DR Retention Payable, CR A/P. Then pay the bill: DR A/P, CR Cash
+
+**Cautions:**
+- **Cash-basis reports:** this method can show the full invoice as income before the retention is collected. Ask your tax preparer how to adjust.
+- **GAAP statements:** retention that still depends on more work or acceptance belongs in the net contract asset or liability for that job, not in receivables. See the [FASB staff paper on retainage (April 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf).
+- **Plans:** as of December 2026, QBO Online plans have no native retention tracking. Intuit lists it as a beta in Intuit Enterprise Suite.
 
 ---
 
@@ -278,9 +286,9 @@ Sub-Accounts by Project (Optional):
 | Report | Purpose | Frequency |
 |--------|---------|-----------|
 | Balance Sheet | Verify retention balances | Monthly |
-| A/R Aging by Customer | Identify outstanding retention invoices | Weekly |
-| A/P Aging by Vendor | Track retention owed to subs | Weekly |
-| Transaction List by Account | Detail for 12100/22100 | Monthly |
+| A/R Aging by Customer | Outstanding retention invoices already released and billed (11200 is not in A/R aging) | Weekly |
+| A/P Aging by Vendor | Retention bills entered for payment (20200 is not in A/P aging) | Weekly |
+| Transaction Detail by Account | Detail for 11200/20200 | Monthly |
 
 ### Custom Report: Retention Reconciliation
 
@@ -289,7 +297,7 @@ RETENTION BALANCE RECONCILIATION
 
 As of: ____________
 
-RETENTION RECEIVABLE (12100):
+RETENTION RECEIVABLE (11200):
   QBO Balance:                            $______________
 
   Per Tracker:
@@ -302,7 +310,7 @@ RETENTION RECEIVABLE (12100):
 
   Explanation: _________________________________________
 
-RETENTION PAYABLE (22100):
+RETENTION PAYABLE (20200):
   QBO Balance:                            $______________
 
   Per Tracker:
@@ -332,10 +340,10 @@ Reconciled by: _________________ Date: _____________
 
 ### For Retention Payables
 
-1. **Release promptly** - Pay subs when you receive your retention
-2. **Get final waivers** - Always collect before releasing
+1. **Release promptly** - Meet the subcontract and state deadline, whichever is sooner
+2. **Get final waivers** - Conditional before payment, unconditional after funds clear
 3. **Verify completion** - Ensure all work is truly complete
-4. **Back charge first** - Deduct any back charges before release
+4. **Settle back charges first** - Document them and give the notice your subcontract requires
 5. **Maintain documentation** - Keep records of release conditions
 
 ### General
@@ -352,7 +360,7 @@ Reconciled by: _________________ Date: _____________
 
 ### Calculate Retention Held
 ```
-= Total Billed × Retention %
+= Total Billed × Retention %   (same for owners and subs)
 ```
 
 ### Calculate Balance Due
@@ -395,3 +403,7 @@ REVIEW SCHEDULE:
 ---
 
 *Template designed for use with QBO Construction Accounting Guide*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

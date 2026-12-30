@@ -1,5 +1,7 @@
 # AIA Forms Companion Guide: G702 & G703
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 The American Institute of Architects (AIA) forms are the industry standard for construction billing on commercial projects. Understanding these forms and how they integrate with QuickBooks Online is essential for any contractor working on commercial or institutional projects.
@@ -10,6 +12,8 @@ This guide covers:
 - How to create matching invoices in QBO
 - Reconciling AIA billing to QBO
 - Common mistakes and how to avoid them
+
+> The forms are copyrighted and licensed through [AIA Contract Documents](https://www.aiacontracts.com). The layouts below are simplified teaching illustrations, not the official forms. QBO Advanced added AIA-*style* progress billing in [August-September 2026](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/); if your contract names the actual AIA documents, confirm the owner will accept a QBO-generated version.
 
 ---
 
@@ -41,7 +45,7 @@ AIA PAYMENT DOCUMENTS
 │  └── Certifies subs/suppliers paid                                               │
 │                                                                                  │
 │  G706A - CONTRACTOR'S AFFIDAVIT OF RELEASE OF LIENS                              │
-│  └── Certifies no liens will be filed                                            │
+│  └── Lists lien releases/waivers received, and any exceptions                    │
 │                                                                                  │
 │  G707 - CONSENT OF SURETY TO FINAL PAYMENT                                       │
 │  └── Surety approves final payment                                               │
@@ -50,6 +54,8 @@ AIA PAYMENT DOCUMENTS
 ```
 
 ### When AIA Forms Are Required
+
+Your contract controls. These are rules of thumb:
 
 | Project Type | AIA Required? |
 |--------------|---------------|
@@ -75,13 +81,13 @@ AIA PAYMENT DOCUMENTS
 │                                                                                  │
 │  TO OWNER:    ABC Development Corp              PROJECT: Office Building         │
 │               123 Main Street                   APPLICATION NO: 5                │
-│               Anytown, ST 12345                 PERIOD TO: November 30, 2024     │
+│               Anytown, ST 12345                 PERIOD TO: November 30, 2026     │
 │                                                                                  │
-│  FROM CONTRACTOR: Smith Construction            CONTRACT DATE: March 1, 2024     │
+│  FROM CONTRACTOR: Smith Construction            CONTRACT DATE: March 1, 2026     │
 │                   456 Builder Lane              CONTRACT FOR: General Const.     │
 │                   Anytown, ST 12345                                              │
 │                                                                                  │
-│  VIA ARCHITECT: Jones Architecture              ARCHITECT'S PROJECT NO: 2024-01  │
+│  VIA ARCHITECT: Jones Architecture              ARCHITECT'S PROJECT NO: 2026-01  │
 │                                                                                  │
 ├─────────────────────────────────────────────────────────────────────────────────┤
 │                           CONTRACTOR'S APPLICATION FOR PAYMENT                   │
@@ -93,25 +99,25 @@ AIA PAYMENT DOCUMENTS
 │                                                                                  │
 │  3. CONTRACT SUM TO DATE (Line 1 + 2)                        $2,575,000.00       │
 │                                                                                  │
-│  4. TOTAL COMPLETED & STORED TO DATE                         $1,750,000.00       │
+│  4. TOTAL COMPLETED & STORED TO DATE                         $2,400,000.00       │
 │     (Column G on G703)                                                           │
 │                                                                                  │
 │  5. RETAINAGE:                                                                   │
-│     a. ___10__% of Completed Work              $175,000.00                       │
+│     a. ___10__% of Completed Work              $240,000.00                       │
 │        (Column D + E on G703)                                                    │
 │     b. ___10__% of Stored Material              $0.00                            │
 │        (Column F on G703)                                                        │
-│     Total Retainage (Lines 5a + 5b)                            $175,000.00       │
+│     Total Retainage (Lines 5a + 5b)                            $240,000.00       │
 │                                                                                  │
-│  6. TOTAL EARNED LESS RETAINAGE                              $1,575,000.00       │
+│  6. TOTAL EARNED LESS RETAINAGE                              $2,160,000.00       │
 │     (Line 4 Less Line 5 Total)                                                   │
 │                                                                                  │
-│  7. LESS PREVIOUS CERTIFICATES FOR PAYMENT                   $1,260,000.00       │
+│  7. LESS PREVIOUS CERTIFICATES FOR PAYMENT                   $1,755,000.00       │
 │     (Line 6 from prior Certificate)                                              │
 │                                                                                  │
-│  8. CURRENT PAYMENT DUE                                        $315,000.00       │
+│  8. CURRENT PAYMENT DUE                                        $405,000.00       │
 │                                                                                  │
-│  9. BALANCE TO FINISH, INCLUDING RETAINAGE                   $1,000,000.00       │
+│  9. BALANCE TO FINISH, INCLUDING RETAINAGE                     $415,000.00       │
 │     (Line 3 less Line 6)                                                         │
 │                                                                                  │
 ├─────────────────────────────────────────────────────────────────────────────────┤
@@ -151,10 +157,10 @@ AIA PAYMENT DOCUMENTS
 │                                              CONTINUATION SHEET                                                                   │
 │                                              AIA DOCUMENT G703                                                                    │
 │                                                                                                                                   │
-│  APPLICATION NO: 5                           APPLICATION DATE: November 30, 2024                                                 │
-│  PERIOD TO: November 30, 2024                ARCHITECT'S PROJECT NO: 2024-01                                                     │
+│  APPLICATION NO: 5                           APPLICATION DATE: November 30, 2026                                                 │
+│  PERIOD TO: November 30, 2026                ARCHITECT'S PROJECT NO: 2026-01                                                     │
 ├──────┬────────────────────────────┬───────────────┬───────────────┬───────────────┬───────────────┬───────────────┬──────────────┤
-│      │                            │       A       │       B       │       C       │       D       │       E       │      F       │
+│  A   │             B              │       C       │       D       │       E       │       F       │       G       │      %       │
 │ ITEM │      DESCRIPTION OF WORK   │   SCHEDULED   │ WORK COMPLETED│               │ MATERIALS     │   TOTAL       │     %        │
 │  NO  │                            │     VALUE     │ FROM PREVIOUS │  THIS PERIOD  │ PRESENTLY     │ COMPLETED     │  (G÷C)       │
 │      │                            │               │ APPLICATION   │               │ STORED        │ AND STORED    │              │
@@ -165,16 +171,16 @@ AIA PAYMENT DOCUMENTS
 │  3   │ Concrete                   │    $350,000   │    $350,000   │         $0    │       $0      │    $350,000   │    100%      │
 │  4   │ Masonry                    │    $175,000   │    $150,000   │    $25,000    │       $0      │    $175,000   │    100%      │
 │  5   │ Structural Steel           │    $400,000   │    $380,000   │    $20,000    │       $0      │    $400,000   │    100%      │
-│  6   │ Carpentry                  │    $125,000   │     $75,000   │    $30,000    │       $0      │    $105,000   │     84%      │
-│  7   │ Roofing                    │    $180,000   │    $100,000   │    $50,000    │       $0      │    $150,000   │     83%      │
-│  8   │ Doors/Windows/Glass        │    $200,000   │     $80,000   │    $60,000    │       $0      │    $140,000   │     70%      │
-│  9   │ Drywall                    │    $150,000   │     $50,000   │    $40,000    │       $0      │     $90,000   │     60%      │
-│ 10   │ Flooring                   │    $125,000   │         $0    │    $25,000    │       $0      │     $25,000   │     20%      │
-│ 11   │ Painting                   │     $75,000   │         $0    │         $0    │       $0      │          $0   │      0%      │
-│ 12   │ Mechanical (HVAC)          │    $225,000   │    $135,000   │    $45,000    │       $0      │    $180,000   │     80%      │
-│ 13   │ Plumbing                   │    $175,000   │    $120,000   │    $35,000    │       $0      │    $155,000   │     89%      │
-│ 14   │ Electrical                 │    $275,000   │    $140,000   │    $55,000    │       $0      │    $195,000   │     71%      │
-│ 15   │ Fire Protection            │    $100,000   │     $50,000   │    $30,000    │       $0      │     $80,000   │     80%      │
+│  6   │ Carpentry                  │    $110,000   │     $75,000   │    $30,000    │       $0      │    $105,000   │     95%      │
+│  7   │ Roofing                    │    $155,000   │    $100,000   │    $50,000    │       $0      │    $150,000   │     97%      │
+│  8   │ Doors/Windows/Glass        │    $150,000   │     $80,000   │    $60,000    │       $0      │    $140,000   │     93%      │
+│  9   │ Drywall                    │     $95,000   │     $50,000   │    $40,000    │       $0      │     $90,000   │     95%      │
+│ 10   │ Flooring                   │     $35,000   │         $0    │    $25,000    │       $0      │     $25,000   │     71%      │
+│ 11   │ Painting                   │     $40,000   │         $0    │         $0    │       $0      │          $0   │      0%      │
+│ 12   │ Mechanical (HVAC)          │    $185,000   │    $135,000   │    $45,000    │       $0      │    $180,000   │     97%      │
+│ 13   │ Plumbing                   │    $165,000   │    $120,000   │    $35,000    │       $0      │    $155,000   │     94%      │
+│ 14   │ Electrical                 │    $205,000   │    $140,000   │    $55,000    │       $0      │    $195,000   │     95%      │
+│ 15   │ Fire Protection            │     $85,000   │     $50,000   │    $30,000    │       $0      │     $80,000   │     94%      │
 ├──────┼────────────────────────────┼───────────────┼───────────────┼───────────────┼───────────────┼───────────────┼──────────────┤
 │      │ SUBTOTAL - Original SOV    │  $2,500,000   │  $1,920,000   │   $430,000    │       $0      │  $2,350,000   │              │
 ├──────┼────────────────────────────┼───────────────┼───────────────┼───────────────┼───────────────┼───────────────┼──────────────┤
@@ -184,22 +190,26 @@ AIA PAYMENT DOCUMENTS
 │      │ GRAND TOTAL                │  $2,575,000   │  $1,950,000   │   $450,000    │       $0      │  $2,400,000   │     93%      │
 └──────┴────────────────────────────┴───────────────┴───────────────┴───────────────┴───────────────┴───────────────┴──────────────┘
 
-NOTE: Column G total ($2,400,000) does not match G702 Line 4 ($1,750,000) - this is because G702 shows
-cumulative billings while this example shows work complete. Actual forms would reconcile.
+TIE-OUT: Column G total ($2,400,000) = G702 Line 4.
+Columns D + E = $1,950,000 + $450,000 = $2,400,000.
+Prior certificates: $1,950,000 less 10% retainage = $1,755,000 = G702 Line 7.
+The official form also has Column H (Balance to Finish) and Column I (Retainage).
 ```
 
 ### G703 Column Definitions
 
 | Column | Name | Description |
 |--------|------|-------------|
-| **A** | Scheduled Value | Contract value for this line item |
-| **B** | Work Completed (Previous) | Total billed in prior pay apps (Columns D+E) |
-| **C** | Work Completed (This Period) | New work completed this billing period |
-| **D** | Materials Stored | Materials on-site but not installed |
-| **E** | Total Completed & Stored | Sum of B + C + D |
-| **F** | Percentage Complete | Column E ÷ Column A |
-| **G** | Balance to Finish | Column A - Column E |
-| **H** | Retainage | Retention held (if shown separately) |
+| **A** | Item No. | Line item number |
+| **B** | Description of Work | Matches the approved schedule of values |
+| **C** | Scheduled Value | Contract value for this line item |
+| **D** | Work Completed (Previous) | Work completed through the prior application (prior Columns D + E) |
+| **E** | Work Completed (This Period) | New work completed this billing period |
+| **F** | Materials Presently Stored | Stored, not yet installed, and not included in D or E |
+| **G** | Total Completed & Stored | D + E + F |
+| **%** | Percentage Complete | G ÷ C |
+| **H** | Balance to Finish | C - G |
+| **I** | Retainage | Retention held (needed when the rate varies by line) |
 
 ---
 
@@ -213,7 +223,7 @@ The Schedule of Values is the agreed-upon breakdown of the contract into line it
 
 **DO:**
 - Break down into meaningful work packages
-- Front-load general conditions (they're incurred early)
+- Bill general conditions as they are incurred: mobilization early, the rest spread over the job's duration
 - Include line items that allow progress measurement
 - Match subcontractor values where possible
 - Include change order lines as they're approved
@@ -274,11 +284,11 @@ Create a QBO invoice that summarizes the G702/G703:
 **Invoice Line Items:**
 ```
 1. Progress Billing - Application #5
-   (Per attached AIA G702/G703)                    $350,000.00
+   (Per attached AIA G702/G703)                    $450,000.00
 
-2. Less: Retainage (10%)                          ($35,000.00)
+2. Less: Retainage (10%)                          ($45,000.00)
 
-   TOTAL DUE THIS APPLICATION                     $315,000.00
+   TOTAL DUE THIS APPLICATION                     $405,000.00
 ```
 
 **Pros:** Simple, clean, matches check amount
@@ -328,26 +338,36 @@ Create Products/Services items for each SOV line:
 **Accounts Needed:**
 ```
 BALANCE SHEET
-12100 Accounts Receivable - Progress Billings
-12200 Accounts Receivable - Retention
-       (or use sub-customer for retention tracking)
+11000 Accounts Receivable (A/R type)
+11200 Retention Receivable (Other Current Asset type)
 
 INCOME
-40100 Contract Revenue - Progress Billing
-40200 Contract Revenue - Change Orders
+40000 Contract Revenue
+40600 Change Order Revenue
 ```
+
+Set up a **Retention Held** service item mapped to 11200. QBO posts invoice lines through items, and a retention item should point to an Other Current Asset account, **not** to income. If you map it to revenue, both revenue and assets are understated by the full retainage.
 
 **Recording the Invoice:**
 ```
 Invoice #: APP-005
 Customer: Office Building Project
-Date: November 30, 2024
+Date: November 30, 2026
 
-Line 1: Progress Billing App #5         $350,000    (40100)
-Line 2: Retention Held (10%)           ($35,000)    (40100 or contra)
+Line 1: Progress Billing App #5    $450,000    (40000)
+Line 2: Retention Held (10%)       ($45,000)   (11200)
 
-Total: $315,000
+Total: $405,000
+
+What QBO posts:
+  Dr. 11000 Accounts Receivable     $405,000
+  Dr. 11200 Retention Receivable     $45,000
+    Cr. 40000 Contract Revenue                 $450,000
 ```
+
+*Balance sheet note:* Under ASC 606, retainage that is still conditional on completing or having work accepted belongs in the contract asset or liability for GAAP statements. Once only time remains, it is a receivable. See the [FASB staff paper on retainage (April 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf). Billing is also not the same as earned revenue; the monthly [WIP adjustment](../tutorials/04-wip-schedules.md) corrects the difference.
+
+*Cash-basis caution:* mapping retainage to an asset can cause QBO cash-basis reports to show the whole invoice as income. Have your CPA review if you file on the cash basis.
 
 ---
 
@@ -358,24 +378,25 @@ Total: $315,000
 ```
 AIA TO QBO RECONCILIATION
 
-                                    G702         QBO          Difference
-──────────────────────────────────────────────────────────────────────────
-Original Contract (Line 1)       $2,500,000   $2,500,000         $0
-Net Change Orders (Line 2)          $75,000      $75,000         $0
-Contract Sum (Line 3)            $2,575,000   $2,575,000         $0
+                                                    G702          QBO  Difference
+─────────────────────────────────────────────────────────────────────────────────
+Original Contract (Line 1)                    $2,500,000   $2,500,000          $0
+Net Change Orders (Line 2)                       $75,000      $75,000          $0
+Contract Sum (Line 3)                         $2,575,000   $2,575,000          $0
 
-Total Completed & Stored (L4)    $1,750,000   $1,750,000         $0
-Total Retainage (Line 5)           $175,000     $175,000         $0
-Total Earned Less Ret. (L6)      $1,575,000   $1,575,000         $0
-Previous Certificates (L7)       $1,260,000   $1,260,000         $0
-Current Payment Due (L8)           $315,000     $315,000         $0
+Total Completed & Stored (L4)                 $2,400,000   $2,400,000          $0
+Total Retainage (Line 5)                        $240,000     $240,000          $0
+Total Earned Less Ret. (L6)                   $2,160,000   $2,160,000          $0
+Previous Certificates (L7)                    $1,755,000   $1,755,000          $0
+Current Payment Due (L8)                        $405,000     $405,000          $0
 
-AR Balance per QBO (before this invoice)     $315,000
-Plus: This Invoice                           $315,000
-Less: Expected collection                          $0
-AR Balance Expected                          $630,000
+A/R per QBO before this invoice
+  (App #4 still unpaid, example)            $360,000
+Plus: This invoice                          $405,000
+Less: Collections since                           $0
+A/R balance expected                        $765,000
 
-Retention Receivable Balance                 $175,000
+Retention Receivable balance expected       $240,000  (= Line 5)
 
 RECONCILED: Yes / No
 Prepared by: _____________ Date: _____________
@@ -400,40 +421,48 @@ Materials delivered to jobsite (or off-site storage) but not yet installed.
 
 **Example:**
 - Windows delivered, stored in warehouse
-- Can bill for windows (Column D on G703)
-- Release to Column E when installed
+- Can bill for windows (Column F on G703), if the contract allows
+- Move the value out of Column F and into Column E in the period they are installed
 
 ### Stored Materials Requirements
 
-**To Bill for Stored Materials:**
+**To Bill for Stored Materials** (typical terms; your contract controls):
 1. Materials are delivered and inspected
 2. Invoiced to you by supplier
 3. Properly stored and protected
-4. Not at risk of theft or damage
-5. Title transfers to owner upon billing
+4. Secured against theft and damage
+5. Title passes to the owner no later than when you are paid (bill of sale often required)
 6. Insurance covers stored materials
 
 ### QBO Treatment for Stored Materials
 
-**Option 1: Bill Directly**
+**Step 1: When the materials arrive** (held for the job, not installed, $50,000 cost):
+```
+  Dr. Inventory - Stored Materials       $50,000
+    Cr. Accounts Payable                           $50,000
+```
+
+**Step 2: When you bill for them** (10% retainage):
 ```
 Invoice:
-  Stored Materials - Windows         $50,000
-  Less: Retention (10%)             ($5,000)
-  Net Due                           $45,000
-```
+  Stored Materials - Windows             $50,000
+  Less: Retention (10%)                  ($5,000)
+  Net Due                                $45,000
 
-**Option 2: Track as Inventory First**
+  Dr. Accounts Receivable                $45,000
+  Dr. Retention Receivable                $5,000
+    Cr. Billings in Excess of Costs                $50,000
 ```
-When received:
-  Debit: Stored Materials Inventory  $50,000
-  Credit: Accounts Payable                    $50,000
+If you prefer to post every invoice to Contract Revenue, the month-end WIP adjustment must remove revenue not yet earned. **Billing for stored materials does not by itself make it revenue.**
 
-When billed to owner:
-  Debit: Accounts Receivable         $50,000
-  Credit: Stored Materials Revenue            $50,000
-  (Transfer from inventory to COGS when installed)
+**Step 3: When installed** (materials become job cost):
 ```
+  Dr. Direct Materials (job cost)        $50,000
+    Cr. Inventory - Stored Materials               $50,000
+```
+Revenue then follows through your % complete calculation.
+
+**When the customer already controls the materials before installation**, they leave your inventory earlier. For a large item bought from a third party, ASC 606-10-55-21(b) may call for revenue equal to its cost (no margin) and for leaving it out of the % complete formula. Four conditions must all be met, so ask your CPA before applying this.
 
 ---
 
@@ -478,7 +507,9 @@ Day 30-45 (or longer): Payment
 | **Net 30 from Application** | 30 days from when you submit |
 | **Net 30 from Certification** | 30 days from architect approval |
 | **Net 45** | 45 days from relevant date |
-| **Pay When Paid** | After owner pays GC (controversial) |
+| **Pay When Paid / Pay If Paid** | After owner pays GC. Courts and state statutes differ on whether this only delays payment or can excuse it. Read the clause with counsel |
+
+State prompt payment laws set outer limits on payment timing and may add interest.
 
 ---
 
@@ -493,7 +524,7 @@ Day 30-45 (or longer): Payment
 ### Mistake 2: Overbilling Work Not Complete
 
 **Problem:** Billing for 80% when only 60% done
-**Risk:** Certification rejection; contract termination
+**Risk:** Certification rejection, contract termination, and false-claim exposure on public work
 **Solution:** Be accurate; round down if uncertain
 
 ### Mistake 3: Missing Change Orders
@@ -520,7 +551,7 @@ Day 30-45 (or longer): Payment
 
 ### Useful Reports
 
-1. **Open Invoices by Customer**
+1. **Open Invoices**
    - Shows outstanding AR by project
    - Include retention tracking
 
@@ -553,7 +584,7 @@ Create a custom report showing:
 2. **G703 details** - Line-by-line schedule of values
 3. **SOV is critical** - Get it right at the start
 4. **QBO must match** - Reconcile monthly
-5. **Track retention separately** - It's a significant asset
+5. **Track retention separately** - It's a significant asset, and many states cap the rate and set release deadlines
 6. **Include all COs** - Don't leave money on the table
 7. **Bill accurately** - Overbilling destroys trust
 8. **Follow the timeline** - Late billing = late payment
@@ -563,8 +594,9 @@ Create a custom report showing:
 ## Resources
 
 ### AIA Document Sources
-- Official forms: aiacontracts.com
-- Most projects require licensed copies
+- Official forms: [aiacontracts.com](https://www.aiacontracts.com)
+- [G703 instructions](https://help.aiacontracts.com/hc/en-us/articles/1500009308302)
+- Using the AIA forms requires a license
 
 ### QBO Tools
 - Attach G702/G703 to QBO invoices

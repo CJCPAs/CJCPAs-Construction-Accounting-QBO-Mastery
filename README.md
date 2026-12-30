@@ -2,7 +2,7 @@
 
 > ⚠️ **IMPORTANT: Please Read Before Using This Resource**
 >
-> This guide is for **informational and educational purposes only** and does not constitute professional accounting, tax, legal, or financial advice. The information may not be complete or current, and accounting standards, tax laws, and regulations change frequently. **Always consult with a qualified CPA, tax professional, or attorney** before making decisions about your specific situation. See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
+> This guide is for **informational and educational purposes only** and does not constitute professional accounting, tax, legal, or financial advice. The information may not be complete or current, and accounting standards, tax laws, and regulations change frequently. **Always consult with a qualified CPA, tax professional, or attorney** before making decisions about your specific situation. It was written or edited with AI assistance and is provided "as is." See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
 
 ---
 
@@ -16,9 +16,16 @@ We believe accurate construction accounting knowledge should be accessible to ev
 
 ---
 
-## A Comprehensive Guide to Construction Bookkeeping in QuickBooks Online
+## Who This Is For
 
-Welcome to a comprehensive guide for construction accounting in QuickBooks Online. This resource is designed for contractors, bookkeepers, and accountants who need to master the unique challenges of construction financial management.
+| You are | Start here |
+|---------|------------|
+| A contractor or owner new to construction accounting | [Introduction](./docs/01-introduction.md), then the [Worked Example](./docs/tutorials/12-worked-example.md) |
+| A bookkeeper setting up or cleaning up QuickBooks Online | [Getting Started with QBO](./docs/02-getting-started.md), then [Job Costing Setup](./docs/tutorials/03-job-costing-setup.md) |
+| An accountant or controller closing the books | [WIP Schedules](./docs/tutorials/04-wip-schedules.md) and the [Month-End Close Checklist](./docs/checklists/11-month-end-close.md) |
+| Moving from QuickBooks Desktop | [Migration Tips](./docs/resources/02-migration-tips.md) |
+
+**How current is it?** The guide was last reviewed in December 2026. Tax limits, filing dates and QuickBooks features are stated for 2026 (2027 where published). Confirm anything that affects a filing, a bid or a payment at the linked source.
 
 ---
 
@@ -79,6 +86,7 @@ This guide covers key topics in construction bookkeeping, including:
 9. [Contract Types Deep Dive](./docs/tutorials/09-contract-types.md) - T&M, Cost-Plus, GMP, and Unit Price contracts
 10. [Cash Flow Forecasting](./docs/tutorials/10-cash-flow-forecasting.md) - 13-week rolling cash flow management
 11. [Budget vs. Actual Reporting](./docs/tutorials/11-budget-vs-actual.md) - Job cost variance analysis
+12. [Worked Example: One Job from Contract to Closeout](./docs/tutorials/12-worked-example.md) - Every entry and balance for one small job, tied out
 
 ### Transactions & Workflows
 - [Purchase Orders & Three-Way Matching](./docs/workflows/01-purchase-orders.md) - PO workflows and verification
@@ -104,7 +112,7 @@ This guide covers key topics in construction bookkeeping, including:
 - [Essential Reports](./docs/reporting/01-essential-reports.md) - Job profitability, financials, KPIs, trial balance, general ledger
 
 ### Integrations & Ecosystem
-- [Construction Software Integrations](./docs/integrations/01-construction-integrations.md) - Procore, Buildertrend, TSheets, and more
+- [Construction Software Integrations](./docs/integrations/01-construction-integrations.md) - Procore, Buildertrend, QuickBooks Time, and more
 
 ### Security, Roles & Audit
 - [User Roles & Permissions](./docs/security/01-user-roles-permissions.md) - Access controls and audit trail
@@ -115,14 +123,15 @@ This guide covers key topics in construction bookkeeping, including:
 - [Year-End Close Checklist](./docs/checklists/13-year-end-close.md) - Complete year-end process with 1099s, W-2s, and CPA prep
 
 ### Templates & Reference
-9. [Chart of Accounts Templates](./docs/templates/09-chart-of-accounts.md) - Ready-to-use COA structures
-10. [Common Mistakes](./docs/reference/10-common-mistakes.md) - Learn from others' errors (22 frequent errors!)
-12. [GAAP Principles Reference](./docs/reference/12-gaap-principles.md) - ASC 606, matching principle explained
-13. [Troubleshooting & FAQ](./docs/reference/13-troubleshooting-faq.md) - Common problems and solutions
+- [Chart of Accounts Templates](./docs/templates/09-chart-of-accounts.md) - Ready-to-use COA structures
+- [Common Mistakes](./docs/reference/10-common-mistakes.md) - What goes wrong most often and how to fix it
+- [GAAP Principles Reference](./docs/reference/12-gaap-principles.md) - ASC 606, matching principle explained
+- [Troubleshooting & FAQ](./docs/reference/13-troubleshooting-faq.md) - Common problems and solutions
 
 ### Downloadable Templates
-- [COA CSV Template (General Contractor)](./templates/construction-coa-general-contractor.csv) - Import directly to QBO
-- [WIP Schedule Template](./templates/wip-schedule-template.md) - Excel/Sheets ready format
+- [COA CSV Template (General Contractor)](./templates/construction-coa-general-contractor.csv) - 163 posting accounts; map the columns in the QBO import screen
+- [WIP Schedule Calculator (CSV)](./templates/wip-schedule-calculator.csv) - Opens in Excel or Google Sheets with formulas and three sample jobs
+- [WIP Schedule Template](./templates/wip-schedule-template.md) - Column definitions, job worksheet, and reconciliation form
 - [Subcontractor Compliance Tracker](./templates/subcontractor-compliance-tracker.md) - Insurance, lien waivers, 1099s
 - [Job Cost Budget Template](./templates/job-cost-budget-template.md) - Detailed project budgeting
 - [13-Week Cash Flow Projection](./templates/13-week-cash-flow-template.md) - Rolling cash flow forecast
@@ -148,6 +157,7 @@ Start at [Chapter 1: Introduction](./docs/01-introduction.md) and work through e
 - **Tying out invoices to pay apps?** → [Invoice Tie-Out & Reconciliation](./docs/basics/05-invoice-tieout.md)
 - **Job profitability unknown?** → [Job Costing Setup](./docs/tutorials/03-job-costing-setup.md)
 - **Bank wants WIP schedule?** → [WIP Schedules](./docs/tutorials/04-wip-schedules.md)
+- **Want to see it all on one job?** → [Worked Example](./docs/tutorials/12-worked-example.md)
 - **Retention tracking chaos?** → [Retention Tracking](./docs/tutorials/06-retention-tracking.md)
 - **Equipment costs not captured?** → [Equipment Allocation](./docs/tutorials/07-equipment-allocation.md)
 - **Month-end takes forever?** → [Month-End Close Checklist](./docs/checklists/11-month-end-close.md)
@@ -201,7 +211,7 @@ Under-Billing = Earned Revenue > Billings to Date (Asset)
 ## 📋 Prerequisites
 
 Before using this guide, you should have:
-- [ ] QuickBooks Online Plus or Advanced subscription
+- [ ] QuickBooks Online Plus or Advanced subscription (Projects need Plus or higher; Plus is [limited](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US) to 250 accounts and 40 classes plus locations)
 - [ ] Basic understanding of construction project workflows
 - [ ] 2-3 hours for initial setup
 
@@ -212,8 +222,8 @@ Before using this guide, you should have:
 This guide is designed with the philosophy that **every HOW links to a WHY**. You won't just learn how to click buttons in QBO—you'll understand the accounting principles that make construction accounting unique.
 
 ### Features:
-- ✅ Step-by-step tutorials with screenshots
-- ✅ Real-world examples from construction scenarios
+- ✅ Step-by-step tutorials with text mock-ups of QBO screens
+- ✅ Worked examples based on common construction situations
 - ✅ GAAP principles explained in plain English
 - ✅ Ready-to-use templates
 - ✅ Common mistakes to avoid
@@ -291,6 +301,26 @@ The information contained in this guide, including all tutorials, templates, exa
 **Limitation of Liability:** In no event shall the author(s), publisher(s), or contributors be liable for any direct, indirect, incidental, special, consequential, or punitive damages arising out of or related to your use of or reliance on this guide.
 
 **Your Responsibility:** You are solely responsible for determining whether the information in this guide is appropriate for your situation and for any actions you take based on this information.
+
+### Additional Terms
+
+These terms add to the ones above.
+
+**AI-Assisted Content:** Parts of this guide were written or edited with the help of artificial intelligence (AI). AI can produce statements that sound right and are wrong. Do not assume a licensed professional has checked every statement.
+
+**No Professional Relationship:** Reading, downloading, or using this guide, opening an issue, or suggesting a change does not create a CPA-client, attorney-client, or any other professional relationship with the authors, contributors, or any firm associated with them. Replies to issues are general information too. Professional services are provided only under a signed engagement letter. That letter governs those services, and nothing here changes it.
+
+**No Warranty:** This guide, including its templates, examples, formulas, and files, is provided **"AS IS" and "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND**, express or implied, including any implied warranty of merchantability, fitness for a particular purpose, accuracy, or non-infringement.
+
+**Limitation of Liability:** **TO THE FULLEST EXTENT PERMITTED BY LAW, THE AUTHORS, CONTRIBUTORS, PUBLISHERS, AND ANY FIRM OR ORGANIZATION ASSOCIATED WITH THEM ARE NOT LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOST PROFITS, LOST DATA, TAXES, PENALTIES, OR INTEREST, ARISING FROM THIS GUIDE OR ITS USE. THIS APPLIES WHATEVER THE LEGAL THEORY, INCLUDING NEGLIGENCE**, and even if they were told such damages were possible. Some places do not allow some of these limits, so part of this may not apply to you. If one part cannot be enforced, the rest still applies.
+
+**Examples:** Unless a source is cited, the companies, people, and amounts in examples are invented for teaching.
+
+**Not Affiliated:** This is an independent resource. It is not affiliated with, endorsed by, or sponsored by Intuit, the FASB, the AICPA, or any other organization or vendor mentioned in it. Product and organization names belong to their owners and are used only to identify them.
+
+**Do Not Post Confidential Information:** Issues and pull requests can be read by others. Do not include client data, personal information, or login details. Nothing you post here is confidential or privileged.
+
+**Outside Links:** Links are for convenience. We do not control or endorse those sites, and their content can change.
 
 **BY USING THIS GUIDE, YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND AGREE TO THIS DISCLAIMER.**
 

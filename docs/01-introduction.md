@@ -27,12 +27,15 @@ This guide is designed to help you develop confidence in construction bookkeepin
 6. [Retention Tracking](./tutorials/06-retention-tracking.md)
 7. [Equipment Allocation](./tutorials/07-equipment-allocation.md)
 8. [Change Order Management](./tutorials/08-change-orders.md)
+- More tutorials: [Contract Types](./tutorials/09-contract-types.md), [Cash Flow Forecasting](./tutorials/10-cash-flow-forecasting.md), [Budget vs. Actual](./tutorials/11-budget-vs-actual.md)
 
 ### Templates & Reference
 9. [Chart of Accounts Templates](./templates/09-chart-of-accounts.md)
 10. [Common Mistakes to Avoid](./reference/10-common-mistakes.md)
 11. [Month-End Close Checklist](./checklists/11-month-end-close.md)
 12. [GAAP Principles Reference](./reference/12-gaap-principles.md)
+
+For the complete chapter list, see the [README](../README.md).
 
 ---
 
@@ -47,17 +50,22 @@ Unlike a retail store that sells products the same day, construction projects sp
 - **Cash Flow vs. Profit**: Cash received ≠ Revenue earned
 
 ### 📊 The Matching Principle
-**GAAP Requirement**: Expenses must be matched to the revenues they help generate in the same accounting period.
+**The Idea**: Report a job's costs and the revenue those costs earn in the same accounting period, regardless of when you bill or get paid.
 
-**In Plain English**: If you spend $50,000 on materials for a job in January, but you bill the customer in March, when should that $50,000 show as an expense? The answer depends on your revenue recognition method.
+**Under current GAAP**: For contracts recognized over time, ASC 606 has you measure progress and book revenue to match it. Job costs are generally expensed as the work is performed, not parked on the balance sheet until you bill.
+
+**In Plain English**: If you install $50,000 of materials on a job in January but bill the customer in March, the cost *and* the revenue it earned both belong in January. If the materials are still sitting in your own warehouse, they are inventory, not job cost yet.
 
 ### 🔄 Multiple Revenue Recognition Methods
 
-| Method | When to Use | Key Principle |
+| Method | Where It Applies | Key Principle |
 |--------|-------------|---------------|
-| **Completed Contract** | Short projects (<12 months), small contracts | Revenue recognized when project is 100% complete |
-| **Percentage of Completion (POC)** | Longer projects, larger contracts | Revenue recognized proportionally as work progresses |
-| **Cost-to-Cost** | Most common POC method | % Complete = Costs Incurred ÷ Total Estimated Costs |
+| **Over time (percentage of completion, "POC")** | GAAP (ASC 606) for most construction contracts; also the default federal tax method for long-term contracts | Revenue recognized as work progresses |
+| **Cost-to-Cost** | The most common way to measure POC | % Complete = Costs Incurred ÷ Total Estimated Costs |
+| **Point in time** | GAAP, only when a contract meets none of the ASC 606 over-time criteria (a spec home sold at closing, for example) | Revenue recognized when control transfers |
+| **Completed Contract** | **Tax returns only**, for contractors and contracts that qualify | Income recognized when the contract is complete |
+
+> **Completed contract is not a GAAP option under ASC 606**, even for short or small jobs. It survives as a federal *tax* method: broadly, for contractors whose average gross receipts for the three prior years are $32 million or less (2026 tax years; $33 million for 2027) on contracts expected to finish within two years, and for home construction contracts. Rules for residential contracts widened for contracts entered into in tax years beginning after July 4, 2025. See [IRC §460](https://www.law.cornell.edu/uscode/text/26/460), [Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) (2026) and [Rev. Proc. 2026-35](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf) (2027), and ask your CPA which methods you may use. Many contractors keep GAAP books on one method and file taxes on another.
 
 ---
 
@@ -67,9 +75,9 @@ Unlike a retail store that sells products the same day, construction projects sp
 
 Throughout this guide, you'll see this pattern:
 
-> **HOW**: Set up class tracking for each job
+> **HOW**: Set up a Project for each job, and Classes for divisions or types of work
 > 
-> **WHY**: Class tracking in QBO enables job-level profit/loss reporting, which is essential for calculating percentage of completion and identifying unprofitable projects before they drain your cash flow.
+> **WHY**: Projects in QBO give you job-level profit/loss reporting, which is essential for calculating percentage of completion and identifying unprofitable projects before they drain your cash flow.
 
 ### Real-World Examples
 
@@ -121,18 +129,18 @@ Before diving in, let's establish common language:
 | Term | Definition | Why It Matters |
 |------|------------|----------------|
 | **Job Costing** | Tracking all costs associated with a specific project | Determines if jobs are profitable |
-| **WIP (Work in Progress)** | Value of work completed but not yet billed | Critical for accurate financial statements |
-| **Retention/Retainage** | Percentage of payment withheld until project completion | Affects cash flow and AR management |
-| **Progress Billing** | Billing based on percentage of work completed | Matches revenue recognition to work performed |
+| **WIP (Work in Progress)** | Contracts under way. The WIP schedule compares revenue earned to amounts billed, job by job | Critical for accurate financial statements |
+| **Retention/Retainage** | Percentage of payment withheld until agreed conditions are met, often project completion. Many states cap it | Affects cash flow and AR management |
+| **Progress Billing** | Billing in stages as work is completed | Drives cash flow. Billing is **not** revenue recognition; the WIP schedule reconciles the two |
 | **Change Order** | Modification to original contract scope/price | Must be tracked separately for profitability analysis |
-| **Over-Billing** | Billing more than work completed (liability) | Common in construction, requires proper tracking |
-| **Under-Billing** | Billing less than work completed (asset) | Often indicates cash flow problems |
+| **Over-Billing** | Billing more than revenue earned (contract liability) | Helps cash now, but the work is still owed |
+| **Under-Billing** | Billing less than revenue earned (contract asset) | Can mean slow billing, unapproved changes, or an estimate that hides a cost overrun |
 
 ---
 
 ## The Big Picture: What We're Building
 
-By the end of this guide, your QBO system will be able to:
+By the end of this guide, QBO plus a few spreadsheets will support the system below. Simple Start, Essentials and Plus have no native WIP report or retainage tracking, so those pieces are built manually; QBO Advanced added construction reports, including WIP over/under billing, in [August-September 2026](https://www.firmofthefuture.com/product-update/quickbooks-online-advanced-august-2026-updates/).
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐

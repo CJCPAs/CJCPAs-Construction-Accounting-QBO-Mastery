@@ -2,7 +2,7 @@
 
 ## Overview
 
-QuickBooks Online integrates with many construction-specific software tools. This guide covers the most common integrations, setup procedures, and best practices for keeping your systems in sync.
+QuickBooks Online integrates with many construction-specific software tools. This guide covers the most common integrations, setup procedures, and best practices for keeping your systems in sync. Products, prices and sync features below are as of December 2026; confirm them on the vendor's own page before you buy.
 
 > ⚠️ **Disclaimer**: This guide is for informational purposes only. Third-party integrations may change without notice. Consult with software vendors for current capabilities. See full [disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).
 
@@ -26,7 +26,8 @@ QuickBooks Online integrates with many construction-specific software tools. Thi
 ### QBO App Marketplace
 
 ```
-Navigation: Apps → Find Apps (or apps.intuit.com)
+Navigation: All apps → Apps → Find Apps (or apps.intuit.com). Menus vary by account;
+if you do not see Apps, use the search box.
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    QBO APP CATEGORIES FOR CONSTRUCTION                       │
@@ -35,15 +36,14 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  PROJECT MANAGEMENT                                                          │
 │  ├── Procore                                                                 │
 │  ├── Buildertrend                                                            │
-│  ├── CoConstruct                                                             │
-│  ├── JobTread                                                                │
-│  └── Foundation Software                                                     │
+│  ├── JobTread                                                               │
+│  └── Knowify                                                                │
 │                                                                              │
 │  TIME TRACKING                                                               │
 │  ├── QuickBooks Time (TSheets)                                              │
 │  ├── Clockify                                                                │
 │  ├── BusyBusy                                                                │
-│  └── ExakTime                                                                │
+│  └── Arcoro Time (formerly ExakTime)                                        │
 │                                                                              │
 │  ESTIMATING                                                                  │
 │  ├── Buildxact                                                               │
@@ -54,11 +54,11 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  PAYMENTS                                                                    │
 │  ├── QuickBooks Payments                                                    │
 │  ├── PaySimple                                                               │
-│  └── Bill.com                                                                │
+│  └── BILL (formerly Bill.com)                                               │
 │                                                                              │
 │  DOCUMENT MANAGEMENT                                                         │
 │  ├── SmartVault                                                              │
-│  ├── Hubdoc                                                                  │
+│  ├── Hubdoc (owned by Xero)                                                 │
 │  └── Receipt Bank (Dext)                                                     │
 │                                                                              │
 │  PAYROLL/HR                                                                  │
@@ -117,39 +117,47 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │                    PROCORE + QBO INTEGRATION                                 │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  WHAT SYNCS:                                                                 │
-│  ───────────                                                                 │
-│  Procore → QBO:                                                              │
-│  • Commitments (Subcontracts) → Bills                                       │
-│  • Change Orders → Bill adjustments                                          │
-│  • Invoices → Vendor bills                                                   │
-│  • Budget line items                                                         │
+│  WHAT SYNCS (Procore-built connector):                                      │
+│  ─────────────────────────────────────────────────────────────────────────  │
+│  Procore → QBO:                                                             │
+│  • Subcontractor invoices → Vendor bills                                    │
+│    (after an Accounting Approver accepts and exports them)                  │
+│  • Vendors and new projects/jobs                                            │
+│  • WBS/cost codes → QBO products and services                               │
+│                                                                             │
+│  QBO → Procore:                                                             │
+│  • Job costs (once a day, or on demand)                                     │
+│  • Subcontractor invoice payments                                           │
+│  • Vendors                                                                  │
+│                                                                             │
+│  DOES NOT SYNC: commitments (subcontracts and POs), commitment change       │
+│  orders, budgets, prime contract change orders, negative invoices.          │
+│  Enter those in QBO yourself if you need them there.                        │
+│                                                                             │
+│  LIMITS: one QBO company per Procore company; new projects only;            │
+│  single-tier cost codes are not supported.                                  │
 │                                                                              │
-│  QBO → Procore:                                                              │
-│  • Vendors                                                                   │
-│  • Payment status                                                            │
-│  • Cost codes (with mapping)                                                │
-│                                                                              │
-│  SETUP STEPS:                                                                │
-│  ─────────────                                                               │
-│  1. In Procore: Go to Company Level → Admin → App Management                │
-│  2. Find QuickBooks Online integration                                       │
-│  3. Click Install/Configure                                                  │
-│  4. Authenticate with QBO credentials                                        │
-│  5. Map Cost Codes to QBO accounts                                          │
-│  6. Map Vendors                                                              │
-│  7. Configure sync settings                                                  │
+│  SETUP STEPS (menus vary; follow Procore's current guide):                  │
+│  ─────────────────────────────────────────────────────────────────────────  │
+│  1. Ask Procore to enable the QuickBooks Online connector                   │
+│  2. Name an Accounting Approver                                             │
+│  3. Authenticate with QBO credentials                                       │
+│  4. Match vendors, then export cost codes to QBO services                   │
+│  5. Map each exported service to the correct QBO account                    │
+│  6. Test with one new project before rolling out                            │
 │                                                                              │
 │  BEST PRACTICES:                                                             │
 │  ────────────────                                                            │
-│  • Keep Procore as source of truth for job costs                            │
-│  • QBO for accounting/financials                                            │
-│  • Sync daily or more frequently                                            │
+│  • Procore for commitments, budgets and approvals                           │
+│  • QBO for posted costs, payments and financials                            │
+│  • Refresh job costs before month-end reports                               │
 │  • Review sync log for errors                                               │
 │  • Maintain consistent naming (vendors, cost codes)                         │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Source: [Procore: Things to Know about the QuickBooks Online connector](https://support.procore.com/products/online/user-guide/company-level/erp-integrations/qbo/things-to-know).
 
 ### Buildertrend Integration
 
@@ -160,24 +168,24 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │                                                                              │
 │  WHAT SYNCS:                                                                 │
 │  ───────────                                                                 │
-│  Buildertrend → QBO:                                                         │
-│  • Customer invoices                                                         │
-│  • Customer payments                                                         │
-│  • Purchase orders → Bills                                                  │
-│  • Time entries                                                              │
-│  • Expenses                                                                  │
-│                                                                              │
-│  QBO → Buildertrend:                                                         │
-│  • Customers                                                                 │
-│  • Vendors                                                                   │
-│  • Chart of accounts                                                         │
+│  Buildertrend → QBO:                                                        │
+│  • Bills (when created for a job, ready for payment, or paid;               │
+│    you choose the trigger)                                                  │
+│  • Customer invoices, deposits and credit memos                             │
+│  • Time clock entries                                                       │
+│                                                                             │
+│  Buildertrend's help pages do not list purchase orders as syncing.          │
+│  Confirm with Buildertrend before relying on it.                            │
+│                                                                             │
+│  MAPPING: each Buildertrend cost code must be linked to a QBO product       │
+│  or service.                                                                │
 │                                                                              │
 │  SETUP STEPS:                                                                │
 │  ─────────────                                                               │
 │  1. In Buildertrend: Settings → Integrations                                │
 │  2. Select QuickBooks Online                                                │
 │  3. Connect and authenticate                                                 │
-│  4. Map categories to QBO accounts                                          │
+│  4. Link cost codes to QBO products and services                            │
 │  5. Configure sync preferences                                               │
 │  6. Test with sample transaction                                            │
 │                                                                              │
@@ -190,58 +198,38 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+Source: [Buildertrend: QuickBooks Online Integration Overview](https://buildertrend.com/help-article/quickbooks-online-integration-overview/).
+
 ### CoConstruct Integration
 
-```
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                    COCONSTRUCT + QBO INTEGRATION                             │
-├─────────────────────────────────────────────────────────────────────────────┤
-│                                                                              │
-│  WHAT SYNCS:                                                                 │
-│  ───────────                                                                 │
-│  • Estimates and budgets                                                     │
-│  • Change orders                                                             │
-│  • Invoices                                                                  │
-│  • Bills                                                                     │
-│  • Time tracking                                                             │
-│                                                                              │
-│  KEY FEATURES:                                                               │
-│  ─────────────                                                               │
-│  • Two-way sync                                                              │
-│  • Automatic invoice creation                                               │
-│  • Budget-to-actual tracking                                                │
-│  • Selection/allowance management                                           │
-│                                                                              │
-│  IDEAL FOR:                                                                  │
-│  ───────────                                                                 │
-│  • Custom home builders                                                      │
-│  • Design-build firms                                                        │
-│  • Remodelers with complex selections                                       │
-│                                                                              │
-└─────────────────────────────────────────────────────────────────────────────┘
-```
+**Do not choose CoConstruct for a new setup.** Buildertrend has owned it since 2021. It is reported to be closed to new customers, with existing customers being moved to Buildertrend, and one November 2026 report says no new projects can be created after March 31, 2027 ([Projul migration guide](https://projul.com/blog/coconstruct-shutdown-migration-guide/), a competitor's page; confirm dates with Buildertrend).
+
+If you still use it:
+
+- Ask Buildertrend for your account's migration date in writing.
+- Export and store contracts, change orders, selections, invoices and job cost reports before access ends.
+- Finish or cut over jobs at a month-end, then tie open A/R, A/P and job costs to QBO before you disconnect the sync.
 
 ### Integration Comparison
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    PROJECT MANAGEMENT COMPARISON                             │
-├───────────────┬──────────────┬──────────────┬──────────────┬───────────────┤
-│               │   Procore    │ Buildertrend │  CoConstruct │   JobTread    │
-├───────────────┼──────────────┼──────────────┼──────────────┼───────────────┤
-│ Best For      │ Commercial   │ Residential  │ Custom Home  │ Trade Contrs  │
-│               │ Large GCs    │ Remodelers   │ Design-Build │ Smaller firms │
-├───────────────┼──────────────┼──────────────┼──────────────┼───────────────┤
-│ QBO Sync      │ ✅ Native    │ ✅ Native    │ ✅ Native    │ ✅ Native     │
-├───────────────┼──────────────┼──────────────┼──────────────┼───────────────┤
-│ Two-Way       │ ✅           │ ✅           │ ✅           │ ✅            │
-├───────────────┼──────────────┼──────────────┼──────────────┼───────────────┤
-│ Price Range   │ $$$$         │ $$$          │ $$$          │ $$            │
-├───────────────┼──────────────┼──────────────┼──────────────┼───────────────┤
-│ Learning      │ High         │ Medium       │ Medium       │ Low           │
-│ Curve         │              │              │              │               │
-└───────────────┴──────────────┴──────────────┴──────────────┴───────────────┘
+├───────────────┬──────────────┬──────────────┬──────────────┬────────────────┤
+│               │ Procore      │ Buildertrend │ Knowify      │ JobTread       │
+├───────────────┼──────────────┼──────────────┼──────────────┼────────────────┤
+│ Often used by │ Commercial   │ Residential  │ Trade        │ Residential    │
+│               │ Large GCs    │ Remodelers   │ contractors  │ Smaller firms  │
+├───────────────┼──────────────┼──────────────┼──────────────┼────────────────┤
+│ QBO Sync      │ Yes          │ Yes          │ Yes          │ Yes            │
+├───────────────┼──────────────┼──────────────┼──────────────┼────────────────┤
+│ Reported      │ By quote     │ By quote     │ $149-$399/mo │ About $199/mo  │
+│ price         │              │              │ Job costing  │ with 1 user,   │
+│ (Dec 2026)    │              │              │ from $399    │ + $20/user     │
+└───────────────┴──────────────┴──────────────┴──────────────┴────────────────┘
 ```
+
+Prices are from third-party reviews ([Knowify](https://fervorstudio.ca/news/knowify-review-pricing-alternatives/), [JobTread](https://projul.com/blog/best-job-costing-software-for-contractors/)), not vendor quotes. Ask each vendor exactly which records sync and in which direction.
 
 ---
 
@@ -281,20 +269,24 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │                                                                              │
 │  SETUP:                                                                      │
 │  ──────                                                                      │
-│  1. Go to Apps → Find Apps → QuickBooks Time                                │
+│  1. Go to All apps → Apps → Find Apps → QuickBooks Time                     │
 │  2. Subscribe and connect                                                    │
 │  3. Sync customers and jobs                                                  │
 │  4. Configure job costing settings                                          │
 │  5. Invite employees to mobile app                                          │
 │  6. Set up approval workflow                                                │
 │                                                                              │
-│  PRICING (2024):                                                             │
-│  ─────────────                                                               │
-│  • Premium: $10/mo + $8/user                                                │
-│  • Elite: $20/mo + $10/user                                                 │
+│  PRICING (as reported, December 2026; confirm with Intuit):                 │
+│  ─────────────────────────────────────────────────────────────────────────  │
+│  • Time Premium: $20/mo + $10/user                                          │
+│  • Time Elite: $40/mo + $12/user                                            │
+│  • Time tracking is bundled with Workforce Premium and Elite payroll.       │
+│    Sources conflict on whether Time is still sold on its own.               │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Price source (secondary): [QuickBooks Time pricing, HRPresso](https://hrpresso.com/blog/quickbooks-time-pricing).
 
 ### BusyBusy (Construction-Specific)
 
@@ -315,11 +307,11 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  • Field notes and photos                                                    │
 │  • Cost code tracking                                                        │
 │                                                                              │
-│  SYNC TO QBO:                                                                │
-│  ─────────────                                                               │
-│  • Time entries with job coding                                              │
-│  • Employee hours                                                            │
-│  • Equipment hours                                                           │
+│  SYNC TO QBO (per the vendor):                                              │
+│  ─────────────────────────────────────────────────────────────────────────  │
+│  • Regular, overtime, double time and PTO hours                             │
+│  • Projects and employees                                                   │
+│  • Confirm cost code and equipment-hour sync before you buy                 │
 │                                                                              │
 │  IDEAL FOR:                                                                  │
 │  ───────────                                                                 │
@@ -343,7 +335,7 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │                                                                              │
 │  Cloud-based estimating for residential builders                            │
 │                                                                              │
-│  SYNC CAPABILITIES:                                                          │
+│  SYNC CAPABILITIES (confirm current list with vendor):                      │
 │  ──────────────────                                                          │
 │  Buildxact → QBO:                                                            │
 │  • Estimates (as QBO Estimates)                                             │
@@ -376,7 +368,7 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  1. MAP COST CODES CORRECTLY                                                 │
-│     • Estimating cost codes → QBO expense accounts                          │
+│     • Estimating cost codes → QBO products/services → accounts              │
 │     • Use consistent structure                                               │
 │     • Document mapping                                                       │
 │                                                                              │
@@ -408,12 +400,13 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │                                                                              │
 │  Native payment processing within QBO                                        │
 │                                                                              │
-│  PAYMENT METHODS:                                                            │
-│  ─────────────────                                                           │
-│  • ACH/Bank Transfer: 1% (up to $10 max)                                    │
-│  • Credit Card: 2.9% + $0.25                                                │
-│  • Invoice payment link                                                      │
-│  • Pay Now button on invoices                                               │
+│  LIST RATES (December 2026; your own rate may differ):                      │
+│  ─────────────────────────────────────────────────────────────────────────  │
+│  • ACH/Bank Transfer: 1%, with NO cap for accounts opened on or after       │
+│    September 6, 2023 (some older accounts keep a $10-$20 cap)               │
+│  • Credit card, online/invoiced: 2.99%                                      │
+│  • Credit card, keyed in: 3.5%                                              │
+│  • Payment link and Pay Now button on invoices                              │
 │                                                                              │
 │  AUTOMATIC RECORDING:                                                        │
 │  ────────────────────                                                        │
@@ -425,21 +418,27 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │                                                                              │
 │  CONSTRUCTION CONSIDERATION:                                                 │
 │  ────────────────────────────                                                │
-│  For large draws ($50,000+):                                                │
-│  CC Fee (2.9%): $1,450+                                                     │
-│  ACH Fee (1%): $500 (or $10 cap depending on plan)                         │
-│                                                                              │
-│  RECOMMENDATION: Use ACH for large payments,                                │
-│  CC for small change orders/service calls                                   │
+│  Fee on a $50,000 draw:                                                     │
+│    ACH at 1%:             $500  (or your cap, if you have one)              │
+│    Card at 2.99%:       $1,495                                              │
+│    Paper check or a wire                                                    │
+│    outside the system:  no percentage fee (bank wire fees may apply)        │
+│                                                                             │
+│  RECOMMENDATION: Take large draws by check, wire or bank-to-bank ACH.       │
+│  Keep cards for small change orders and service calls.                      │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+Sources: [payment rates](https://quickbooks.intuit.com/community/payments-3/what-fees-does-quickbooks-payments-charge-for-online-credit-card-and-ach-payments-in-quickbooks-online-18487) and [ACH cap change](https://quickbooks.intuit.com/learn-support/en-us/payments/ach-fees-used-to-be-10-how-do-we-go-back-to-that/00/1582243) (Intuit community answers). Check your own rate under Settings → Account and settings → Payments.
+
 ### Bill.com Integration
+
+The brand is now BILL.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                    BILL.COM + QBO                                            │
+│                    BILL + QBO                                                │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │  AP automation and approval workflow                                         │
@@ -489,13 +488,12 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  • Attach to transactions                                                    │
 │  • Included with QBO subscription                                           │
 │                                                                              │
-│  HUBDOC (Owned by Intuit)                                                   │
-│  ──────────────────────────                                                  │
-│  • Advanced document capture                                                 │
-│  • Auto-fetch from vendors                                                   │
-│  • OCR data extraction                                                       │
-│  • Create QBO bills automatically                                           │
-│  • Included with QBO subscription                                           │
+│  HUBDOC (owned by Xero, NOT Intuit)                                         │
+│  ─────────────────────────────────────────────────────────────────────────  │
+│  • Document capture and OCR data extraction                                 │
+│  • Syncs to Xero and QuickBooks Online                                      │
+│  • Separate subscription; NOT included with QBO                             │
+│    (reported at about $12/month)                                            │
 │                                                                              │
 │  DEXT (formerly Receipt Bank)                                               │
 │  ─────────────────────────────                                               │
@@ -515,6 +513,8 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+Hubdoc source: [Capterra listing](https://www.capterra.com/p/165724/Hubdoc/).
+
 ### Document Storage
 
 ```
@@ -526,7 +526,7 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  ──────────────────────────                                                  │
 │  • Attach to any transaction                                                │
 │  • Limited organization                                                      │
-│  • Storage limits apply                                                      │
+│  • Per-file size limit (20 MB per Intuit community answers)                 │
 │                                                                              │
 │  SMARTVAULT                                                                  │
 │  ──────────                                                                  │
@@ -544,13 +544,13 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  RECOMMENDED STRUCTURE:                                                      │
 │  ──────────────────────                                                      │
 │  /Jobs                                                                       │
-│    /2024-001 Smith Residence                                                │
+│    /2026-001 Smith Residence                                                │
 │      /Contract                                                               │
 │      /Pay Applications                                                       │
 │      /Lien Waivers                                                           │
 │      /Insurance                                                              │
 │      /Photos                                                                 │
-│    /2024-002 Johnson Remodel                                                │
+│    /2026-002 Johnson Remodel                                                │
 │      /...                                                                    │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
@@ -577,7 +577,7 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  • Invoices                                                                  │
 │  • Bills                                                                     │
 │                                                                              │
-│  Navigation: ⚙️ → Import Data → [Select type]                               │
+│  Navigation: ⚙️ → Import data → [Select type]                               │
 │                                                                              │
 │  IMPORT TIPS:                                                                │
 │  ─────────────                                                               │
@@ -620,11 +620,12 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  ─────────────                                                               │
 │  From list pages: Export (if available)                                     │
 │                                                                              │
-│  BULK EXPORT (QBO Advanced):                                                 │
-│  ────────────────────────────                                                │
-│  • Export all transactions                                                   │
-│  • Custom date ranges                                                        │
-│  • Multiple formats                                                          │
+│  FULL EXPORT:                                                               │
+│  ─────────────────────────────────────────────────────────────────────────  │
+│  • ⚙️ → Export data: choose reports and lists, set the date range,          │
+│    then Export to Excel                                                     │
+│  • Attachments and the audit log may not be included; save them             │
+│    separately                                                               │
 │                                                                              │
 │  THIRD-PARTY EXPORT TOOLS:                                                   │
 │  ──────────────────────────                                                  │
@@ -634,7 +635,7 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │                                                                              │
 │  EXPORT USES:                                                                │
 │  ─────────────                                                               │
-│  • Backup data                                                               │
+│  • Keep your own copy (this is not a restorable backup)                     │
 │  • Analysis in Excel                                                         │
 │  • Share with CPA/Bonding                                                   │
 │  • WIP schedule preparation                                                  │
@@ -663,7 +664,7 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  ❌ MISSING CLASS/JOB                                                        │
 │     Cause: Integration doesn't pass job info                                │
 │     Prevention: Verify job fields sync                                      │
-│     Fix: Manual class assignment                                            │
+│     Fix: Assign the project/class manually                                  │
 │                                                                              │
 │  ❌ SYNC TIMING ISSUES                                                       │
 │     Cause: Data changed in both systems                                     │
@@ -713,8 +714,10 @@ Navigation: Apps → Find Apps (or apps.intuit.com)
 │  ──────────────────────────                                                  │
 │  Steps:                                                                      │
 │  1. Stop sync immediately                                                    │
-│  2. Identify duplicate records                                               │
-│  3. Delete duplicates in QBO                                                │
+│  2. Identify duplicate records                                              │
+│  3. Check whether either copy is paid, deposited, reconciled or in a        │
+│     closed period. Remove the unlinked copy, and involve your CPA if        │
+│     the period is closed                                                    │
 │  4. Check app sync settings                                                 │
 │  5. Re-enable with correct settings                                         │
 │                                                                              │
@@ -764,9 +767,9 @@ MONTHLY INTEGRATION REVIEW:
 │                                                                              │
 │  TOP CONSTRUCTION INTEGRATIONS:                                              │
 │  • Time Tracking: QuickBooks Time                                           │
-│  • Project Mgmt: Procore, Buildertrend, CoConstruct                        │
+│  • Project Mgmt: Procore, Buildertrend, JobTread, Knowify                   │
 │  • Payments: QuickBooks Payments                                            │
-│  • Documents: Hubdoc (included)                                             │
+│  • Documents: QBO receipt capture (built in), Dext, Hubdoc                  │
 │                                                                              │
 │  BEFORE CONNECTING:                                                          │
 │  • Document your requirements                                               │
@@ -784,7 +787,7 @@ MONTHLY INTEGRATION REVIEW:
 With integrations configured:
 - [Time Tracking Guide](../workflows/03-time-tracking-payroll.md) - Detailed time setup
 - [Recording Transactions](../basics/03-recording-transactions.md) - Transaction workflows
-- [Reporting Guide](./01-essential-reports.md) - Using integrated data
+- [Reporting Guide](../reporting/01-essential-reports.md) - Using integrated data
 
 ---
 

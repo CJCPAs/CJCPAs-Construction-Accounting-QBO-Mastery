@@ -88,15 +88,16 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │                                      │                                       │
 │  Balance Sheet: No asset             │  Balance Sheet: Asset (declining)    │
 │                                                                              │
-│  TAX IMPACT:                                                                 │
-│  ───────────                                                                 │
-│  Expensing provides LARGER tax deduction in Year 1                          │
-│  Capitalizing spreads deduction over multiple years                         │
-│                                                                              │
-│  BONDING IMPACT:                                                             │
-│  ──────────────                                                              │
+│  TAX IMPACT:                                                                │
+│  ───────────                                                                │
+│  The tax deduction follows tax rules, not your book entry. An asset you     │
+│  capitalize on the books can still be written off in Year 1 on the          │
+│  return with Section 179 or 100% bonus depreciation (see below).            │
+│                                                                             │
+│  BONDING IMPACT:                                                            │
+│  ──────────────                                                             │
 │  Capitalizing shows HIGHER net income in Year 1                             │
-│  Bonding companies prefer consistent, profitable financials                 │
+│  Sureties and banks generally expect GAAP books, so capitalize              │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -117,25 +118,27 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │  A dollar amount above which items must be capitalized.                     │
 │  Items below threshold are expensed.                                        │
 │                                                                              │
-│  COMMON THRESHOLDS:                                                          │
+│  ILLUSTRATIVE THRESHOLDS (set your own with your CPA):                      │
 │  ───────────────────                                                         │
 │  Small Contractor:    $500 - $1,000                                         │
 │  Mid-Size Contractor: $1,000 - $2,500                                       │
 │  Large Contractor:    $2,500 - $5,000                                       │
 │                                                                              │
-│  IRS DE MINIMIS SAFE HARBOR:                                                 │
-│  ────────────────────────────                                                │
-│  • With audited financials: Up to $5,000 per item                           │
-│  • Without audited financials: Up to $2,500 per item                        │
-│  • Must have written policy                                                  │
-│  • Must apply consistently                                                   │
+│  IRS DE MINIMIS SAFE HARBOR (per invoice or item, annual election):         │
+│  ────────────────────────────                                               │
+│  • WITH an applicable financial statement (AFS): up to $5,000               │
+│  • WITHOUT an AFS: up to $2,500                                             │
+│  • AFS generally means AUDITED. A review or compilation is not an AFS.      │
+│  • Policy must be in place at the START of the tax year; put it in          │
+│    writing (required with an AFS)                                           │
+│  • Must expense the same items on your books                                │
 │                                                                              │
 │  EXAMPLE POLICY:                                                             │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  "All equipment, tools, and furniture with a cost of $2,500 or more         │
+│  "All equipment, tools, and furniture with a cost of more than $2,500       │
 │   and a useful life greater than one year shall be capitalized.             │
-│   Items below $2,500 or with useful life of one year or less shall          │
-│   be expensed in the period of purchase."                                   │
+│   Items costing $2,500 or less, or with a useful life of one year or        │
+│   less, shall be expensed in the period of purchase."                       │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -292,7 +295,7 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │  Materials purchased for specific job → Expense to job immediately          │
 │                                                                              │
 │  Example: Buy $5,000 lumber for Smith job                                   │
-│  Entry: Debit Materials Expense (50100) / Class: Smith                      │
+│  Entry: Debit Materials Expense (51100) / Project: Smith                    │
 │         Credit Accounts Payable                                              │
 │                                                                              │
 │  Pros: Simple, matches cost to job, no inventory tracking                   │
@@ -328,30 +331,40 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                    WIP MATERIALS CONSIDERATION                               │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│                                                                              │
+│                                                                             │
 │  ISSUE: Materials on job site not yet installed                             │
-│                                                                              │
-│  Scenario:                                                                   │
+│                                                                             │
+│  Scenario:                                                                  │
 │  • $50,000 of windows delivered to job site                                 │
 │  • Windows sitting on site, not yet installed                               │
-│  • Job is 40% complete                                                       │
-│                                                                              │
-│  GAAP TREATMENT:                                                             │
-│  Materials stored at job site ARE typically included in cost to date        │
-│  for percentage-of-completion if:                                            │
-│  • Purchased specifically for this job                                      │
-│  • Delivered to job site or specifically stored                             │
-│  • Non-returnable or would be costly to return                              │
-│                                                                              │
-│  PRACTICAL APPROACH FOR QBO:                                                 │
+│  • Job is 40% complete                                                      │
+│                                                                             │
+│  GAAP TREATMENT (ASC 606), ask in this order:                               │
+│                                                                             │
+│  1. Does the CUSTOMER control the windows yet?                              │
+│     NO  → They are your inventory. Leave them out of cost to date.          │
+│     YES → Go to question 2.                                                 │
+│                                                                             │
+│  2. Would counting them distort progress? A separate method may apply       │
+│     when ALL of these are true (ASC 606-10-55-21(b)):                       │
+│     • They are not a distinct promise in the contract                       │
+│     • The customer gets control well before installation                    │
+│     • Their cost is significant to total expected cost                      │
+│     • You bought them from a third party and did not design or make them    │
+│                                                                             │
+│     ALL YES → Remove their cost from BOTH sides of % complete, and          │
+│               recognize revenue equal to their cost (zero margin)           │
+│     ANY NO  → Include them in cost to date as usual                         │
+│                                                                             │
+│  PRACTICAL APPROACH FOR QBO:                                                │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│  1. Expense materials to job when bill received                             │
-│  2. For WIP calculation, materials ON SITE count as cost incurred           │
-│  3. Track "materials in place" vs "materials on hand" if needed             │
-│                                                                              │
-│  Exception: Significant stored materials may need separate tracking         │
-│  for accurate WIP (especially on large commercial projects)                 │
-│                                                                              │
+│  1. Code the bill to the job when received                                  │
+│  2. At month-end, list materials on hand but not installed, by job          │
+│  3. Adjust the WIP schedule for the items the test above pulls out          │
+│                                                                             │
+│  Counting large uninstalled deliveries as progress overstates % complete    │
+│  and earned revenue. Sureties and auditors look for this.                   │
+│                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -373,15 +386,18 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │                                                                              │
 │  THRESHOLDS:                                                                 │
 │  ───────────                                                                 │
-│  • WITH audited or reviewed financials: $5,000 per item/invoice             │
-│  • WITHOUT audited financials: $2,500 per item/invoice                      │
-│                                                                              │
-│  REQUIREMENTS:                                                               │
-│  ─────────────                                                               │
-│  1. Written accounting policy in place at beginning of year                 │
+│  • WITH an applicable financial statement (AFS): $5,000 per item/invoice    │
+│  • WITHOUT an AFS: $2,500 per item/invoice                                  │
+│  • An AFS is generally a CPA-AUDITED statement (or one filed with the       │
+│    SEC or certain agencies). Reviewed statements do not qualify.            │
+│                                                                             │
+│  REQUIREMENTS:                                                              │
+│  ─────────────                                                              │
+│  1. Accounting policy in place at the beginning of the tax year             │
+│     (must be written if you have an AFS; write it down either way)          │
 │  2. Policy states threshold amount                                          │
-│  3. Apply policy consistently to all items                                  │
-│  4. Treat same for books and tax                                            │
+│  3. All or nothing: an item over the limit gets no partial safe harbor      │
+│  4. Expense the same items on your books                                    │
 │                                                                              │
 │  HOW TO ELECT:                                                               │
 │  ─────────────                                                               │
@@ -394,7 +410,7 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │                                                                              │
 │  ABC Construction, LLC                                                       │
 │  Capitalization Policy                                                       │
-│  Effective: January 1, 2024                                                  │
+│  Effective: January 1, 20__ (adopt BEFORE the year starts)                  │
 │                                                                              │
 │  "ABC Construction, LLC has established a policy to expense amounts         │
 │   paid for the acquisition or production of property when the amount        │
@@ -409,6 +425,8 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+Sources: [IRS tangible property regulations FAQ](https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations), [Treas. Reg. 1.263(a)-1(f)](https://www.law.cornell.edu/cfr/text/26/1.263(a)-1).
+
 ### Section 179 Deduction
 
 ```
@@ -421,11 +439,17 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │  Allows immediate deduction of cost of qualifying property instead          │
 │  of depreciating over multiple years.                                       │
 │                                                                              │
-│  2024 LIMITS (verify annually):                                              │
-│  ──────────────────────────────                                              │
-│  • Maximum deduction: $1,220,000                                            │
-│  • Phase-out starts at: $3,050,000 in purchases                             │
-│  • Must have taxable income (can't create loss)                             │
+│  LIMITS (verify annually):                                                  │
+│  ──────────────────────────────                                             │
+│                          Tax year 2025   Tax year 2026   Tax year 2027      │
+│  Maximum deduction:      $2,500,000      $2,560,000      $2,640,000         │
+│  Phase-out starts at:    $4,000,000      $4,090,000      $4,230,000         │
+│  Heavy SUV cap:             $31,300         $32,000         $33,100         │
+│                                                                             │
+│  • Phase-out: the limit drops $1 for each $1 of purchases over the start    │
+│  • Limited to business taxable income; the excess carries forward           │
+│  • Must be used more than 50% for business                                  │
+│  • States may set lower limits                                              │
 │                                                                              │
 │  QUALIFYING PROPERTY:                                                        │
 │  ────────────────────                                                        │
@@ -433,7 +457,8 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │  ✅ Certain computer software                                               │
 │  ✅ Qualified improvement property                                          │
 │  ❌ Land                                                                     │
-│  ❌ Buildings (most)                                                         │
+│  ❌ Buildings (except qualified improvements, roofs, HVAC, fire,            │
+│     alarm, and security systems on nonresidential buildings)                │
 │  ❌ Inventory                                                                │
 │                                                                              │
 │  CONSTRUCTION EXAMPLE:                                                       │
@@ -455,6 +480,8 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+Sources: [Rev. Proc. 2025-32 (2026)](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), [Rev. Proc. 2026-35 (2027)](https://www.irs.gov/pub/irs-drop/rp-26-35.pdf), [Form 4562 instructions](https://www.irs.gov/instructions/i4562).
+
 ### Bonus Depreciation
 
 ```
@@ -466,35 +493,41 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │  ───────────                                                                 │
 │  Additional first-year depreciation deduction on qualifying property.       │
 │                                                                              │
-│  CURRENT RATES (phasing down):                                               │
-│  ─────────────────────────────                                               │
-│  2023: 80%                                                                   │
-│  2024: 60%                                                                   │
-│  2025: 40%                                                                   │
-│  2026: 20%                                                                   │
-│  2027+: 0% (unless Congress extends)                                        │
+│  CURRENT RATE: 100%, permanent, for property ACQUIRED after                 │
+│  January 19, 2025 (Public Law 119-21)                                       │
+│  ─────────────────────────────                                              │
+│  The written binding contract date controls, not only the delivery date.    │
+│                                                                             │
+│  Acquired BEFORE January 20, 2025, by year placed in service:               │
+│  2023: 80%    2024: 60%    2025: 40%    2026: 20%    2027+: 0%              │
 │                                                                              │
 │  KEY DIFFERENCES FROM 179:                                                   │
 │  ──────────────────────────                                                  │
 │  • No income limitation (can create tax loss)                               │
 │  • No dollar cap                                                             │
 │  • Applies automatically (can elect out)                                    │
-│  • Can be used on new AND used property                                     │
+│  • Can be used on new AND used property (used must be new to you)           │
+│  • Many states do not follow federal bonus; check before you plan           │
 │                                                                              │
-│  EXAMPLE (2024):                                                             │
+│  EXAMPLE (bought and placed in service in 2026):                            │
 │  ─────────────────────────────────────────────────────────────────────────  │
-│                                                                              │
-│  Equipment cost: $100,000                                                    │
-│  5-year property, half-year convention                                       │
-│                                                                              │
-│  Bonus depreciation (60%):   $60,000                                        │
-│  Regular depreciation:       $8,000 (20% of $40,000)                        │
-│  Year 1 total deduction:     $68,000                                        │
-│                                                                              │
-│  Remaining to depreciate:    $32,000 over years 2-6                         │
+│                                                                             │
+│  Equipment cost: $100,000 (5-year property)                                 │
+│  Bonus depreciation (100%):   $100,000                                      │
+│  Year 1 total deduction:      $100,000                                      │
+│  Remaining to depreciate:           $0                                      │
+│                                                                             │
+│  SAME MACHINE, binding contract signed before January 20, 2025,             │
+│  placed in service in 2026 (20% rate, half-year convention):                │
+│  Bonus depreciation (20%):     $20,000                                      │
+│  Regular depreciation:         $16,000 (20% of $80,000)                     │
+│  Year 1 total deduction:       $36,000                                      │
+│  Remaining to depreciate:      $64,000 over years 2-6                       │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Sources: [IRS Notice 2026-11](https://www.irs.gov/pub/irs-drop/n-26-11.pdf), [IRS Publication 946](https://www.irs.gov/pub/irs-pdf/p946.pdf).
 
 ---
 
@@ -506,40 +539,41 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 
 ```
 1. Create Fixed Asset Account (if needed)
-   Navigation: ⚙️ → Chart of Accounts → New
+   Navigation: ⚙️ → Chart of accounts → New (or All apps → Accounting)
 
    Account Type: Fixed Assets
    Detail Type: Machinery & Equipment
-   Name: 15100 - Construction Equipment
+   Name: 15400 - Equipment - Heavy
    
    (Also create accumulated depreciation account)
    Account Type: Fixed Assets
    Detail Type: Accumulated Depreciation
-   Name: 15150 - Accum Depr - Equipment
+   Name: 15450 - Accum Depr - Heavy Equipment
 
 2. Record Equipment Purchase
 
    OPTION A: Paid by Check
-   Navigation: + New → Check
+   Navigation: + Create → Check
    
    Pay to: Equipment Vendor
-   Account: 15100 Construction Equipment
+   Account: 15400 Equipment - Heavy
    Amount: $73,500 (full capitalized cost)
    Memo: 2024 CAT 420 Backhoe SN: ABC123
    
    OPTION B: Financed/Note
-   Navigation: + New → Journal Entry
+   Navigation: + Create → Journal entry
    
-   Debit: 15100 Construction Equipment  $73,500
-   Credit: 27000 Equipment Loans Payable $73,500
+   Debit: 15400 Equipment - Heavy        $73,500
+   Credit: 27400 Note Payable - Equipment Loans  $73,500
    Memo: 2024 CAT 420 Backhoe, financed through CAT Financial
 
 3. Set Up Depreciation
    Navigation: Use recurring journal entry or manual monthly entry
    
-   Debit: 60400 Depreciation Expense   $1,225
-   Credit: 15150 Accum Depr Equipment  $1,225
+   Debit: 62600 Depreciation - Equipment  $815.48
+   Credit: 15450 Accum Depr - Heavy Equip $815.48
    Memo: Monthly depreciation - 2024 Backhoe
+   (($73,500 cost - $5,000 salvage) / 84 months)
 ```
 
 ### Recording Small Tools (Expense)
@@ -557,18 +591,19 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │  ├─────────────────┬─────────────────────────────┬────────────────────┤    │
 │  │ ACCOUNT         │ DESCRIPTION                 │ AMOUNT             │    │
 │  ├─────────────────┼─────────────────────────────┼────────────────────┤    │
-│  │ 50600 Small     │ Dewalt 20V Drill Kit       │ $299.00            │    │
-│  │ Tools & Supplies│                             │                    │    │
+│  │ 62800 Small     │ Dewalt 20V Drill Kit       │ $299.00            │    │
+│  │ Tools - Shop    │                             │                    │    │
 │  │ Class: OVERHEAD │                             │                    │    │
 │  ├─────────────────┼─────────────────────────────┼────────────────────┤    │
-│  │ 50600 Small     │ Circular Saw               │ $189.00            │    │
-│  │ Tools & Supplies│                             │                    │    │
+│  │ 62800 Small     │ Circular Saw               │ $189.00            │    │
+│  │ Tools - Shop    │                             │                    │    │
 │  │ Class: OVERHEAD │                             │                    │    │
 │  ├─────────────────┴─────────────────────────────┼────────────────────┤    │
 │  │                                       TOTAL:  │ $488.00            │    │
 │  └───────────────────────────────────────────────┴────────────────────┘    │
 │                                                                              │
-│  Note: Items under $2,500 threshold - expensed per de minimis policy       │
+│  Note: Items at or under $2,500 - expensed per de minimis policy            │
+│  Bought for one job? Use 54400 Small Tools - Job and select the project.    │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -580,8 +615,9 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │                    FIXED ASSET TRACKING                                      │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  QBO doesn't have built-in fixed asset management.                          │
-│  Options for tracking details:                                               │
+│  QBO ADVANCED has a Fixed assets feature: it stores the asset, builds       │
+│  the book depreciation schedule, and posts the monthly entries.             │
+│  Simple Start, Essentials, and Plus do not. On those plans, use:            │
 │                                                                              │
 │  OPTION 1: SPREADSHEET SUB-REGISTER                                          │
 │  ───────────────────────────────────                                         │
@@ -596,28 +632,32 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │  • Accumulated depreciation                                                  │
 │  • Net book value                                                            │
 │                                                                              │
-│  OPTION 2: QBO ADVANCED CUSTOM FIELDS                                        │
-│  ─────────────────────────────────────                                       │
-│  Add custom fields to transactions:                                          │
-│  • Asset ID                                                                  │
-│  • Serial Number                                                             │
+│  OPTION 2: QBO CUSTOM FIELDS                                                │
+│  ─────────────────────────────────────                                      │
+│  Add custom fields to transactions (Plus: 4, Advanced: 12 each):            │
+│  • Asset ID                                                                 │
+│  • Serial Number                                                            │
 │                                                                              │
 │  OPTION 3: THIRD-PARTY APP                                                   │
 │  ────────────────────────                                                    │
 │  • Asset Panda                                                               │
 │  • Asset Tiger                                                               │
-│  • Integrate with QBO                                                        │
+│  • Confirm current QBO integration with the vendor                          │
 │                                                                              │
-│  Sample spreadsheet columns:                                                 │
+│  Sample at 3/31/2024 (full month taken in the month of purchase):           │
 │  ─────────────────────────────────────────────────────────────────────────  │
 │  ID    │Description        │Purchase│ Cost   │Life│Mo Depr│Accum   │NBV    │
 │  ──────┼───────────────────┼────────┼────────┼────┼───────┼────────┼───────│
-│  EQ001 │2024 CAT 420       │01/15/24│$73,500 │84  │$875   │$2,625  │$70,875│
-│  EQ002 │2022 Ford F-250    │03/10/22│$55,000 │60  │$917   │$22,008 │$32,992│
-│  EQ003 │Trailer 20ft       │06/01/23│$8,500  │84  │$101   │$909    │$7,591 │
+│  EQ001 │2024 CAT 420       │01/15/24│$73,500 │84  │$815   │$2,446  │$71,054│  │
+│  EQ002 │2022 Ford F-250    │03/10/22│$55,000 │60  │$917   │$22,917 │$32,083│  │
+│  EQ003 │Trailer 20ft       │06/01/23│$8,500  │84  │$101   │$1,012  │$7,488 │  │
+│                                                                             │
+│  EQ001 uses $5,000 salvage value; the others use none.                      │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+Source: [Fixed assets in QuickBooks Online Advanced](https://quickbooks.intuit.com/learn-support/en-us/help-article/fixed-assets/add-manage-fixed-assets-quickbooks-online-advanced/L19788yU0_US_en_US).
 
 ---
 
@@ -636,7 +676,7 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │                                                                              │
 │  Example: $73,500 backhoe, 7-year life, $5,000 salvage                      │
 │  Annual: ($73,500 - $5,000) / 7 = $9,786/year                               │
-│  Monthly: $815.50                                                            │
+│  Monthly: $815.48                                                           │
 │                                                                              │
 │  MACRS (Required for Tax)                                                    │
 │  ────────────────────────                                                    │
@@ -683,8 +723,8 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 │  ┌─────────────────────────────────────────────────────────────────────┐    │
 │  │ ACCOUNT                        │ DEBIT      │ CREDIT     │ CLASS   │    │
 │  ├────────────────────────────────┼────────────┼────────────┼─────────┤    │
-│  │ 60400 Depreciation Expense     │ $2,500.00  │            │ EQUIP   │    │
-│  │ 15150 Accum Depr - Equipment   │            │ $2,500.00  │         │    │
+│  │ 62600 Depreciation - Equipment │ $2,500.00  │            │ EQUIP   │    │
+│  │ 15450 Accum Depr - Heavy Equip │            │ $2,500.00  │         │    │
 │  └────────────────────────────────┴────────────┴────────────┴─────────┘    │
 │                                                                              │
 │  Memo: March 2024 depreciation - all equipment per schedule                 │
@@ -694,7 +734,7 @@ Understanding when to capitalize versus expense equipment and materials is cruci
 └─────────────────────────────────────────────────────────────────────────────┘
 
 TIP: Create as RECURRING JOURNAL ENTRY
-Navigation: ⚙️ → Recurring Transactions → New → Journal Entry
+Navigation: ⚙️ → Recurring transactions → New → Journal entry
 Set to Monthly, automatic posting
 ```
 
@@ -728,11 +768,12 @@ Set to Monthly, automatic posting
 │  Charge to job: 40 × $19.17 = $766.80                                       │
 │                                                                              │
 │  Journal Entry:                                                              │
-│  Debit: 50300 Equipment Costs    $766.80  Class: Smith                      │
-│  Credit: 50300 Equipment Costs   $766.80  Class: EQUIPMENT                  │
-│  (Or use Equipment Revenue account for credit)                              │
+│  Debit: 54100 Equipment - Owned Charges  $766.80  Project: Smith            │
+│  Credit: 62900 Equip Costs Applied to Jobs $766.80 (no project)             │
+│  The credit side offsets the depreciation, fuel, and repairs you already    │
+│  expensed. Do not credit customer revenue: you have not billed anyone.      │
 │                                                                              │
-│  METHOD 2: PRO-RATA BY REVENUE                                               │
+│  METHOD 2: PRO-RATA BY REVENUE (least accurate)                             │
 │  ─────────────────────────────                                               │
 │  Allocate depreciation based on job revenue percentage                      │
 │                                                                              │
@@ -745,7 +786,7 @@ Set to Monthly, automatic posting
 │  Track actual fuel, maintenance by job                                       │
 │  Depreciation allocated by hours                                             │
 │                                                                              │
-│  See: [Equipment Allocation Tutorial](../tutorials/07-equipment-allocation.md)
+│  See the Equipment Allocation Tutorial (link under Next Steps)              │
 │                                                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -805,9 +846,9 @@ Set to Monthly, automatic posting
 │     Example: Capitalize $1,500 saw but expense $2,000 tool                  │
 │     Fix: Apply threshold consistently to all purchases                      │
 │                                                                              │
-│  ❌ MISTAKE 2: No written policy                                            │
-│     Risk: Can't use de minimis safe harbor                                 │
-│     Fix: Create and date policy before year-end                            │
+│  ❌ MISTAKE 2: No policy in place before the year starts                    │
+│     Risk: Can't use de minimis safe harbor for that year                    │
+│     Fix: Adopt and date the policy by the first day of the tax year         │
 │                                                                              │
 │  ❌ MISTAKE 3: Forgetting sales tax/freight in cost                        │
 │     Example: Capitalize $50,000 but ignore $4,500 sales tax                │
@@ -846,7 +887,7 @@ Set to Monthly, automatic posting
 │                    CAPITALIZATION QUICK REFERENCE                            │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
-│  THRESHOLD (without audited financials): $2,500                             │
+│  DE MINIMIS LIMIT (no applicable/audited financial statement): $2,500       │
 │                                                                              │
 │  CAPITALIZE IF:                                                              │
 │  • Cost > $2,500 AND                                                        │
@@ -862,13 +903,13 @@ Set to Monthly, automatic posting
 │  ✅ Delivery/freight                                                        │
 │  ✅ Installation                                                             │
 │                                                                              │
-│  TAX ACCELERATION OPTIONS:                                                   │
-│  • Section 179: Immediate deduction up to $1,220,000 (2024)                │
-│  • Bonus Depreciation: 60% first year (2024)                               │
+│  TAX ACCELERATION OPTIONS:                                                  │
+│  • Section 179: up to $2,560,000 (2026); $2,640,000 (2027)                  │
+│  • Bonus: 100% if acquired after January 19, 2025                           │
 │                                                                              │
 │  TYPICAL DEPRECIATION LIVES:                                                 │
 │  • Vehicles: 5 years                                                        │
-│  • Equipment: 5-7 years                                                     │
+│  • Construction equipment: 5 years for tax; 5-15 for books                  │
 │  • Buildings: 39 years (commercial)                                         │
 │                                                                              │
 │  REQUIRED DOCUMENTATION:                                                     │

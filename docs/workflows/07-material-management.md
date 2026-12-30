@@ -1,8 +1,10 @@
 # Material Management for Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Materials typically represent 30-50% of construction costs. Proper material management—tracking purchases, deliveries, storage, and job allocation—is essential for job costing accuracy and profitability.
+Materials are often one of the largest construction costs. Proper material management—tracking purchases, deliveries, storage, and job allocation—is essential for job costing accuracy and profitability.
 
 This guide covers material tracking in QuickBooks Online for construction companies.
 
@@ -67,9 +69,9 @@ When purchasing materials for Job A:
 
 Bill Entry:
   Vendor: ABC Lumber Supply
-  Account: 51200 Materials - Lumber
+  Account: 51100 Materials - Lumber and Framing
   Amount: $5,000
-  Customer: Job A - Smith Residence
+  Customer/Project: Job A - Smith Residence
   Memo: Framing lumber per PO-2024-045
 
 Result: Cost immediately hits Job A
@@ -87,10 +89,10 @@ Result: Cost immediately hits Job A
 - Fabrication shops
 - Service contractors with truck stock
 
-**QBO Inventory Setup:**
+**QBO Inventory Setup** (needs Plus or Advanced; QBO values inventory at [FIFO](https://quickbooks.intuit.com/learn-support/en-us/help-article/inventory-management/fifo-used-inventory-cost-accounting/L1x3hkunE_US_en_US); Advanced also offers moving average):
 
 1. **Enable Inventory:**
-   - Settings → Account and Settings → Sales
+   - ⚙️ → Account and settings → Sales → Products and services
    - Turn on "Track inventory quantity on hand"
 
 2. **Create Inventory Items:**
@@ -101,13 +103,14 @@ Result: Cost immediately hits Job A
    Reorder Point: 20
    Cost: $12.00
    Sales Price: $18.00 (if you sell materials)
-   Asset Account: 13000 Inventory
-   COGS Account: 51300 Materials - Plumbing
+   Asset Account: 12000 Inventory - Materials
+   COGS Account: 51400 Materials - Plumbing
    ```
 
 3. **Issue to Jobs:**
-   - Create Invoice or Sales Receipt to internal customer
-   - Or use Inventory Adjustment
+   - Billable (T&M): add the item to the customer's invoice for that project. QBO moves the cost from inventory to COGS.
+   - Not billed separately (lump sum): use an Inventory quantity adjustment, with the materials COGS account as the adjustment account. If the form has no project field, assign the cost to the job with a journal entry.
+   - Do **not** create an invoice or sales receipt to a made-up "internal customer." It records revenue and receivables that do not exist.
 
 ### Option 3: Stored Materials (WIP)
 
@@ -121,17 +124,19 @@ Result: Cost immediately hits Job A
 - Long-lead items (windows, equipment)
 - AIA billing with stored materials
 
-**QBO Setup:**
+**First ask who controls the material.** If you still control it (your yard, could go to another job), it is your asset. If the customer has taken control, for example by paying for stored materials with title passing, it is contract cost, and a special zero-margin rule may apply. See [Work in Progress Materials](./04-equipment-capitalization.md#work-in-progress-materials).
+
+**QBO Setup (material you still control):**
 ```
 When materials arrive but aren't installed:
 
 Purchase Entry:
-  Debit: 13100 Stored Materials - Job A    $25,000
+  Debit: 12200 Stored Materials (Job A)    $25,000
   Credit: Accounts Payable                         $25,000
 
 When installed:
-  Debit: 51200 Materials - Windows (Job A) $25,000
-  Credit: 13100 Stored Materials - Job A           $25,000
+  Debit: 51900 Materials - Other (windows, Job A) $25,000
+  Credit: 12200 Stored Materials (Job A)           $25,000
 ```
 
 ---
@@ -141,39 +146,29 @@ When installed:
 ### Recommended Structure
 
 ```
-MATERIAL ACCOUNTS
+MATERIAL ACCOUNTS (match the COA CSV template; "add" = not in the CSV)
 
 ASSETS
-13000 Inventory (if using inventory)
-├── 13100 Inventory - Lumber
-├── 13200 Inventory - Plumbing
-├── 13300 Inventory - Electrical
-└── 13400 Inventory - General
-
-13500 Stored Materials (for WIP tracking)
-├── 13510 Stored Materials - Job A
-├── 13520 Stored Materials - Job B
-└── 13530 Stored Materials - Job C
+12000 Inventory - Materials (if using inventory)
+12200 Stored Materials (add; track jobs with Projects, not one
+      account per job, because Plus is limited to 250 accounts)
 
 COST OF GOODS SOLD
-51000 Materials
-├── 51100 Materials - Lumber & Framing
-├── 51200 Materials - Concrete
-├── 51300 Materials - Plumbing
-├── 51400 Materials - Electrical
-├── 51500 Materials - HVAC
-├── 51600 Materials - Roofing
-├── 51700 Materials - Drywall & Paint
-├── 51800 Materials - Flooring
-├── 51900 Materials - Fixtures & Hardware
-└── 51950 Materials - Other
-
-52000 Consumables & Small Tools
-├── 52100 Fasteners & Adhesives
-├── 52200 Blades, Bits & Abrasives
-├── 52300 Safety Supplies
-└── 52400 Other Consumables
+51100 Materials - Lumber and Framing
+51200 Materials - Concrete and Masonry
+51300 Materials - Electrical
+51400 Materials - Plumbing
+51500 Materials - HVAC
+51600 Materials - Roofing
+51700 Materials - Finishes and Trim (drywall, paint, flooring)
+51800 Materials - Hardware and Fasteners
+51900 Materials - Other
+51950 Materials - Consumables (add; blades, bits, adhesives)
+54400 Small Tools - Job
+55800 Safety Equipment
 ```
+
+Account limit source: [QBO usage limits](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US).
 
 ---
 
@@ -259,16 +254,19 @@ Memo: Returned excess 2x4s, RA#12345
 ```
 Journal Entry:
 
-Debit: 67000 Theft & Casualty Loss     $5,000
+Debit: 67300 Theft & Casualty Loss (add account) $5,000
 Credit: 51100 Materials - Lumber               $5,000
 
 Memo: Lumber stolen from Job A site, police report #12345
+
+This takes the loss out of job cost, so it does not inflate % complete.
+The replacement lumber is a normal job cost.
 ```
 
 **File Insurance Claim:**
 - Document loss thoroughly
 - Provide police report
-- Record insurance recovery when received
+- Record insurance recovery when it is probable (up to the loss) or received; ask your CPA
 
 ---
 
@@ -298,10 +296,10 @@ Usage:
   Job C: 25 sheets (25%)
 
 Allocation Entry:
-  Debit: 51700 Materials - Drywall (Job A)    $600
-  Debit: 51700 Materials - Drywall (Job B)    $525
-  Debit: 51700 Materials - Drywall (Job C)    $375
-  Credit: 13100 Inventory - Drywall                   $1,500
+  Debit: 51700 Materials - Finishes (Job A)    $600
+  Debit: 51700 Materials - Finishes (Job B)    $525
+  Debit: 51700 Materials - Finishes (Job C)    $375
+  Credit: 12000 Inventory - Materials                 $1,500
 ```
 
 ### Consumables Allocation
@@ -415,7 +413,7 @@ TOTAL                  $270,000    $272,500     ($2,500)      100.9%
 - Should be tracked separately
 
 ```
-WASTE FACTOR BY MATERIAL TYPE
+WASTE FACTOR BY MATERIAL TYPE (rough illustrations; use your own history)
 
 Material              Normal Waste    Abnormal If >
 ─────────────────────────────────────────────────────
@@ -435,8 +433,8 @@ Plumbing pipe            5-8%           12%
 ```
 Journal Entry:
 
-Debit: 1000 Cash (or Receivable)       $200
-Credit: 51950 Materials - Other                 $200
+Debit: 10000 Checking - Operating (or Receivable)  $200
+Credit: 51900 Materials - Other (Job A)            $200
 
 Memo: Scrap metal sold from Job A
 ```

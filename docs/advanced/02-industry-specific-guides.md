@@ -1,5 +1,7 @@
 # Industry-Specific Construction Accounting Guides
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 While the core principles of construction accounting apply across all trades, each segment of the construction industry has unique requirements, common practices, and specific challenges in QuickBooks Online.
@@ -9,6 +11,8 @@ This guide covers accounting considerations for:
 - **Commercial Contractors** (General contractors, tenant improvement)
 - **Specialty Trade Contractors** (Electrical, plumbing, HVAC, concrete, etc.)
 - **Design-Build Firms** (Combined design and construction)
+
+> **Account and class limits:** QBO Plus allows 250 accounts and 40 classes and locations combined; Advanced is [unlimited](https://quickbooks.intuit.com/learn-support/en-us/help-article/intuit-subscriptions/learn-usage-limits-quickbooks-online/L6THMltE4_US_en_US) (December 2026). The sample charts below are alternatives to the [main template](../templates/09-chart-of-accounts.md) and reuse some of its numbers for different accounts. Pick one chart, and push detail into Products/Services instead of adding an account for every trade. Dollar and percentage ranges in the segment boxes are illustrative, not survey data.
 
 ---
 
@@ -126,18 +130,29 @@ Most residential contracts use a **draw schedule** rather than progress billing:
 **In QBO:**
 1. Create the full contract as an Estimate
 2. Invoice each draw by converting portion of Estimate
-3. Track % complete against draw schedule
+3. Compare each draw to actual % complete (cost-to-cost)
+
+**Watch for:**
+- **A draw is not revenue.** Money billed at contract signing, before work starts, is a contract liability (over-billing). Recognize revenue as work is performed.
+- **Down payment limits.** Some states cap deposits on residential work. California, for instance, limits home improvement down payments to the lesser of 10% or $1,000. Check your state's home improvement contract law before using the 10% signing draw above.
 
 #### Spec Home Accounting
 
 **Key Difference:** You own the inventory until sale.
 
 **QBO Treatment:**
-1. Track costs as "Construction in Progress" (Asset account)
+1. Track costs, *including the lot*, as "Construction in Progress" (an inventory asset, not a fixed asset)
 2. When sold, transfer to Cost of Goods Sold
 3. Revenue recognized at closing
 
+*Example: $60,000 lot plus $150,000 of construction, sold for $285,000 (closing costs ignored).*
+
 ```
+SPEC HOME JOURNAL ENTRY - Lot Purchase
+
+Debit: Construction in Progress - 123 Oak St    $60,000
+Credit: Cash (or Land Loan)                               $60,000
+
 SPEC HOME JOURNAL ENTRY - During Construction
 
 Debit: Construction in Progress - 123 Oak St    $150,000
@@ -145,12 +160,14 @@ Credit: Accounts Payable (or Cash)                        $150,000
 
 SPEC HOME JOURNAL ENTRY - At Sale
 
-Debit: Cost of Goods Sold - Spec Homes          $150,000
-Credit: Construction in Progress - 123 Oak St             $150,000
+Debit: Cost of Goods Sold - Spec Homes          $210,000
+Credit: Construction in Progress - 123 Oak St             $210,000
 
-Debit: Cash (or Accounts Receivable)            $225,000
-Credit: Sales Revenue - Spec Homes                        $225,000
+Debit: Cash (or Accounts Receivable)            $285,000
+Credit: Sales Revenue - Spec Homes                        $285,000
 ```
+
+Gross profit: $285,000 - $210,000 = $75,000 (26.3%). At closing, the seller's settlement statement usually nets the construction loan payoff and closing costs out of the cash you receive, so record those lines too. Larger builders may also have to capitalize interest and indirect costs; ask your CPA.
 
 ### Residential-Specific Considerations
 
@@ -162,6 +179,7 @@ Credit: Sales Revenue - Spec Homes                        $225,000
 | **Model homes** | Capitalize costs, amortize over sales period |
 | **Lot purchases** | Track land inventory separately |
 | **HOA fees** | May be builder's responsibility until sale |
+| **Tax method** | Home construction contracts (buildings with four or fewer units) are exempt from the federal percentage-of-completion requirement; for contracts entered into in tax years beginning after July 4, 2025, the exemption extends to most residential projects, including apartments ([IRC §460](https://www.law.cornell.edu/uscode/text/26/460)). GAAP books still follow ASC 606 |
 
 ---
 
@@ -184,7 +202,7 @@ COMMERCIAL GC TYPES
 │  • Fee-based engagement                                                          │
 │  • GMP or Cost-Plus common                                                       │
 │  • Involved during design                                                        │
-│  • Less risk, advisory role                                                      │
+│  • CM as advisor: low risk. CM at-risk (GMP): carries cost overruns              │
 │                                                                                  │
 │  DESIGN-BUILD                                                                    │
 │  • Single contract for design + build                                            │
@@ -238,8 +256,9 @@ COMMERCIAL GC TYPES
 │   ├── 53600 Div 08 - Doors/Windows
 │   ├── 53700 Div 09 - Finishes
 │   ├── 53800 Div 10-14 - Specialties/Conveying
-│   ├── 53900 Div 15 - Mechanical
-│   └── 54000 Div 16 - Electrical
+│   ├── 53900 Div 21-23 - Fire Suppression/Plumbing/HVAC
+│   ├── 54000 Div 26-28 - Electrical/Low Voltage/Security
+│   └── 54100 Div 31-33 - Earthwork/Exterior/Utilities
 │
 └── 55000 Other Direct Costs
     ├── 55100 Permits & Fees
@@ -247,12 +266,14 @@ COMMERCIAL GC TYPES
     └── 55300 Insurance (Project-specific)
 ```
 
+Division numbers follow current MasterFormat. Older 16-division specs used Div 15 (Mechanical) and Div 16 (Electrical).
+
 ### Commercial-Specific Features
 
 #### General Conditions Tracking
 
 **What Are General Conditions?**
-Project overhead that doesn't go into the building:
+Job-site overhead that doesn't become part of the building:
 - Project manager/superintendent salaries
 - Job site trailer, utilities
 - Temporary facilities (fencing, power, water)
@@ -266,7 +287,7 @@ Project overhead that doesn't go into the building:
 
 #### Subcontractor-Heavy Operations
 
-Commercial GCs often subcontract 80-95% of work.
+Commercial GCs often subcontract most of the work.
 
 **QBO Subcontractor Management:**
 ```
@@ -283,7 +304,7 @@ For each major subcontract:
 
 #### AIA Billing Requirements
 
-Commercial projects typically require AIA forms:
+Commercial projects often require AIA forms (or an owner's equivalent):
 - **G702** - Application and Certificate for Payment
 - **G703** - Continuation Sheet (Schedule of Values)
 
@@ -293,13 +314,13 @@ See [AIA Forms Companion Guide](./03-aia-forms-companion.md) for detailed instru
 
 | Issue | Commercial Approach |
 |-------|---------------------|
-| **Retainage** | Typically 10% until 50%, then 5% |
-| **Liquidated damages** | Track schedule; may be liability |
+| **Retainage** | Set by contract, commonly 5-10%, sometimes reduced at 50% complete. **State law may cap it** |
+| **Liquidated damages** | Track schedule; expected damages reduce the transaction price (revenue) |
 | **Payment bond claims** | Respond to sub/supplier claims |
 | **Certified payroll** | Government/public work requirements |
 | **OCIP/CCIP** | Owner/Contractor-controlled insurance |
 | **Schedule of Values** | Detailed SOV for billing |
-| **Substantial completion** | Triggers warranty, retention release |
+| **Substantial completion** | Often starts warranty; may trigger retention release (check contract) |
 
 ---
 
@@ -418,8 +439,8 @@ Many trades prefabricate in-shop:
 
 **QBO Treatment:**
 1. Track shop labor separately from field labor
-2. Material issued to job when fabricated (not when installed)
-3. Consider WIP for large fabrication backlogs
+2. Hold standard, reusable assemblies in inventory until they are issued to a job
+3. Charge job-specific assemblies to the job, but ask your CPA how to treat large uninstalled items in % complete. Cost-to-cost can overstate progress when expensive materials are bought but not installed (ASC 606-10-55-21)
 
 ```
 PREFAB FLOW
@@ -486,7 +507,7 @@ DESIGN-BUILD STRUCTURE
 │                                    └───────────────┘                             │
 │                                                                                  │
 │  Revenue Recognition Challenge:                                                  │
-│  • Design fees earned differently than construction                              │
+│  • Is design a separate obligation, or one integrated project?                   │
 │  • May have percentage fee on construction                                       │
 │  • Need to track both components                                                 │
 │                                                                                  │
@@ -537,14 +558,14 @@ DESIGN-BUILD STRUCTURE
 
 ### Design-Build Revenue Recognition
 
-**Challenge:** Two types of revenue in one contract
+**Challenge:** Two types of work in one contract. Which approach applies depends on whether design and construction are *distinct* under ASC 606. It is a judgment about the contract, not a free choice, so document it.
 
-**Approach 1: Separate Performance Obligations**
+**Approach 1: Separate Performance Obligations** (design is distinct, for example the owner could take the design to another builder)
 - Recognize design fees as design work completes
 - Recognize construction revenue using POC
 - May require separate WIP tracking
 
-**Approach 2: Combined POC**
+**Approach 2: Combined POC** (common when you deliver one integrated design-build project)
 - Treat entire project as single performance obligation
 - Use total contract cost for % complete
 - Include design costs in estimate
@@ -588,14 +609,14 @@ Classes:
 
 **Use Customers/Projects for Jobs:**
 ```
-Each job is a Customer or Project, classified into the appropriate segment.
+Each job is a Project under its Customer. Tag its transactions with the segment's Class.
 ```
 
 ### Multi-Segment Reporting
 
 **Key Reports:**
 1. **P&L by Class** - Profitability by segment
-2. **P&L by Customer** - Profitability by job
+2. **Project Profitability / P&L by Customer** - Profitability by job
 3. **Revenue by Class** - Segment mix
 4. **Overhead Allocation** - Fair share to each segment
 
@@ -612,7 +633,7 @@ Each job is a Customer or Project, classified into the appropriate segment.
 | **Plumbing** | State/local plumbing license, master plumber |
 | **HVAC** | HVAC license, EPA refrigerant certification |
 | **Roofing** | Roofing contractor license in many states |
-| **Residential** | Home builder license, warranty programs |
+| **Residential** | Home builder license, warranty programs (varies by state) |
 | **Fire Protection** | Fire suppression contractor license |
 
 ### Insurance Variations by Segment
@@ -637,7 +658,7 @@ Each job is a Customer or Project, classified into the appropriate segment.
 - Warranty accrual important
 
 ### Commercial
-- AIA billing required
+- AIA-style billing common
 - Subcontractor-heavy (manage compliance)
 - General conditions tracking
 - Schedule of Values critical

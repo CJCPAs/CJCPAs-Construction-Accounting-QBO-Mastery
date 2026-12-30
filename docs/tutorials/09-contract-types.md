@@ -1,10 +1,16 @@
 # Contract Types Deep Dive: T&M, Cost-Plus, GMP & Unit Price
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Not all construction contracts are created equal. While the core tutorials focus on fixed-price (lump sum) contracts with percentage-of-completion accounting, contractors frequently work with other contract structures that require different accounting approaches.
 
 This guide covers the four major alternative contract types and how to handle each in QuickBooks Online.
+
+> **QBO menus (December 2026):** the old **+ New** button is now **+ Create**, and Chart of Accounts, Projects, Expenses and Sales sit under **All apps**. Layouts vary by account; if a path below does not match your screen, use the search bar.
+
+> **Account limit:** the revenue and cost accounts shown here are optional. QBO Plus allows 250 accounts, so many contractors track contract type with a class instead. The numbers fit alongside [Chart of Accounts Template 1](../templates/09-chart-of-accounts.md): T&M detail sits under 42000 T&M Revenue, and the cost-plus and unit price accounts are optional additions.
 
 ---
 
@@ -78,11 +84,11 @@ Create Service items for each labor category:
 
 | Name | Type | Rate | Income Account | Description |
 |------|------|------|----------------|-------------|
-| T&M Labor - Journeyman | Service | $85.00 | 41000 T&M Revenue - Labor | Journeyman carpenter - T&M rate |
-| T&M Labor - Apprentice | Service | $55.00 | 41000 T&M Revenue - Labor | Apprentice - T&M rate |
-| T&M Labor - Foreman | Service | $95.00 | 41000 T&M Revenue - Labor | Foreman - T&M rate |
-| T&M Materials | Service | 0.00 | 41100 T&M Revenue - Materials | Materials at cost + markup |
-| T&M Equipment | Service | 0.00 | 41200 T&M Revenue - Equipment | Equipment charges |
+| T&M Labor - Journeyman | Service | $85.00 | 42100 T&M Revenue - Labor | Journeyman carpenter - T&M rate |
+| T&M Labor - Apprentice | Service | $55.00 | 42100 T&M Revenue - Labor | Apprentice - T&M rate |
+| T&M Labor - Foreman | Service | $95.00 | 42100 T&M Revenue - Labor | Foreman - T&M rate |
+| T&M Materials | Service | 0.00 | 42200 T&M Revenue - Materials | Materials at cost + markup |
+| T&M Equipment | Service | 0.00 | 42300 T&M Revenue - Equipment | Equipment charges |
 
 #### Step 2: Create T&M Revenue Accounts
 
@@ -90,16 +96,17 @@ Create Service items for each labor category:
 
 | Account # | Name | Type | Detail Type |
 |-----------|------|------|-------------|
-| 41000 | T&M Revenue - Labor | Income | Service/Fee Income |
-| 41100 | T&M Revenue - Materials | Income | Service/Fee Income |
-| 41200 | T&M Revenue - Equipment | Income | Service/Fee Income |
-| 41300 | T&M Revenue - Other | Income | Service/Fee Income |
+| 42000 | T&M Revenue (parent) | Income | Service/Fee Income |
+| 42100 | ↳ T&M Revenue - Labor | Income | Service/Fee Income |
+| 42200 | ↳ T&M Revenue - Materials | Income | Service/Fee Income |
+| 42300 | ↳ T&M Revenue - Equipment | Income | Service/Fee Income |
+| 42400 | ↳ T&M Revenue - Other | Income | Service/Fee Income |
 
 #### Step 3: Track T&M Time
 
 **HOW to Enter T&M Time:**
 
-1. Go to **+ New** → **Single Time Activity** (or use Time Tracking)
+1. Go to **+ Create** → **Single Time Activity** (or use Time Tracking)
 2. Select **Customer/Project**: [T&M Job Name]
 3. Select **Service**: T&M Labor - [Category]
 4. Enter **Hours**
@@ -118,7 +125,7 @@ Create Service items for each labor category:
 
 **HOW:**
 
-1. Go to **+ New** → **Invoice**
+1. Go to **+ Create** → **Invoice**
 2. Select **Customer/Project**
 3. Click **Add all billable time and expenses**
 4. Review line items:
@@ -135,15 +142,20 @@ Create Service items for each labor category:
 
 **WHY T&M Is Different:**
 
-Unlike fixed-price contracts, T&M has no "earned revenue" calculation because:
-- There's no contract price to measure against
-- Revenue = What you bill
-- No over/under billing concept
+Unlike fixed-price contracts, T&M usually needs no cost-to-cost calculation. When the amount you may bill matches the value of the work delivered, ASC 606 lets you recognize revenue as the amount you have the **right to invoice** (ASC 606-10-55-18, paraphrased).
+
+**That is not the same as "what you billed":**
+- Work done by month-end but not yet invoiced is still revenue. Record it (Dr Unbilled Receivables or Contract Assets, Cr T&M Revenue) and reverse it when you invoice
+- Example: 40 hours at $85 worked in the last week of November and invoiced December 5 is **$3,400 of November revenue**
+- Deposits or advance billings are a liability until the work is done
 
 **GAAP Treatment:**
-- Revenue recognized when services performed
-- No WIP adjustment needed
+- Revenue recognized as services are performed
+- A month-end accrual for unbilled time and materials
+- A contract with a not-to-exceed cap needs more care: if you expect to hit the cap, measure progress against the capped price, and provide for any expected loss
 - Bill frequently (weekly recommended)
+
+Sureties usually want T&M jobs listed on the WIP schedule too, even though there is no fixed contract price.
 
 ### T&M Profitability Tracking
 
@@ -222,7 +234,7 @@ Example:
   Owner Pays = $550,000 + $75,000 = $625,000
 ```
 
-**Contractor Impact:** Fee is fixed regardless of final cost. Incentive to control costs (same profit whether costs are high or low).
+**Contractor Impact:** Fee is fixed regardless of final cost, so overruns earn you nothing extra and lower your margin percentage.
 
 #### Option B: Cost Plus Percentage Fee (CPPF)
 
@@ -239,7 +251,7 @@ Example:
   Owner Pays = $550,000 + ($550,000 × 15%) = $632,500
 ```
 
-**Contractor Impact:** Fee increases with costs. Less incentive to control costs (more spending = more fee). Owners often avoid this structure.
+**Contractor Impact:** Fee increases with costs. Less incentive to control costs (more spending = more fee). Owners often avoid this structure, and it is **prohibited** in federal contracting (10 U.S.C. 3322(a) and 41 U.S.C. 3905(a); see [FAR Part 16](https://www.acquisition.gov/far/part-16)).
 
 ### Allowable vs. Non-Allowable Costs
 
@@ -275,26 +287,26 @@ Example:
 
 | Account # | Name | Type | Purpose |
 |-----------|------|------|---------|
-| 50100 | Direct Labor - Cost Plus | COGS | Reimbursable labor |
-| 50200 | Materials - Cost Plus | COGS | Reimbursable materials |
-| 50300 | Subcontractors - Cost Plus | COGS | Reimbursable subs |
-| 50400 | Equipment - Cost Plus | COGS | Reimbursable equipment |
-| 50500 | Other Direct - Cost Plus | COGS | Other reimbursable |
-| 50900 | Non-Allowable Costs | COGS | Costs you can't bill |
+| 57100 | Direct Labor - Cost Plus | COGS | Reimbursable labor |
+| 57200 | Materials - Cost Plus | COGS | Reimbursable materials |
+| 57300 | Subcontractors - Cost Plus | COGS | Reimbursable subs |
+| 57400 | Equipment - Cost Plus | COGS | Reimbursable equipment |
+| 57500 | Other Direct - Cost Plus | COGS | Other reimbursable |
+| 57900 | Non-Allowable Costs | COGS | Costs you can't bill |
 
 #### Step 2: Revenue Accounts for Cost-Plus
 
 | Account # | Name | Type | Purpose |
 |-----------|------|------|---------|
-| 42000 | Cost-Plus Revenue - Cost Reimbursement | Income | Costs billed to owner |
-| 42100 | Cost-Plus Revenue - Fee | Income | Your fee/profit |
+| 43000 | Cost-Plus Revenue - Cost Reimbursement | Income | Costs billed to owner |
+| 43100 | Cost-Plus Revenue - Fee | Income | Your fee/profit |
 
 #### Step 3: Document Everything
 
 **Required Documentation:**
 
 For Labor:
-- Certified payroll records
+- Payroll records (certified payroll reports if the job is subject to prevailing wage)
 - Time sheets signed by superintendent
 - Labor burden calculation support
 
@@ -323,7 +335,7 @@ For Equipment:
    - Remove any non-allowable costs
 
 2. **Calculate the fee**
-   - Fixed Fee: Prorate over project duration or bill based on % complete
+   - Fixed Fee: Bill per the contract, usually based on % complete
    - Percentage Fee: Apply % to period costs
 
 3. **Create the invoice**
@@ -366,8 +378,8 @@ Equipment
 ═══════════════════════════════════════════════════
 TOTAL REIMBURSABLE COSTS       $86,590.00
 
-Contractor Fee (15% Fixed,      $11,250.00
-  prorated this period)
+Contractor Fee ($75,000 fixed   $11,250.00
+  fee × 15% earned this period)
 
 TOTAL DUE THIS PERIOD          $97,840.00
 ```
@@ -376,13 +388,12 @@ TOTAL DUE THIS PERIOD          $97,840.00
 
 **Does Cost-Plus Need WIP?**
 
-Generally NO, because:
-- You bill actual costs incurred
-- No estimated contract price to measure against
-- Revenue = Costs billed + Fee earned
+Yes, though a simpler one. The cost portion rarely creates a large over/under billing, but at month-end you still need to pick up:
+- **Costs incurred but not yet billed**, plus the fee earned on them (a contract asset)
+- **Fixed fee timing**: recognize the fee by % complete, not by when it is billed. Example: $75,000 fee, 40% complete, $37,500 billed. Earned is $30,000, so $7,500 is over-billed
+- **Costs the owner may disallow**: leave them out of revenue unless recovery is supported
 
-**Exception - Fixed Fee Timing:**
-If fee is billed unevenly vs. work performed, minor timing adjustment may be needed.
+Your surety and CPA will expect cost-plus jobs on the schedule of contracts in progress.
 
 ---
 
@@ -424,8 +435,9 @@ GMP CONTRACT MECHANICS
                               └─────────────────────────────┘
 
 If Actual Costs = $820,000:
-  Owner Pays: $820,000 + $100,000 fee = $920,000
-  Savings: $80,000 (split per contract terms)
+  Cost plus fee: $820,000 + $100,000 = $920,000
+  Savings: $1,000,000 - $920,000 = $80,000
+  If split 50/50, owner pays $920,000 + $40,000 = $960,000
 
 If Actual Costs = $900,000:
   Owner Pays: $900,000 + $100,000 fee = $1,000,000 (GMP cap)
@@ -433,7 +445,12 @@ If Actual Costs = $900,000:
 
 If Actual Costs = $950,000:
   Owner Pays: $1,000,000 (GMP cap)
-  Contractor Absorbs: $50,000 loss
+  Contractor absorbs $50,000 of overrun
+  Fee shrinks from $100,000 to $50,000 (still a profit, not a loss)
+
+If Actual Costs = $1,050,000:
+  Owner Pays: $1,000,000 (GMP cap)
+  Contractor LOSS: $50,000, and the whole fee is gone
 ```
 
 ### GMP Savings Sharing
@@ -444,7 +461,7 @@ If Actual Costs = $950,000:
 |-----------|------------|-----------------|
 | Owner takes all | 100% | 0% |
 | 50/50 Split | 50% | 50% |
-| Sliding scale | First $50K, then 50/50 | Remainder |
+| Sliding scale (example) | First $50K, then 50% of the rest | 50% of savings above $50K |
 | Contractor takes all | 0% | 100% |
 
 ### Setting Up GMP in QBO
@@ -481,7 +498,7 @@ Components:
 CURRENT STATUS
 
 Costs Incurred to Date                        $425,000
-Committed Costs (POs/Subcontracts)            $380,000
+Open Commitments (unbilled POs/Subs)          $380,000
                                             ──────────
 Total Committed + Incurred                    $805,000
 
@@ -528,24 +545,39 @@ Current Contingency Balance                          $38,300
 
 **GAAP Approach:**
 
-1. **During project:** Recognize revenue as costs are incurred plus proportionate fee
-2. **If trending under GMP:** Consider savings share in projections
-3. **If trending over GMP:** Recognize projected loss immediately
+1. **During project:** Measure progress (usually cost-to-cost) against the price you expect to earn, never more than the GMP
+2. **If trending under GMP:** Your share of savings is variable consideration. Include it only if it is probable that it will not have to be reversed
+3. **If costs plus fee will exceed the GMP:** Your fee is shrinking. Lower the estimated profit and catch up the change in the current period
+4. **If costs alone will exceed the GMP:** The contract is a loss. Recognize the whole expected loss now
 
-**Loss Recognition Example:**
+**Example A: fee erosion (not a loss)**
 
 ```
 GMP: $1,000,000 (including $100,000 fee)
-Current Costs: $700,000
-Projected Final Costs: $950,000
+Costs to date: $700,000
 
-Projected Outcome:
-  Owner Pays (GMP cap): $1,000,000
-  Minus Projected Costs: ($950,000)
-  Contractor Fee Realized: $50,000 (vs. $100,000 expected)
+                          Prior estimate     Current estimate
+Projected final cost        $900,000            $950,000
+Projected profit            $100,000             $50,000
+% complete                    77.78%              73.68%
+Revenue to date             $777,778            $736,842
+Profit to date               $77,778             $36,842
 
-Loss to Recognize: $50,000 fee reduction should be recognized
-as soon as the loss becomes probable
+Adjustment this period: reduce revenue and profit by $40,936
+```
+
+The job still earns $50,000, so no loss provision is recorded. The lost profit is recognized through the lower % complete, not as a separate $50,000 charge.
+
+**Example B: true loss**
+
+```
+GMP: $1,000,000     Costs to date: $700,000
+Projected final cost: $1,050,000     % complete: 66.67%
+
+Revenue to date:                $666,667
+Loss already in P&L:            $700,000 - $666,667 = $33,333
+Total expected loss:            $50,000
+Loss provision to record now:   $50,000 - $33,333 = $16,667
 ```
 
 ---
@@ -605,10 +637,10 @@ Go to **Settings ⚙️** → **Products and Services** → **New**
 
 | Name | Type | Rate | Income Account |
 |------|------|------|----------------|
-| UP-001 Clearing & Grubbing | Service | $2,500 | 43000 Unit Price Revenue |
-| UP-002 Excavation | Service | $12 | 43000 Unit Price Revenue |
-| UP-003 Fill Material | Service | $18 | 43000 Unit Price Revenue |
-| UP-004 Concrete Paving | Service | $85 | 43000 Unit Price Revenue |
+| UP-001 Clearing & Grubbing | Service | $2,500 | 44000 Unit Price Revenue |
+| UP-002 Excavation | Service | $12 | 44000 Unit Price Revenue |
+| UP-003 Fill Material | Service | $18 | 44000 Unit Price Revenue |
+| UP-004 Concrete Paving | Service | $85 | 44000 Unit Price Revenue |
 
 #### Step 2: Create Quantity Tracking System
 
@@ -623,9 +655,10 @@ Bid Item 002: Excavation (Unit: CY, Price: $12)
 
 Date        Location      Qty Today    Qty to Date    Value to Date
 ─────────────────────────────────────────────────────────────────────
-11/1/24     Station 0+00      450          450          $5,400
-11/2/24     Station 0+00      380          830          $9,960
-11/3/24     Station 1+00      420        1,250         $15,000
+            Prior balance               7,100         $85,200
+11/1/24     Station 0+00      450        7,550         $90,600
+11/2/24     Station 0+00      380        7,930         $95,160
+11/3/24     Station 1+00      420        8,350        $100,200
 ...
 11/30/24    Station 5+00      290        9,200        $110,400
 ─────────────────────────────────────────────────────────────────────
@@ -664,14 +697,19 @@ Total Billed to Date                                                   $410,250
 
 ### Unit Price Revenue Recognition
 
+Revenue on a unit price job is often recognized as **quantities installed and accepted × unit price**, which is an output measure. That works when the unit prices reflect the value of each item. It does **not** work well when the bid is unbalanced: front-loaded prices would report profit too early, so use cost-to-cost instead.
+
 **Percentage of Completion for Unit Price:**
 
 ```
-% Complete = Quantities Installed to Date ÷ Estimated Total Quantities
+For ONE bid item:
+% Complete = Quantity Installed to Date ÷ Estimated Total Quantity
 
-OR (more accurate)
+For the WHOLE contract (never add CY, SY and LF together):
+% Complete = Value Installed to Date ÷ Estimated Total Contract Value
 
-% Complete = Revenue Earned to Date ÷ Estimated Total Contract Value
+Use updated quantities, not the original bid quantities, once you
+know they will change.
 ```
 
 **Example:**
@@ -727,13 +765,17 @@ Item          Est. Qty    Balanced    Unbalanced    Difference
 Excavation      8,000       $12.00       $15.00      Front-loaded
 (done first)
 
-Paving          2,500       $85.00       $73.00      Back-loaded
+Paving          2,500       $85.00       $75.40      Back-loaded
 (done last)
 
 Total Bid                  $539,600     $539,600     Same total
+
+Check: 8,000 × $3.00 = $24,000 more; 2,500 × $9.60 = $24,000 less
 ```
 
 **Cash Flow Impact:** Unbalanced bid collects more money early in the project.
+
+⚠️ **Risks:** public owners may reject a materially unbalanced bid. If quantities change (more paving, less excavation), you lose money on the shift. The extra early billing is a **contract liability** (over-billing), not extra profit.
 
 **QBO Tracking:** Track actual profitability by bid item to ensure unbalanced items don't become losses.
 
@@ -748,7 +790,7 @@ Total Bid                  $539,600     $539,600     Same total
 | **Contractor risk** | High | Low | Low | Medium | Medium |
 | **Owner risk** | Low | High | High | Medium | Medium |
 | **Documentation** | Standard | High | Very High | Very High | High |
-| **WIP needed** | Yes | No | Usually no | Hybrid | Modified |
+| **WIP needed** | Yes | Simplified (unbilled accrual) | Simplified (fee and unbilled cost) | Yes, against the GMP | Yes, by quantity or cost |
 | **Billing basis** | Progress % | Hours + materials | Cost + fee | Cost + fee | Quantities |
 | **QBO complexity** | Standard | Medium | High | High | Medium |
 
@@ -771,9 +813,9 @@ Total Bid                  $539,600     $539,600     Same total
 | Account # | Name | Used For |
 |-----------|------|----------|
 | 40000 | Contract Revenue | Fixed price contracts |
-| 41000-41300 | T&M Revenue (Labor/Materials/Equipment/Other) | T&M contracts |
-| 42000-42100 | Cost-Plus Revenue (Reimbursement/Fee) | Cost-Plus and GMP |
-| 43000 | Unit Price Revenue | Unit price contracts |
+| 42000-42400 | T&M Revenue (Labor/Materials/Equipment/Other) | T&M contracts |
+| 43000-43100 | Cost-Plus Revenue (Reimbursement/Fee) | Cost-Plus and GMP |
+| 44000 | Unit Price Revenue | Unit price contracts |
 
 ---
 
@@ -821,7 +863,7 @@ Total Bid                  $539,600     $539,600     Same total
 
 1. **Know your contract type** before setting up QBO tracking
 2. **Documentation requirements vary** - Cost-Plus/GMP need the most
-3. **WIP schedules apply differently** - Fixed price needs full WIP; T&M typically doesn't
+3. **WIP schedules apply differently** - Fixed price and GMP need full WIP; T&M and cost-plus still need a month-end accrual for unbilled work
 4. **Cash flow patterns differ** - T&M and Cost-Plus bill as you go; Fixed Price depends on billing schedule
 5. **Risk allocation matters** - Higher contractor risk = more importance on estimating and cost control
 

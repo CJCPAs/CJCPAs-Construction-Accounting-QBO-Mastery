@@ -1,5 +1,7 @@
 # Vendor Setup & Accounts Payable Management
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Proper vendor setup is essential for construction accounting. This chapter provides detailed instructions for creating vendors optimized for job costing, managing accounts payable, and ensuring seamless assignment of costs to projects.
@@ -20,10 +22,10 @@ POOR VENDOR SETUP:
 
 PROPER VENDOR SETUP:
 - Vendor: "Home Depot Store #1234"
-- Full W-9 information captured
+- Full address and terms captured
 - Default expense account: 51000 Materials
 - Terms: Due on receipt
-- Automatic 1099 tracking
+- 1099 setting reviewed (off here: goods only)
 - Spending history at a glance
 ```
 
@@ -34,7 +36,7 @@ PROPER VENDOR SETUP:
 ### Navigate to Vendor Center
 
 **HOW:**
-1. Click **Expenses** in left navigation
+1. Go to **All apps** → **Expenses** (or your pinned **Expenses** menu)
 2. Click **Vendors** tab
 3. Click **New vendor**
 
@@ -127,11 +129,13 @@ PROPER VENDOR SETUP:
 │                                                                                      │
 │  ☑ Track payments for 1099  ◄── CHECK THIS FOR SUBS!                               │
 │                                                                                      │
-│  Note: Subcontractors, landlords, and other service providers                       │
-│        typically require 1099 reporting if paid $600+ annually                      │
+│  Note: Unincorporated subs, landlords and service providers                         │
+│        generally need a 1099 at $2,000+ paid in 2026 ($2,100 in 2027)               │
 │                                                                                      │
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
+
+**Protect tax IDs.** A sole proprietor's W-9 may show a Social Security number. Limit who can open vendor records and W-9 attachments, and never send W-9s by unencrypted email.
 
 **Section 6: Default Account (Time Saver)**
 
@@ -167,12 +171,12 @@ Click **Save** to create the vendor.
 ### Subcontractor Vendors
 
 **CRITICAL SETTINGS:**
-- ☑ Track payments for 1099
+- ☑ Track payments for 1099 (unless the W-9 shows a C or S corporation)
 - Business ID (EIN): Required
 - Terms: Match your subcontract (typically Net 30)
 - Default account: 52XXX Subcontractor expense account
 
-**RECOMMENDED NAMING:**
+**NAMING OPTION A (by trade; pick this or Option B under [Vendor Naming Convention](#vendor-naming-convention), not both):**
 ```
 [Trade] - [Company Name]
 Examples:
@@ -192,7 +196,7 @@ Examples:
 **CRITICAL SETTINGS:**
 - Terms: Usually Net 30 or On Receipt
 - Default account: 51XXX Materials expense
-- ☑ Track for 1099: Usually NO (corporations exempt)
+- ☐ Track for 1099: NO for purchases of goods, whatever the supplier's entity type. If a supplier also installs or provides services, get a W-9
 
 **COMMON SUPPLIERS:**
 ```
@@ -201,8 +205,8 @@ Name                    Default Account         1099?
 Home Depot              51000 Materials         No
 Lowe's                  51000 Materials         No  
 Local Lumber Yard       51100 Lumber & Framing  No
-Electrical Supply Co    51300 Electrical Mat.   Maybe
-Plumbing Wholesale      51400 Plumbing Mat.     Maybe
+Electrical Supply Co    51300 Electrical Mat.   No   
+Plumbing Wholesale      51400 Plumbing Mat.     No   
 ```
 
 ### Equipment Rental Vendors
@@ -210,7 +214,8 @@ Plumbing Wholesale      51400 Plumbing Mat.     Maybe
 **CRITICAL SETTINGS:**
 - Terms: Varies (often due on return)
 - Default account: 54200 Equipment Rental
-- 1099: Usually NO (corporations)
+- 1099: Usually NO for large national chains (corporations). Rent paid to an individual, partnership, or LLC taxed as either goes on **Form 1099-MISC**, box 1, at the same dollar threshold
+- Sales tax: check that the bill includes it where equipment rentals are taxable
 
 **EXAMPLES:**
 ```
@@ -247,11 +252,24 @@ Insurance Company       64100 Insurance
 **REQUIRED W-9:**
 - All subcontractors (before first payment)
 - Landlords (if applicable)
-- Professional services (accountants, lawyers if not incorporated)
-- Any service provider you'll pay $600+ annually
+- Accountants and other professionals
+- Attorneys, **even if incorporated** (payments to law firms are reportable)
+- Any service provider you might pay enough to report
 
-**NOT REQUIRED:**
-- Corporations (but good practice to collect anyway)
+**2026 AND 2027 THRESHOLDS**
+
+| Payments made in | Report at | Forms due |
+|------------------|-----------|-----------|
+| 2025 | $600 | Early 2026 |
+| **2026** | **$2,000** | 1099-NEC due February 1, 2027 |
+| **2027** | **$2,100** (indexed) | Early 2028 |
+
+Source: [IRS Pub. 15](https://www.irs.gov/publications/p15). States can set lower thresholds. The same thresholds apply to most services and rents on Forms 1099-NEC and 1099-MISC.
+
+**Collect the W-9 before the first payment no matter how small the job is.** You cannot know the annual total in advance, and without a taxpayer ID you may have to withhold 24% backup withholding from reportable payments. Payments by credit card or payment network are reported by the processor, so exclude them from your 1099s.
+
+**OFTEN NOT REPORTABLE:**
+- Corporations, with exceptions such as attorneys and medical providers (collect the W-9 anyway: it is your proof of corporate status)
 - Material suppliers (product purchases)
 - Utility companies
 
@@ -268,16 +286,16 @@ Insurance Company       64100 Insurance
 │                                                                                      │
 │  2. RECEIVE W-9                                                                      │
 │     ├── Verify information is complete                                              │
-│     ├── Check EIN/SSN format is correct                                             │
+│     ├── Check EIN/SSN format; use IRS TIN Matching if you can                       │
 │     └── Confirm entity type matches                                                 │
 │                                                                                      │
 │  3. ENTER IN QBO                                                                     │
 │     ├── Add Business ID (EIN) to vendor record                                      │
-│     ├── Check "Track payments for 1099"                                             │
+│     ├── Check "Track payments for 1099" if reportable                               │
 │     └── Attach W-9 PDF to vendor                                                    │
 │                                                                                      │
 │  4. FILE SECURELY                                                                    │
-│     └── Keep W-9 for 4 years minimum                                                │
+│     └── Restrict access; keep 4 years after the last 1099 filed                     │
 │                                                                                      │
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -310,11 +328,12 @@ Before entering, verify:
 - [ ] Work/materials match what was ordered
 - [ ] Prices match quote/contract
 - [ ] Job number is clear
+- [ ] Remit-to address and bank details match your vendor record
 
 ### Step 2: Enter the Bill
 
 **HOW:**
-1. Go to **+ New** → **Bill**
+1. Go to **+ Create** → **Bill**
 2. Select Vendor from dropdown
 3. Enter bill details:
 
@@ -457,7 +476,7 @@ You have billable expenses totaling $28,000 ready to invoice
 │                                  INVOICE                                             │
 ├─────────────────────────────────────────────────────────────────────────────────────┤
 │                                                                                      │
-│  Customer: [Smith Residence ▼]                                                       │
+│  Customer: [Johnson (Owner) ▼]                                                       │
 │  Project: [2024-015-Johnson-Kitchen ▼]                                              │
 │                                                                                      │
 ├───────────────────────────────────────────────────────────────────────────┬─────────┤
@@ -529,9 +548,9 @@ Weekly AP Review:
 │                                                                                      │
 │  3. Check available cash                                                             │
 │                                                                                      │
-│  4. Prioritize payments:                                                             │
+│  4. Payroll and payroll taxes come first. Then prioritize:                           │
 │     ├── Critical vendors (keep you working)                                         │
-│     ├── Subcontractors (relationship + lien risk)                                   │
+│     ├── Subcontractors (prompt-pay deadlines + lien risk)                           │
 │     ├── Terms with early pay discounts                                              │
 │     └── Other vendors                                                                │
 │                                                                                      │
@@ -542,13 +561,20 @@ Weekly AP Review:
 └─────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
+**Before you hold a payment, know the limits:**
+- Withheld payroll taxes are trust funds. Owners and check signers can be [personally liable](https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes-and-the-trust-fund-recovery-penalty-tfrp) for using them to pay other bills.
+- State prompt payment and construction trust fund laws can require you to pay subs and suppliers within days of being paid, or to use a job's money for that job first. Check your state.
+- Exchange payment for a lien waiver that matches the amount and date. Use *conditional* waivers until the payment clears.
+
+**Stop payment fraud:** If a vendor "changes" its bank details, call a phone number you already have on file, not the one in the message, before changing anything. Have a second person approve new or changed bank details.
+
 ---
 
 ## Vendor Management Best Practices
 
 ### Vendor Naming Convention
 
-**RECOMMENDED FORMAT:**
+**OPTION B (by vendor type):**
 ```
 [Category] - [Company Name]
 Examples:
@@ -623,7 +649,7 @@ Rent - United Rentals
 - [ ] Run 1099 report
 - [ ] Verify all 1099 vendors have EIN
 - [ ] Request missing W-9s
-- [ ] File 1099s by deadline (January 31)
+- [ ] File 1099-NECs by January 31, or the next business day (**February 1, 2027** for 2026 payments)
 
 ---
 
